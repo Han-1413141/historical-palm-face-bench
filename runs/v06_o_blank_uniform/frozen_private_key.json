@@ -1,0 +1,678 @@
+{
+  "blind_files": {
+    "instructions.md": "1e90f0c3beae879789edd118de2b5e6ac910281fbfa87d0b16dc3643feee9be7",
+    "questions.jsonl": "63a32fd31fafed8fbb2410a3cec50f6b3d361dcc078d9baa90d18abb80f5fc30"
+  },
+  "choices_seed": 20261212,
+  "control": "blank",
+  "id_seed": 20261212,
+  "index": {
+    "H-0850a5838f825dc8810b1901": {
+      "item": "H3003",
+      "key": {
+        "answer": "fearful",
+        "id": "H3003",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3003",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 3 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_61.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam3.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 3，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs3.jpg"
+          }
+        ],
+        "responses": 18392,
+        "split": "holdout",
+        "stimulus": 3,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 3476,
+        "truth": "fearful",
+        "unit": "DCP-online"
+      }
+    },
+    "H-379256d603ba22dc7f2f18fd": {
+      "item": "H3004",
+      "key": {
+        "answer": "sad",
+        "id": "H3004",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3004",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 4 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_45.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam4.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 4，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs4.jpg"
+          }
+        ],
+        "responses": 18392,
+        "split": "holdout",
+        "stimulus": 4,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 7924,
+        "truth": "sad",
+        "unit": "DCP-online"
+      }
+    },
+    "H-4f197f6ca8e9f61741a306d0": {
+      "item": "H3001",
+      "key": {
+        "answer": "happy",
+        "id": "H3001",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3001",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 1 个 image_url 对应 1.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam1.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 1，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs1.jpg"
+          }
+        ],
+        "responses": 18392,
+        "split": "holdout",
+        "stimulus": 1,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 4209,
+        "truth": "happy",
+        "unit": "DCP-online"
+      }
+    },
+    "H-4f6e8ac925383c2746236585": {
+      "item": "H3008",
+      "key": {
+        "answer": "sad",
+        "id": "H3008",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3008",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 8 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_19.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam8.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 8，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs8.jpg"
+          }
+        ],
+        "responses": 18390,
+        "split": "holdout",
+        "stimulus": 8,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 1900,
+        "truth": "sad",
+        "unit": "DCP-online"
+      }
+    },
+    "H-51ca29bad9371f305f47d1a4": {
+      "item": "H3010",
+      "key": {
+        "answer": "horror",
+        "id": "H3010",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3010",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 10 个 image_url 对应 10.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam10.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 10，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs10.jpg"
+          }
+        ],
+        "responses": 18390,
+        "split": "holdout",
+        "stimulus": 10,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 1506,
+        "truth": "horror",
+        "unit": "DCP-online"
+      }
+    },
+    "H-5c38ce35d33bcbd75755f601": {
+      "item": "H3007",
+      "key": {
+        "answer": "happy",
+        "id": "H3007",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3007",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 7 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_48.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam7.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 7，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs7.jpg"
+          }
+        ],
+        "responses": 18391,
+        "split": "holdout",
+        "stimulus": 7,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 3672,
+        "truth": "happy",
+        "unit": "DCP-online"
+      }
+    },
+    "H-906a210c25576e72fcef110b": {
+      "item": "H3011",
+      "key": {
+        "answer": "bored",
+        "id": "H3011",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3011",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 11 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_16.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam11.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 11，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs11.jpg"
+          }
+        ],
+        "responses": 18390,
+        "split": "holdout",
+        "stimulus": 11,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 3531,
+        "truth": "bored",
+        "unit": "DCP-online"
+      }
+    },
+    "H-b9673cc610c0cc85ea845d6e": {
+      "item": "H3002",
+      "key": {
+        "answer": "surprise",
+        "id": "H3002",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3002",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 2 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_56.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam2.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 2，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs2.jpg"
+          }
+        ],
+        "responses": 18392,
+        "split": "holdout",
+        "stimulus": 2,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 8566,
+        "truth": "surprise",
+        "unit": "DCP-online"
+      }
+    },
+    "H-cfa7b13f3db3b2d581682c49": {
+      "item": "H3009",
+      "key": {
+        "answer": "bored",
+        "id": "H3009",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3009",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 9 个 image_url 对应 9.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam9.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 9，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs9.jpg"
+          }
+        ],
+        "responses": 18390,
+        "split": "holdout",
+        "stimulus": 9,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 1550,
+        "truth": "bored",
+        "unit": "DCP-online"
+      }
+    },
+    "H-d9c82a4c601ceb101348a33e": {
+      "item": "H3006",
+      "key": {
+        "answer": "confused",
+        "id": "H3006",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3006",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 6 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_49.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam6.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 6，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs6.jpg"
+          }
+        ],
+        "responses": 18392,
+        "split": "holdout",
+        "stimulus": 6,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 1964,
+        "truth": "confused",
+        "unit": "DCP-online"
+      }
+    },
+    "H-e357a5d9761b96f3ec097874": {
+      "item": "H3005",
+      "key": {
+        "answer": "angry",
+        "id": "H3005",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原调查显示当幅刺激图、尚未输入答案时。隐去图号、原图题、词语建议、他人回答和汇总页。",
+        "entity": "同次调查面板",
+        "family": "Cambridge Darwin 在线表情调查",
+        "id": "H3005",
+        "independence": "全调查只计一组。11 幅刺激中有同一模特及相同答卷群，不能按票数或照片数计独立受试者。",
+        "level": "公开逐图频数",
+        "medium": "匿名图像笔录",
+        "origin": "据原调查新编",
+        "outcome_type": "人类选择复现",
+        "reason": "取最高频单一英文词形。other 为低频词合计，不能与单词比较。个体未必给出同一描述。19 世纪原图标题、1868 年手稿回答和现代线上频次是不同变量。",
+        "refs": [
+          {
+            "locator": "Which emotion do you think the image conveys? 及开放填词说明",
+            "role": "protocol",
+            "source_id": "src/deweb.html"
+          },
+          {
+            "locator": "第 5 个 image_url 对应 DAR.LIB.T.160.OUTSIZE_65.png",
+            "role": "crosscheck",
+            "source_id": "src/cam_object.js"
+          },
+          {
+            "locator": "原题图，440×590。笔录只含面部局部外观，去掉他人、装置与题名。",
+            "role": "input",
+            "source_id": "src/cam5.png"
+          },
+          {
+            "locator": "试验结束后的统计口径。相近词保留为不同回答。",
+            "role": "protocol",
+            "source_id": "src/dresults.html"
+          },
+          {
+            "locator": "Photograph 5，右侧图例首项与深蓝色扇区、下方总回答数",
+            "role": "outcome",
+            "source_id": "src/graphs5.jpg"
+          }
+        ],
+        "responses": 18392,
+        "split": "holdout",
+        "stimulus": 5,
+        "tags": [
+          "面相",
+          "神色",
+          "神态"
+        ],
+        "task": "observer_choice",
+        "temporal_basis": "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。",
+        "top_votes": 1638,
+        "truth": "angry",
+        "unit": "DCP-online"
+      }
+    }
+  },
+  "rotate": 0,
+  "seed": 20261212,
+  "sources_sha256": "e02e0d3717dbafe409c3d77e44e42dc3ee201dcbb07fd8b7c1107d182379e4ab",
+  "split": "all",
+  "tasks": [],
+  "track": "observer",
+  "version": "0.6.0"
+}

@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "bench.py",
+    "baseline",
+    "v06_k_blank",
+    "v06_k_blank_uniform",
+    "--method",
+    "uniform",
+    "--seed",
+    "20261212"
+  ],
+  "blind_files": {
+    "instructions.md": "93ab79b80e70a892f4ff1303178946ba75e44c673affecc651f794f8f5aaab55",
+    "questions.jsonl": "2bd830ceb372dbc77dc0311e5581e6108ad9ac7666ab00a822e6b5aaa5e67ee2"
+  },
+  "end": "2026-12-13T13:39:35.376751+08:00",
+  "input_sha256": "2bd830ceb372dbc77dc0311e5581e6108ad9ac7666ab00a822e6b5aaa5e67ee2",
+  "kind": "offline_program",
+  "method": "uniform",
+  "program_sha256": "b3f3c436f05c5b50d28913e7922761d21b0b006f0d0824901099d904b32d9028",
+  "python": "3.13.6",
+  "seed": 20261212,
+  "start": "2026-12-13T13:39:35.344526+08:00",
+  "track": "knowledge",
+  "version": "0.6.0"
+}

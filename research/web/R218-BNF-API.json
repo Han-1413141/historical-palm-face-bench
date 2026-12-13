@@ -1,0 +1,150 @@
+[
+  {
+    "q": "site:api.bnf.fr Gallica périodiques fascicules service Issues ark cb paramètre date calendrier presse",
+    "when": "2026-12-13 05:42:09 UTC",
+    "links": [
+      {
+        "title": "API Document de Gallica | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/fr/api-document-de-gallica"
+      },
+      {
+        "title": "Gallica : métadonnées quantitatives de la presse ancienne (XIXe-XXe siècles) | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/fr/node/2648"
+      },
+      {
+        "title": "Documents de presse numérisés en mode « article » du projet Europeana Newspapers | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/index.php/fr/documents-de-presse-numerises-en-mode-article-du-projet-europeana-newspapers"
+      },
+      {
+        "title": "Documents de presse numérisés en mode « OCR » du projet Europeana Newspapers | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/fr/node/2654"
+      },
+      {
+        "title": "Documents de presse en mode texte du projet Europeana Newspapers (XIXe-XXe siècles) | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
+      },
+      {
+        "title": "Documents de presse en mode texte du projet Europeana Newspapers (XIXe-XXe siècles) | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/index.php/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
+      },
+      {
+        "title": "Gallica : feuilletons littéraires dans la presse | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/fr/node/199"
+      },
+      {
+        "title": "Pyllica, extracteur Python de corpus de périodiques de Gallica | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/fr/extracteur-python-de-corpus-de-periodiques"
+      },
+      {
+        "title": "Documents de presse numérisés en mode « article » | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/index.php/fr/documents-de-presse-numerises-en-mode-article"
+      },
+      {
+        "title": "Documents de presse numérisés en mode « article » | BnF API et jeux de données",
+        "url": "https://api.bnf.fr/fr/documents-de-presse-numerises-en-mode-article"
+      }
+    ]
+  },
+  {
+    "q": "site:gallica.bnf.fr droits réutilisation non commerciale utilisation commerciale images documents Gallica Bibliothèque nationale de France",
+    "when": "2026-12-13 05:42:12 UTC",
+    "links": [
+      {
+        "title": "Conditions d'utilisation | Gallica",
+        "url": "https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica"
+      },
+      {
+        "title": "Aide à la recherche | Gallica",
+        "url": "https://gallica.bnf.fr/accueil/fr/html/aide-a-la-recherche"
+      },
+      {
+        "title": "À propos | Gallica",
+        "url": "https://gallica.bnf.fr/accueil/fr/html/a-propos"
+      },
+      {
+        "title": "Dictionnaire national et",
+        "url": "https://gallica.bnf.fr/ark%3A/12148/bpt6k48832j.pdf#page=3"
+      },
+      {
+        "title": "Mettez du Gallica dans votre site web ! | Gallica",
+        "url": "https://gallica.bnf.fr/accueil/fr/html/mettez-du-gallica-dans-votre-site-web"
+      },
+      {
+        "title": "Notre collection | Gallica",
+        "url": "https://gallica.bnf.fr/accueil/fr/html/notre-collection"
+      },
+      {
+        "title": "Contact | Gallica",
+        "url": "https://gallica.bnf.fr/accueil/fr/html/contact"
+      },
+      {
+        "title": "Images | Gallica",
+        "url": "https://gallica.bnf.fr/selections/fr/html/images/"
+      },
+      {
+        "title": "Types de documents | Gallica",
+        "url": "https://gallica.bnf.fr/selections/fr/html/types-de-documents"
+      },
+      {
+        "title": "Accessibilité pour la consultation des documents | Gallica",
+        "url": "https://gallica.bnf.fr/accueil/fr/html/accessibilite-pour-la-consultation-des-documents"
+      }
+    ]
+  },
+  {
+    "q": "site:gallica.bnf.fr \"Vu (Paris. 1928)\" \"8 juillet 1931\" n° 173 juillet 1931 Mains Henri Manuel 19310708",
+    "when": "2026-12-13 05:42:15 UTC",
+    "links": []
+  },
+  {
+    "q": "site:collections.museeniepce.com \"Vu n°173\" 1931 juin juillet \"Mains\" VU photographe mains",
+    "when": "2026-12-13 05:42:18 UTC",
+    "links": []
+  },
+  {
+    "q": "site:catalogue.bnf.fr \"Manuel, Henri\" 1874 1947 portrait photographie",
+    "when": "2026-12-13 05:42:21 UTC",
+    "links": [
+      {
+        "title": "Notice de personne \"Manuel, Henri (1874-1947)\" | Accueil | Catalogue général | BnF- Bibliothèque nationale de France",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb14841349b"
+      },
+      {
+        "title": "Henri Manuel : [photographie]",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb474959898"
+      },
+      {
+        "title": "[Recueil. Photographies positives et impressions photomécaniques. Oeuvre de Henri Manuel]",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb40488348k"
+      },
+      {
+        "title": "Jeanne Lindsay / Henri Manuel",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb39646213t"
+      },
+      {
+        "title": "[Recueil. Cécile Caron, actrice. Documents iconographiques]",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb45430328p"
+      },
+      {
+        "title": "[J. Brunhes] / Henri Manuel",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb405881575"
+      },
+      {
+        "title": "Romeo and Juliet : [scène (groupe de danseurs à la barre avec Alicia Nikitina, Serge Lifar et Boris Kochno au milieu)] / [photographie d' Henri Manuel]",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb39759829z"
+      },
+      {
+        "title": "Romeo and Juliet : [Serge Lifar et Alice Nikitina] / [photographie d' Henri Manuel ?]",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb39759844v"
+      },
+      {
+        "title": "La chatte : [Serge Lifar sur scène] / [photographie d'Henri Manuel]",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb41014405m"
+      },
+      {
+        "title": "Vera et Michel Fokine dans",
+        "url": "https://catalogue.bnf.fr/ark%3A/12148/cb39747591v"
+      }
+    ]
+  }
+]

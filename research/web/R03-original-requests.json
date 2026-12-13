@@ -1,0 +1,137 @@
+[
+  {
+    "file": "cmt_手相圖.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%E6%89%8B%E7%9B%B8%E5%9C%96&srnamespace=6&srlimit=40&format=json",
+    "when": "2026-12-12T22:30:51.803958+08:00"
+  },
+  {
+    "file": "cmt_掌相.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%E6%8E%8C%E7%9B%B8&srnamespace=6&srlimit=40&format=json",
+    "when": "2026-12-12T22:30:55.267015+08:00"
+  },
+  {
+    "file": "cmt_手相學.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%E6%89%8B%E7%9B%B8%E5%AD%B8&srnamespace=6&srlimit=40&format=json",
+    "when": "2026-12-12T22:30:59.386872+08:00"
+  },
+  {
+    "file": "cmt_手筋人相.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%E6%89%8B%E7%AD%8B%E4%BA%BA%E7%9B%B8&srnamespace=6&srlimit=40&format=json",
+    "when": "2026-12-12T22:31:04.729464+08:00"
+  },
+  {
+    "file": "cmt_手相術.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%E6%89%8B%E7%9B%B8%E8%A1%93&srnamespace=6&srlimit=40&format=json",
+    "when": "2026-12-12T22:31:09.061597+08:00"
+  },
+  {
+    "file": "stead-timeline.html",
+    "url": "https://www.attackingthedevil.co.uk/timeline/",
+    "when": "2026-12-12T22:33:49.737747+08:00"
+  },
+  {
+    "file": "ia-palms.json",
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28palmistry%20OR%20cheiromancy%20OR%20chiromancy%20OR%20cheirosophy%20OR%20%22language%20of%20the%20hand%22%20OR%20%22famous%20hands%22%20OR%20%22celebrated%20hands%22%20OR%20%22hands%20of%20celebrities%22%20OR%20chiromancie%20OR%20%22la%20main%22%20OR%20palmestry%20OR%20%22hand%20reading%22%29%20AND%20mediatype%3Atexts%20AND%20year%3A%5B1800%20TO%201925%5D%29&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=year&fl%5B%5D=creator&rows=550&output=json",
+    "when": "2026-12-12T22:33:50.040319+08:00"
+  },
+  {
+    "file": "clemens-bio.html",
+    "url": "https://marktwainhouse.org/about/mark-twain/biography/",
+    "when": "2026-12-12T22:33:51.566803+08:00"
+  },
+  {
+    "file": "stead-memoir.html",
+    "url": "https://www.attackingthedevil.co.uk/works-and-memoirs-of-w-t-stead/w-t-stead-on-his-childhood-early-career/",
+    "when": "2026-12-12T22:33:52.765544+08:00"
+  },
+  {
+    "file": "clemens-livy.html",
+    "url": "https://marktwainhouse.org/about/mark-twain/sam-clemens-family/olivia-livy-langdon-clemens/",
+    "when": "2026-12-12T22:33:52.997226+08:00"
+  },
+  {
+    "file": "n760697.json",
+    "url": "https://dl.ndl.go.jp/api/iiif/760697/manifest.json",
+    "when": "2026-12-12T22:33:54.324413+08:00"
+  },
+  {
+    "file": "shou.meta.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Ctimestamp%7Cextmetadata&titles=File%3ANLC416-17jh002536-110009%20%E6%89%8B%E7%9B%B8%E5%AD%B8.pdf",
+    "when": "2026-12-12T22:35:31.463314+08:00"
+  },
+  {
+    "file": "newshou.meta.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Ctimestamp%7Cextmetadata&titles=File%3ANLC416-13jh000338-58961%20%E6%9C%80%E6%96%B0%E5%9C%96%E8%A7%A3%E6%89%8B%E7%9B%B8%E5%AD%B8.pdf",
+    "when": "2026-12-12T22:35:35.725059+08:00"
+  },
+  {
+    "file": "cheiro.pdf",
+    "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/cheiroslanguageo00chei_1/cheiroslanguageo00chei_1.pdf",
+    "when": "2026-12-12T22:35:38.798308+08:00"
+  },
+  {
+    "file": "heng.meta.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Ctimestamp%7Cextmetadata&titles=File%3ANLC892-GBZX0301011729-283726%20%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F%20%E5%8D%81%E5%8D%B7%20%E7%AC%AC1%E5%86%8A.pdf",
+    "when": "2026-12-12T22:35:39.790001+08:00"
+  },
+  {
+    "file": "cheiroslanguageo00chei_1.json",
+    "url": "https://archive.org/metadata/cheiroslanguageo00chei_1",
+    "when": "2026-12-12T22:35:42.151387+08:00"
+  },
+  {
+    "file": "mayi.meta.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Ctimestamp%7Cextmetadata&titles=File%3ANLC892-411999031499-74518%20%E6%96%B0%E5%88%8A%E5%9C%96%E7%9B%B8%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95%20%E7%AC%AC1%E5%86%8A.pdf",
+    "when": "2026-12-12T22:35:43.458742+08:00"
+  },
+  {
+    "file": "shen.meta.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Ctimestamp%7Cextmetadata&titles=File%3AHarvard%20drs%2053262204%20%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8%20v.1%E5%BA%8F%E3%80%81%E7%9B%AE%E9%8C%84%E3%80%81%E5%8D%B7%E4%B9%8B%E4%B8%80.pdf",
+    "when": "2026-12-12T22:35:47.511963+08:00"
+  },
+  {
+    "file": "b28096563.json",
+    "url": "https://archive.org/metadata/b28096563",
+    "when": "2026-12-12T22:35:51.252466+08:00"
+  },
+  {
+    "file": "b28096563.txt",
+    "url": "https://archive.org/download/b28096563/b28096563_djvu.txt",
+    "when": "2026-12-12T22:35:55.907413+08:00"
+  },
+  {
+    "file": "cheiroslanguageo00chei_1.txt",
+    "url": "https://archive.org/download/cheiroslanguageo00chei_1/cheiroslanguageo00chei_1_djvu.txt",
+    "when": "2026-12-12T22:35:57.209659+08:00"
+  },
+  {
+    "file": "grammarofpalmist00sthi.json",
+    "url": "https://archive.org/metadata/grammarofpalmist00sthi",
+    "when": "2026-12-12T22:36:18.114317+08:00"
+  },
+  {
+    "file": "grammarofpalmist00sthi.txt",
+    "url": "https://archive.org/download/grammarofpalmist00sthi/grammarofpalmist00sthi_djvu.txt",
+    "when": "2026-12-12T22:36:24.485081+08:00"
+  },
+  {
+    "file": "b12823260.pdf",
+    "url": "https://iiif.wellcomecollection.org/pdf/b12823260",
+    "when": "2026-12-12T22:36:27.545876+08:00"
+  },
+  {
+    "file": "b28125721.pdf",
+    "url": "https://iiif.wellcomecollection.org/pdf/b28125721",
+    "when": "2026-12-12T22:37:15.028197+08:00"
+  },
+  {
+    "file": "b3034167x.pdf",
+    "url": "https://iiif.wellcomecollection.org/pdf/b3034167x",
+    "when": "2026-12-12T22:37:21.115895+08:00"
+  },
+  {
+    "file": "hill.pdf",
+    "url": "https://archive.org/download/grammarofpalmist00sthi/grammarofpalmist00sthi.pdf",
+    "when": "2026-12-12T22:39:22.503799+08:00"
+  }
+]

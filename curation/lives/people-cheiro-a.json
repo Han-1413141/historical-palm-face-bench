@@ -1,0 +1,168 @@
+[
+  {
+    "id": "C4101",
+    "kind": "print",
+    "picture": "h03.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-267",
+    "entity": "Arthur Seymour Sullivan",
+    "birth": "1842-05-13",
+    "research_round": 171,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894",
+    "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLVI，Arthur Sullivan。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-sullivan.html",
+        "Arthur Seymour Sullivan 开头，1842 年 5 月 13 日生。",
+        "date"
+      ]
+    ],
+    "events": [
+      [
+        "1854-04-12",
+        "入皇家礼拜堂唱诗班|加入唱诗班|进入唱诗班|入唱诗班|成为唱诗班成员|进入合唱团|加入合唱团|入选皇家唱诗班|进入皇家唱诗班",
+        "bio-sullivan.html",
+        "入学段，1854 年 4 月 12 日被 Chapel Royal 录取，当时未满十二岁。"
+      ],
+      [
+        "1858",
+        "赴德国留学|出国留学|留学德国|出国深造|赴德留学|赴国外学音乐|留学莱比锡|赴莱比锡学习音乐|赴德国学习音乐|到海外留学",
+        "bio-sullivan.html",
+        "Mendelssohn scholarship 段，1858 年秋赴 Leipzig 音乐学院。",
+        16,
+        "生于五月，传记明确是该年秋季。"
+      ],
+      [
+        "1866-09-22",
+        "父亲去世|丧父|失去父亲|父亲过世|父亡|父亲离世|父亲逝世|父亲突然去世",
+        "bio-sullivan.html",
+        "父亲 Thomas 条和 In Memoriam 序曲段均写父亲猝逝日期 1866 年 9 月 22 日。"
+      ],
+      [
+        "1883-05-22",
+        "受封骑士|被授予骑士称号|获封骑士|被封为爵士|封为爵士|被授予爵士头衔|受封爵士|获封爵士|被封为骑士|获骑士爵位",
+        "bio-sullivan.html",
+        "传记末荣誉段明确记载 knighted on 22 May 1883。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4102",
+    "kind": "print",
+    "picture": "h04.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-269",
+    "entity": "Isabella Caroline Somerset",
+    "birth": "1851-08-03",
+    "research_round": 171,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894",
+    "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLVII，Lady Henry Somerset。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-somerset.html",
+        "开篇 1851 年 8 月 3 日，婚后称 Lady Henry Somerset。",
+        "date"
+      ],
+      [
+        "bio-somersetwr.html",
+        "White Ribbon Association 对 Lady Henry Somerset 的传记和社会工作记录。",
+        "crosscheck"
+      ]
+    ],
+    "events": [
+      [
+        "1872",
+        "结婚|初婚|成婚|嫁人|出嫁|第一次结婚|成家|与丈夫结婚",
+        "bio-somerset.html",
+        "家世段记 1872 年嫁 Lord Henry Somerset。"
+      ],
+      [
+        "1874",
+        "生子|生下儿子|生下一个儿子|儿子出生|生下孩子|生育|生育孩子|生下第一个孩子|生下独子|成为母亲|生下长子|生孩子",
+        "bio-somerset.html",
+        "婚姻段明确写 1874 年唯一的孩子 Henry Charles Somers Augustus 出生。"
+      ],
+      [
+        "1883",
+        "继承遗产|继承父亲的遗产|继承父亲的地产|继承地产|继承父产|继承父亲遗产|继承家产|继承庄园|继承产业",
+        "bio-somerset.html",
+        "1883 年 Earl Somers 去世后继承其地产。只锁继承这一件事，父丧不另算第二项。"
+      ],
+      [
+        "1890",
+        "当选协会主席|出任协会主席|担任协会主席|当选会长|当选妇女协会会长|当选禁酒协会主席|当选妇女禁酒协会主席|当选协会会长|出任协会会长|成为协会主席|当选禁酒协会会长",
+        "bio-somerset.html",
+        "禁酒运动段，1890 年当选 British Women's Temperance Association 主席。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4103",
+    "kind": "print",
+    "picture": "h05.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-285",
+    "entity": "Annie Besant",
+    "birth": "1847",
+    "research_round": 171,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894-07-22",
+    "cutoff": "1894-07-22 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXVI，Annie Besant。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-besant.html",
+        "蓝牌与标题均给 1847–1933，未以未核实的月日缩小年龄范围。",
+        "date"
+      ]
+    ],
+    "events": [
+      [
+        "1867",
+        "结婚|初婚|成婚|嫁人|出嫁|第一次结婚|成家|与丈夫结婚",
+        "bio-besant.html",
+        "Marriage and Separation 段，1867 年嫁给 Frank Besant。"
+      ],
+      [
+        "1873",
+        "与丈夫分居|夫妻分居|婚姻分居|与配偶分居|与丈夫分开|与丈夫分离|分居|与夫分居|和丈夫分居|夫妇分居",
+        "bio-besant.html",
+        "Marriage and Separation 段，1873 年夫妻分居，不能据此写成离婚。"
+      ],
+      [
+        "1877",
+        "合办出版社|创办出版社|开办出版社|创立出版公司|成立出版公司|创办出版公司|合办出版公司|创立出版社|与人合办出版社",
+        "bio-besant.html",
+        "Birth Control and Theosophy 段，1877 年与 Bradlaugh 共同创立 Freethought Publishing Company。"
+      ],
+      [
+        "1888",
+        "当选学务委员|当选教育委员|当选学校委员会委员|当选教育委员会委员|获选教育委员|当选伦敦学务委员|当选学区委员|当选伦敦学校委员会委员|当选学务委员会委员",
+        "bio-besant.html",
+        "London School Board 段，Tower Hamlets 代表任期始于 1888 年。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  }
+]

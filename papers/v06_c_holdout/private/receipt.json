@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "bench.py",
+    "issue",
+    "cases",
+    "v06_c_holdout",
+    "--seed",
+    "732014",
+    "--split",
+    "holdout"
+  ],
+  "created": "2026-12-13T13:41:27.592713+08:00",
+  "sha256": "58e5b77dea68f4692b8de3814e1d673dad95873e51b8f05ea5f1666c3199365d"
+}

@@ -1,0 +1,3611 @@
+{
+  "blind_files": {
+    "images/K-0f430018f9d40e453fa459a7_0.png": "197497fef1984d791de85b040ddca7526f845607c0369776213a49bffd09bd4e",
+    "images/K-0f430018f9d40e453fa459a7_1.png": "542ece961061ecab938fa823ff087ca5fad161d5c7c8b7f631d928ce234bbfae",
+    "images/K-1619c2509bfeb733fd24635c_0.jpg": "fbdb9a916b56a8a3930672af49001336915c993f69a706aec54487e491e0f90c",
+    "images/K-1cdc6b33810af31f2cfb4c49_0.jpg": "eb7c497d3fbb64c8dec589eacc34e44d2912c6d312ede6de585d3d0ddaa78aa5",
+    "images/K-23154eeb7caad2cf3c58d991_0.png": "a789871d733496b528a9e472149576ab040cc092dbdf4ccb94c07faaa45b1a22",
+    "images/K-4709f736997740f745fadb40_0.png": "4a6458d38a0c23153a36401f08ede77d01f2a6f23c4c8a6e060c499a3e3bc683",
+    "images/K-4709f736997740f745fadb40_1.png": "0cde40d412b9de7faf9ca3630cece6d4e936a60973247f94b3a4ef009c164992",
+    "images/K-51598edb08c2c75d06398ff0_0.png": "c3c88af1b56334f9813ce912b121d714c9d60e14e64194c4d26d606d54b59709",
+    "images/K-59d7f2c2d04106567b0971c6_0.png": "604f2b6067cc98e006dc91dffa7933acaee593d2212057c511ffb1f2e5279c76",
+    "images/K-7920189e8aea60d54fc3cd55_0.png": "ba97241431444c52273352848d7201de0d46ef0b0b82d238772b4ad82735123a",
+    "images/K-c199c2c653dbbb90cea105b1_0.png": "ef0b78f59267c0fb97e2d526c5d5461407f94b82163ae526cf9b22f694214d4a",
+    "images/K-d1bad53040bf24e73774ea93_0.png": "08510104567adeec1105002b1c9fbffb8ad028f526bb1e300be5430e1cc32c2b",
+    "images/K-f518da3a81ca0192be7f5a13_0.png": "4e4b42c25e105fd01507face65a8c5a3ab48f3962e93f2735b950f216c7f7029",
+    "images/K-f518da3a81ca0192be7f5a13_1.png": "c772f30c29caec6c1038b21d03b54d7b7c21f2293dac2c0a3d336b858873adba",
+    "instructions.md": "93ab79b80e70a892f4ff1303178946ba75e44c673affecc651f794f8f5aaab55",
+    "questions.jsonl": "5d743d19427c0ad9f5ab289eb28b7dd17d68c697bd95f720c0fa3255c2b63859"
+  },
+  "choices_seed": 205171,
+  "control": "observed",
+  "id_seed": 205171,
+  "index": {
+    "K-0144782d1bb35b64bd0b54b3": {
+      "item": "K5224",
+      "key": {
+        "answer": [
+          "尤虚",
+          "尤妙",
+          "观奇"
+        ],
+        "id": "K5224",
+        "variants": [
+          [
+            "尤虛",
+            "尤妙",
+            "觀奇"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5224",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "作者把误差归在观奇项，虚、妙两种相反情况须按题设排列。",
+        "refs": [
+          {
+            "anchor": "七曰觀奇有二尤之失",
+            "end": 83,
+            "locator": "七缪·分篇录文·总列",
+            "role": "basis",
+            "source_id": "ws/人物誌/七繆",
+            "start": 74
+          },
+          {
+            "anchor": "故尤妙之人，含精於內，外無飾姿；尤虛之人，碩言瑰姿，內實乖反",
+            "end": 1517,
+            "locator": "七缪·分篇录文·第七条",
+            "role": "basis",
+            "source_id": "ws/人物誌/七繆",
+            "start": 1487
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "面相",
+          "神态"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "尤虚",
+          "尤妙",
+          "观奇"
+        ],
+        "unit": "D-Seven-extreme"
+      }
+    },
+    "K-0577e548d2a348f110370dc5": {
+      "item": "K3010",
+      "key": {
+        "answer": [
+          "音",
+          "声"
+        ],
+        "id": "K3010",
+        "variants": [
+          [
+            "音",
+            "聲"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3010",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "歇处取音，发处取声。沿用原段定义。",
+        "refs": [
+          {
+            "anchor": "聲與音不同。聲主張，尋發處見；音主斂，尋歇處見",
+            "end": 2676,
+            "locator": "声音章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 2653
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "声相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "音",
+          "声"
+        ],
+        "unit": "BING-声音章"
+      }
+    },
+    "K-084d2e145914bfaf81ff3a38": {
+      "item": "K3006",
+      "key": {
+        "answer": [
+          "情态",
+          "精神"
+        ],
+        "id": "K3006",
+        "variants": [
+          [
+            "情態",
+            "精神"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3006",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "原段把乍见配情态，久注配精神。",
+        "refs": [
+          {
+            "anchor": "久注觀人精神，乍見觀人情態",
+            "end": 1843,
+            "locator": "情态章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 1830
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "神态"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "情态",
+          "精神"
+        ],
+        "unit": "BING-情态章"
+      }
+    },
+    "K-08a3671646c035e2adb9cd66": {
+      "item": "K3002",
+      "key": {
+        "answer": [
+          "天庭骨",
+          "枕骨",
+          "太阳骨"
+        ],
+        "id": "K3002",
+        "variants": [
+          [
+            "天庭骨",
+            "枕骨",
+            "太陽骨"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3002",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "由九项缩为五项再区分头与面。眉骨、颧骨归面部。",
+        "refs": [
+          {
+            "anchor": "在頭以天庭骨、枕骨、太陽骨為主；在面以眉骨、顴骨為主",
+            "end": 851,
+            "locator": "神骨章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 825
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "面相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "天庭骨",
+          "枕骨",
+          "太阳骨"
+        ],
+        "unit": "BING-神骨章"
+      }
+    },
+    "K-0b03db0f1995bc30375ef5e8": {
+      "item": "K3011",
+      "key": {
+        "answer": [
+          "黄",
+          "白"
+        ],
+        "id": "K3011",
+        "variants": [
+          [
+            "黃",
+            "白"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3011",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "采用七篇本此段，不能根据另一套四时五行配色替换。",
+        "refs": [
+          {
+            "anchor": "有一年之氣色，春青、夏紅、秋黃、冬白是也",
+            "end": 3091,
+            "locator": "气色章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 3071
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "气色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "黄",
+          "白"
+        ],
+        "unit": "BING-气色章"
+      }
+    },
+    "K-0bfa09a5dc6acea60b5c0cf4": {
+      "item": "K3008",
+      "key": {
+        "answer": "眉梢处有反光",
+        "id": "K3008",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3008",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "杪为末梢，彩依本段特指梢端反光。",
+        "refs": [
+          {
+            "anchor": "眉尚彩，彩者，杪處反光是也",
+            "end": 2255,
+            "locator": "须眉章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 2242
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "面相",
+          "眉相",
+          "须相"
+        ],
+        "task": "interpretation",
+        "truth": "眉梢处有反光",
+        "unit": "BING-须眉章"
+      }
+    },
+    "K-0f430018f9d40e453fa459a7": {
+      "item": "K4201",
+      "key": {
+        "answer": [
+          "spatulate",
+          "square"
+        ],
+        "id": "K4201",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "以 1892 年英文第六版当页手绘图、图下题名和图版目录为准。",
+        "family": "Heron-Allen 手相学手册第六版",
+        "id": "K4201",
+        "image_hashes": {
+          "h2.png": "197497fef1984d791de85b040ddca7526f845607c0369776213a49bffd09bd4e",
+          "h4.png": "542ece961061ecab938fa823ff087ca5fad161d5c7c8b7f631d928ce234bbfae"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "铲形与方形在图版目录分别列作第二、四型。以图下的第一题名为准，active 和 useful 为副名。 原扫描近书脊处可能截去少量轮廓，保留所见。",
+        "refs": [
+          {
+            "asset": "h2.png",
+            "box": [
+              42,
+              26,
+              718,
+              915
+            ],
+            "gray_sha256": "1a105a7bae812a000464b3f2e1a511d08f82105a8408b58e0b40b4e21fd2b2a9",
+            "locator": "Plate II · The Spatulate, or Active Hand",
+            "pdf_page": 150,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "asset": "h4.png",
+            "box": [
+              42,
+              26,
+              718,
+              915
+            ],
+            "gray_sha256": "14f4e14d439fff4382ec31e8dc14bc6645c517a9273e7e8aeb89aa6595437715",
+            "locator": "Plate IV · The Square, or Useful Hand",
+            "pdf_page": 163,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "locator": "原书第 13 页 List of Illustrations，图版 I–IX 对照",
+            "pdf_page": 22,
+            "role": "basis",
+            "source_id": "src/b28125721.pdf"
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "手形",
+          "图式"
+        ],
+        "task": "plate",
+        "truth": [
+          "spatulate",
+          "square"
+        ],
+        "unit": "ALLEN-HandTypes"
+      }
+    },
+    "K-1619c2509bfeb733fd24635c": {
+      "item": "K4301",
+      "key": {
+        "answer": 16,
+        "id": "K4301",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "按所附和刻本的栏线和行序。仅限此本，按读者方向计列。",
+        "family": "京都文化四年刊相书及同版后印",
+        "id": "K4301",
+        "image_hashes": {
+          "j1.jpg": "fbdb9a916b56a8a3930672af49001336915c993f69a706aec54487e491e0f90c"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "上栏第一至五格依次三、三、二、三、五册。其余四格明书未刻。合计十六册，不能据此断定存世册数。",
+        "refs": [
+          {
+            "asset": "j1.jpg",
+            "box": [
+              0,
+              0,
+              760,
+              1136
+            ],
+            "gray_sha256": "62473f42764d1597cd49b04ddac020a8042ec0d683064d6cd3ff179d14202c44",
+            "locator": "相书目录上栏，右起第一至第九格，界线以上",
+            "raster": [
+              760,
+              1136
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/L0025711a.jpg"
+          },
+          {
+            "locator": "description 末册附刊者相书目录，items 及 identifiers 所列图号和许可",
+            "role": "context",
+            "source_id": "src/wc_ud65umr8.json"
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "图像史",
+          "版本",
+          "书目"
+        ],
+        "task": "plate",
+        "truth": 16,
+        "unit": "JAPAN12-附目"
+      }
+    },
+    "K-1cdc6b33810af31f2cfb4c49": {
+      "item": "K4302",
+      "key": {
+        "answer": [
+          "伏吟",
+          "反吟"
+        ],
+        "id": "K4302",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "按所附和刻本的栏线和行序。仅限此本，按读者方向计列。",
+        "family": "京都文化四年刊相书及同版后印",
+        "id": "K4302",
+        "image_hashes": {
+          "j2.jpg": "eb7c497d3fbb64c8dec589eacc34e44d2912c6d312ede6de585d3d0ddaa78aa5"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "图下先说三弯，再说三曲。题目次序相反，取三曲配伏吟、三弯配反吟。",
+        "refs": [
+          {
+            "asset": "j2.jpg",
+            "box": [
+              0,
+              0,
+              760,
+              1182
+            ],
+            "gray_sha256": "66938b6f1708eac506d1ac1d5b2b90f54aff96ac4cb6dc63efb7628f103c38a0",
+            "locator": "鼻形图最左栏，图下右行前二句",
+            "raster": [
+              760,
+              1182
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/L0025712a.jpg"
+          },
+          {
+            "locator": "description 末册附刊者相书目录，items 及 identifiers 所列图号和许可",
+            "role": "context",
+            "source_id": "src/wc_ud65umr8.json"
+          }
+        ],
+        "skill": "图文定位",
+        "split": "holdout",
+        "tags": [
+          "图像史",
+          "面相",
+          "鼻相"
+        ],
+        "task": "plate",
+        "truth": [
+          "伏吟",
+          "反吟"
+        ],
+        "unit": "JAPAN12-鼻形"
+      }
+    },
+    "K-23154eeb7caad2cf3c58d991": {
+      "item": "K4204",
+      "key": {
+        "answer": [
+          "Instinct",
+          "Reason",
+          "Intuition"
+        ],
+        "id": "K4204",
+        "variants": [
+          [
+            "instinct",
+            "reason",
+            "intuition"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "以 1892 年英文第六版当页手绘图、图下题名和图版目录为准。",
+        "family": "Heron-Allen 手相学手册第六版",
+        "id": "K4204",
+        "image_hashes": {
+          "h7.png": "a789871d733496b528a9e472149576ab040cc092dbdf4ccb94c07faaa45b1a22"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "字样由下向上为 Instinct、Reason、Intuition。Material Order 在另一侧。",
+        "refs": [
+          {
+            "asset": "h7.png",
+            "box": [
+              34,
+              28,
+              742,
+              975
+            ],
+            "gray_sha256": "c6c19fff6ad82c869fe61500f5575677249809b3b6fec2c25b48ff76b2e23050",
+            "locator": "Plate VII · The Map of the Hand · 无名指之右",
+            "pdf_page": 196,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "locator": "原书第 13 页 List of Illustrations，图版 I–IX 对照",
+            "pdf_page": 22,
+            "role": "basis",
+            "source_id": "src/b28125721.pdf"
+          }
+        ],
+        "skill": "图文定位",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "图式",
+          "星曜"
+        ],
+        "task": "plate",
+        "truth": [
+          "Instinct",
+          "Reason",
+          "Intuition"
+        ],
+        "unit": "ALLEN-Map"
+      }
+    },
+    "K-233b3d78b824031e6a49a677": {
+      "item": "K5106",
+      "key": {
+        "answer": [
+          "闻见之不众",
+          "论议之卑"
+        ],
+        "id": "K5106",
+        "variants": [
+          [
+            "聞見之不眾",
+            "論議之卑"
+          ],
+          [
+            "聞見之不衆",
+            "論議之卑"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5106",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "原文把问题归于闻见和论议，两项保留之字，删去句末的尔。",
+        "refs": [
+          {
+            "anchor": "後世言惡必考桀紂為證〉是非容貌之患也聞見之不衆論議之卑爾",
+            "end": 1298,
+            "locator": "非相篇·四库本杨倞注·桀纣段末",
+            "role": "basis",
+            "source_id": "ws/荀子 (四庫全書本)/卷03",
+            "start": 1270
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "面相",
+          "形相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "闻见之不众",
+          "论议之卑"
+        ],
+        "unit": "D-X-reverse"
+      }
+    },
+    "K-30a48149f0847731a91182c1": {
+      "item": "K5111",
+      "key": {
+        "answer": "容器有量，爵位有差，超过相应界限会失其所受",
+        "id": "K5111",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5111",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "盛物过量与爵位过差平行。器物摆放位置属于前一个比喻。",
+        "refs": [
+          {
+            "anchor": "器之盛物有斗石之量猶人爵有髙下之差也器過其量物溢棄遺爵過其差死亡不存",
+            "end": 3340,
+            "locator": "骨相篇·四库本·盛物段",
+            "role": "basis",
+            "source_id": "ws/論衡 (四庫全書本)/卷03",
+            "start": 3306
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "骨相"
+        ],
+        "task": "interpretation",
+        "truth": "容器有量，爵位有差，超过相应界限会失其所受",
+        "unit": "D-L-limit"
+      }
+    },
+    "K-36960206256e65b37afa162c": {
+      "item": "K5203",
+      "key": {
+        "answer": [
+          "金水",
+          "火日"
+        ],
+        "id": "K5203",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5203",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "题目把原文两个譬喻的先后颠倒，内映取金水。",
+        "refs": [
+          {
+            "anchor": "猶火日外照不能内見金水内暎不能外光",
+            "end": 537,
+            "locator": "九徴第一·四库本刘昞注·内外照映",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 520
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "目相",
+          "五行"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "金水",
+          "火日"
+        ],
+        "unit": "D-R-fire"
+      }
+    },
+    "K-41b54d226c4861d096ec7106": {
+      "item": "K5205",
+      "key": {
+        "answer": [
+          "通微",
+          "弘毅",
+          "勇敢"
+        ],
+        "id": "K5205",
+        "variants": [
+          [
+            "通㣲",
+            "𢎞毅",
+            "勇敢"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5205",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "三项是正文谓之句，不填后文仁、义、智等一字德目。",
+        "refs": [
+          {
+            "anchor": "色平而暢者謂之通㣲",
+            "end": 856,
+            "locator": "九徴第一·四库本刘昞注·色",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 847
+          },
+          {
+            "anchor": "骨植而柔者謂之𢎞毅",
+            "end": 715,
+            "locator": "九徴第一·四库本刘昞注·骨",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 706
+          },
+          {
+            "anchor": "筋勁而精者謂之勇敢",
+            "end": 821,
+            "locator": "九徴第一·四库本刘昞注·筋",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 812
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "气色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "通微",
+          "弘毅",
+          "勇敢"
+        ],
+        "unit": "D-R-virtue"
+      }
+    },
+    "K-446e7c66d5449f3c79a1c6f2": {
+      "item": "K5113",
+      "key": {
+        "answer": [
+          "内",
+          "声气"
+        ],
+        "id": "K5113",
+        "variants": [
+          [
+            "內",
+            "聲氣"
+          ],
+          [
+            "内",
+            "聲氣"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5113",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "两组相对的是内外、形体与声气。这是作者对反例的解释。",
+        "refs": [
+          {
+            "anchor": "相或在内或在外或在形體或在聲氣察外者遺其内在形體者亡其聲氣",
+            "end": 3735,
+            "locator": "骨相篇·四库本·篇末反驳",
+            "role": "basis",
+            "source_id": "ws/論衡 (四庫全書本)/卷03",
+            "start": 3706
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "形相",
+          "声相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "内",
+          "声气"
+        ],
+        "unit": "D-L-miss"
+      }
+    },
+    "K-4709f736997740f745fadb40": {
+      "item": "K4202",
+      "key": {
+        "answer": [
+          "pointed",
+          "conic"
+        ],
+        "id": "K4202",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "以 1892 年英文第六版当页手绘图、图下题名和图版目录为准。",
+        "family": "Heron-Allen 手相学手册第六版",
+        "id": "K4202",
+        "image_hashes": {
+          "h3.png": "0cde40d412b9de7faf9ca3630cece6d4e936a60973247f94b3a4ef009c164992",
+          "h6.png": "4a6458d38a0c23153a36401f08ede77d01f2a6f23c4c8a6e060c499a3e3bc683"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "第一幅题名 Pointed，第二幅题名 Conic。二者不能仅凭指端都变窄而合并。 原扫描近书脊处可能截去少量轮廓，保留所见。",
+        "refs": [
+          {
+            "asset": "h6.png",
+            "box": [
+              42,
+              26,
+              718,
+              915
+            ],
+            "gray_sha256": "97969fc2347454ad11a6d225e054935665e6c2ab2eb32bf49d803db0c803505d",
+            "locator": "Plate VI · The Pointed, or Psychic Hand",
+            "pdf_page": 174,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "asset": "h3.png",
+            "box": [
+              42,
+              26,
+              718,
+              915
+            ],
+            "gray_sha256": "e775d09cc9f71b99f521e405017f19b54325daf0eaed3d028bbba5015d5c6522",
+            "locator": "Plate III · The Conic, or Artistic Hand",
+            "pdf_page": 158,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "locator": "原书第 13 页 List of Illustrations，图版 I–IX 对照",
+            "pdf_page": 22,
+            "role": "basis",
+            "source_id": "src/b28125721.pdf"
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "手形",
+          "图式"
+        ],
+        "task": "plate",
+        "truth": [
+          "pointed",
+          "conic"
+        ],
+        "unit": "ALLEN-HandTypes"
+      }
+    },
+    "K-49bbf14700b1a71b3e700eda": {
+      "item": "K5214",
+      "key": {
+        "answer": [
+          "骨",
+          "神",
+          "筋",
+          "精"
+        ],
+        "id": "K5214",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5214",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "原文以骨为植、神为质、筋为势、精为实所系，不能把强弱与勇怯两列颠倒。",
+        "refs": [
+          {
+            "anchor": "平陂之質在於神，明暗之實在於精，勇怯之勢在於筋，彊弱之植在於骨",
+            "end": 1707,
+            "locator": "九徵·分篇录文·篇末总表前四",
+            "role": "basis",
+            "source_id": "ws/人物誌/九徵",
+            "start": 1676
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "形神",
+          "神色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "骨",
+          "神",
+          "筋",
+          "精"
+        ],
+        "unit": "D-R-grid"
+      }
+    },
+    "K-4c66f9ac5b364b21192ab8a6": {
+      "item": "K5109",
+      "key": {
+        "answer": [
+          "表候",
+          "骨法",
+          "斗斛"
+        ],
+        "id": "K5109",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5109",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "前一句给出斗斛的比喻，后一句反过来界定表候。",
+        "refs": [
+          {
+            "anchor": "察表候以知命猶察斗斛以知容矣表候者骨法之謂也",
+            "end": 1765,
+            "locator": "骨相篇·四库本·首段",
+            "role": "basis",
+            "source_id": "ws/論衡 (四庫全書本)/卷03",
+            "start": 1743
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "形相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "表候",
+          "骨法",
+          "斗斛"
+        ],
+        "unit": "D-L-measure"
+      }
+    },
+    "K-4d2169ef863b98a248136ed4": {
+      "item": "K5213",
+      "key": {
+        "answer": [
+          "愚",
+          "木",
+          "荡",
+          "力"
+        ],
+        "id": "K5213",
+        "variants": [
+          [
+            "愚",
+            "木",
+            "蕩",
+            "力"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5213",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "这些结字都在正文，小注另有说明，不能拿注中的近义评语替代。",
+        "refs": [
+          {
+            "anchor": "直而不柔則木",
+            "end": 1444,
+            "locator": "九徴第一·四库本刘昞注·直",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1438
+          },
+          {
+            "anchor": "勁而不精則力",
+            "end": 1460,
+            "locator": "九徴第一·四库本刘昞注·劲",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1454
+          },
+          {
+            "anchor": "固而不端則愚",
+            "end": 1476,
+            "locator": "九徴第一·四库本刘昞注·固",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1470
+          },
+          {
+            "anchor": "暢而不平則蕩",
+            "end": 1508,
+            "locator": "九徴第一·四库本刘昞注·畅",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1502
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "形相",
+          "神态"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "愚",
+          "木",
+          "荡",
+          "力"
+        ],
+        "unit": "D-R-excess"
+      }
+    },
+    "K-4fe48a10cad42af31fb1f77d": {
+      "item": "K5202",
+      "key": {
+        "answer": [
+          "平淡",
+          "聪明"
+        ],
+        "id": "K5202",
+        "variants": [
+          [
+            "平淡",
+            "聰明"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5202",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "正文先察平淡，再求聪明。中和是该段的上位概念。",
+        "refs": [
+          {
+            "anchor": "觀人察質必先察其平淡而後求其聰明",
+            "end": 325,
+            "locator": "九徴第一·四库本刘昞注·先察后求",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 309
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "形神"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "平淡",
+          "聪明"
+        ],
+        "unit": "D-R-neutral"
+      }
+    },
+    "K-51598edb08c2c75d06398ff0": {
+      "item": "K4205",
+      "key": {
+        "answer": [
+          "ascending",
+          "descending",
+          "chained"
+        ],
+        "id": "K4205",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "以 1892 年英文第六版当页手绘图、图下题名和图版目录为准。",
+        "family": "Heron-Allen 手相学手册第六版",
+        "id": "K4205",
+        "image_hashes": {
+          "h8.png": "c3c88af1b56334f9813ce912b121d714c9d60e14e64194c4d26d606d54b59709"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "图下左题签写明上行和下行的分枝，右题签用 Chained。右图属于线的状况，勿与独立格状符号混淆。",
+        "refs": [
+          {
+            "asset": "h8.png",
+            "box": [
+              119,
+              345,
+              716,
+              479
+            ],
+            "gray_sha256": "0ba56524870a147de130274dfc543958ae2064452e18defb400f5aa2a3754587",
+            "locator": "Plate VIII 局部 · 左 a、b 分枝与右 Fig.6",
+            "pdf_page": 207,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "locator": "原书第 13 页 List of Illustrations，图版 I–IX 对照",
+            "pdf_page": 22,
+            "role": "basis",
+            "source_id": "src/b28125721.pdf"
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "图式"
+        ],
+        "task": "plate",
+        "truth": [
+          "ascending",
+          "descending",
+          "chained"
+        ],
+        "unit": "ALLEN-LineConditions"
+      }
+    },
+    "K-52eaa7540a3df7360000db0e": {
+      "item": "K5218",
+      "key": {
+        "answer": [
+          "志质",
+          "至质"
+        ],
+        "id": "K5218",
+        "variants": [
+          [
+            "志質",
+            "至質"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5218",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "同一份录文的概列用志、展开用至。只核本次修订，不判断哪一字较古。",
+        "refs": [
+          {
+            "anchor": "三曰觀其志質，以知其名",
+            "end": 50,
+            "locator": "八观·分篇录文·开头第三条",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 39
+          },
+          {
+            "anchor": "何謂觀其至質，以知其名",
+            "end": 815,
+            "locator": "八观·分篇录文·第三条展开",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 804
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "版本"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "志质",
+          "至质"
+        ],
+        "unit": "D-Eight-head"
+      }
+    },
+    "K-54d3a7a8790543af3df45d0e": {
+      "item": "K5221",
+      "key": {
+        "answer": [
+          "辞不敏",
+          "中有违"
+        ],
+        "id": "K5221",
+        "variants": [
+          [
+            "辭不敏",
+            "中有違"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5221",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "先辨是言违还是色不从。把两种方向互换会颠倒答案。",
+        "refs": [
+          {
+            "anchor": "其言甚懌，而精色不從者，中有違也；其言有違，而精色可信者，辭不敏也",
+            "end": 721,
+            "locator": "八观·分篇录文·言与精色相违",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 688
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "神态"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "辞不敏",
+          "中有违"
+        ],
+        "unit": "D-Eight-speech"
+      }
+    },
+    "K-59d7f2c2d04106567b0971c6": {
+      "item": "K4102",
+      "key": {
+        "answer": [
+          "白羊座",
+          "金牛座",
+          "双子座"
+        ],
+        "id": "K4102",
+        "variants": [
+          [
+            "白羊座",
+            "金牛座",
+            "雙子座"
+          ],
+          [
+            "牡羊座",
+            "金牛座",
+            "雙子座"
+          ],
+          [
+            "牡羊座",
+            "金牛座",
+            "双子座"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "英国 1648 年手稿所用图式。用今天通行的中文星座名作答，只看指定位置。",
+        "family": "英格兰 1648 年掌相手稿",
+        "id": "K4102",
+        "image_hashes": {
+          "c2.png": "604f2b6067cc98e006dc91dffa7933acaee593d2212057c511ffb1f2e5279c76"
+        },
+        "level": "原手稿图·读图",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "由上而下辨认 ♈、♉、♊，最上方另有木星。排除掌面的附记和边栏短语。",
+        "refs": [
+          {
+            "asset": "c2.png",
+            "box": [
+              420,
+              807,
+              3410,
+              3110
+            ],
+            "gray_sha256": "4283a039e23a98fad7e114de543c916c53eb33695bf022091c13ddc477afe10c",
+            "locator": "MS.8727 方格掌图 · 食指三节，木星符号下方起",
+            "raster": [
+              3760,
+              5600
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/L0068573.jpg"
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "图式",
+          "星曜"
+        ],
+        "task": "plate",
+        "truth": [
+          "白羊座",
+          "金牛座",
+          "双子座"
+        ],
+        "unit": "WC-MS8727"
+      }
+    },
+    "K-63935172f574442b84469aa2": {
+      "item": "K5219",
+      "key": {
+        "answer": [
+          "辞旨",
+          "应赞",
+          "善丑",
+          "能否"
+        ],
+        "id": "K5219",
+        "variants": [
+          [
+            "辭旨",
+            "應贊",
+            "善醜",
+            "能否"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5219",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "甲观察辞旨，乙观察应赞。正文用善丑对能否。",
+        "refs": [
+          {
+            "anchor": "必觀其辭旨，察其應贊。夫觀其辭旨，猶聽音之善醜；察其應贊，猶視智之能否也",
+            "end": 485,
+            "locator": "八观·分篇录文·感变段首",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 449
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "神态"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "辞旨",
+          "应赞",
+          "善丑",
+          "能否"
+        ],
+        "unit": "D-Eight-response"
+      }
+    },
+    "K-66081c72c7f551c83426ad2d": {
+      "item": "K5117",
+      "key": {
+        "answer": "可以推及所能达到的极限，无法促成它必然实现",
+        "id": "K5117",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5117",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "作者把能期与能使分开。列举肥土、良马，说明具备条件和落实有别。",
+        "refs": [
+          {
+            "anchor": "相者能期其所極不能使之必至十種之地膏壤雖肥弗耕不穫千里之馬骨法雖具弗策不致",
+            "end": 2374,
+            "locator": "相列第二十七·四库本·材木之后",
+            "role": "basis",
+            "source_id": "ws/潛夫論 (四庫全書本)/卷06",
+            "start": 2337
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "形相"
+        ],
+        "task": "interpretation",
+        "truth": "可以推及所能达到的极限，无法促成它必然实现",
+        "unit": "D-Q-limit"
+      }
+    },
+    "K-68975b50c7386207810d0d72": {
+      "item": "K5116",
+      "key": {
+        "answer": [
+          "榆",
+          "檀",
+          "舆"
+        ],
+        "id": "K5116",
+        "variants": [
+          [
+            "榆",
+            "檀",
+            "輿"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5116",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "毂为轮心，原段以榆作毂、檀作辐、曲者为舆。",
+        "refs": [
+          {
+            "anchor": "巧匠因象各有所授曲者宜為輿檀宜作輻榆宜作轂",
+            "end": 2317,
+            "locator": "相列第二十七·四库本·材木譬喻",
+            "role": "basis",
+            "source_id": "ws/潛夫論 (四庫全書本)/卷06",
+            "start": 2296
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "形相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "榆",
+          "檀",
+          "舆"
+        ],
+        "unit": "D-Q-wood"
+      }
+    },
+    "K-6c28f8b36247695ab046c223": {
+      "item": "K5209",
+      "key": {
+        "answer": [
+          "清畅",
+          "回衍"
+        ],
+        "id": "K5209",
+        "variants": [
+          [
+            "清暢",
+            "回衍"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5209",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "小注的清而亮和正文列出的清畅不能混填。",
+        "refs": [
+          {
+            "anchor": "有和平之聲有清暢之聲有回衍之聲",
+            "end": 1237,
+            "locator": "九徴第一·四库本刘昞注·三声",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1222
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "声相",
+          "气色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "清畅",
+          "回衍"
+        ],
+        "unit": "D-R-voices"
+      }
+    },
+    "K-6c92b0f9d7c8b7b9a1a0140b": {
+      "item": "K5212",
+      "key": {
+        "answer": [
+          "煜",
+          "晔"
+        ],
+        "id": "K5212",
+        "variants": [
+          [
+            "煜",
+            "曄"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5212",
+        "level": "多篇或多本辨析",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "甲作煜，乙作曄。这里是录文差异，校释时不可当作简繁字互换。",
+        "refs": [
+          {
+            "anchor": "勇膽之精煜然以彊",
+            "end": 1376,
+            "locator": "九徴第一·四库本刘昞注·甲本勇胆句",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1368
+          },
+          {
+            "anchor": "勇膽之精，曄然以彊",
+            "end": 1533,
+            "locator": "九徵·分篇录文·乙本勇胆句",
+            "role": "basis",
+            "source_id": "ws/人物誌/九徵",
+            "start": 1524
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "目相",
+          "神色",
+          "版本"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "煜",
+          "晔"
+        ],
+        "unit": "D-R-radiance"
+      }
+    },
+    "K-6e87df6b19fe6742a9415d03": {
+      "item": "K5104",
+      "key": {
+        "answer": "存原数，另记或疑误脱",
+        "id": "K5104",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5104",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "先按狭长解释，另引或说存疑，注中没有替代数值。",
+        "refs": [
+          {
+            "anchor": "靣長三尺廣三寸言其狹而長甚也鼻目耳雖皆具而相去踈逺所以為異名動天下言天下皆知其賢或曰狹長如此不近人情恐文句誤脫也",
+            "end": 442,
+            "locator": "非相篇·四库本杨倞注·公孙吕注",
+            "role": "basis",
+            "source_id": "ws/荀子 (四庫全書本)/卷03",
+            "start": 386
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "面相",
+          "版本"
+        ],
+        "task": "interpretation",
+        "truth": "存原数，另记或疑误脱",
+        "unit": "D-X-length"
+      }
+    },
+    "K-7920189e8aea60d54fc3cd55": {
+      "item": "K4206",
+      "key": {
+        "answer": [
+          "island",
+          "triangle"
+        ],
+        "id": "K4206",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "以 1892 年英文第六版当页手绘图、图下题名和图版目录为准。",
+        "family": "Heron-Allen 手相学手册第六版",
+        "id": "K4206",
+        "image_hashes": {
+          "h9.png": "ba97241431444c52273352848d7201de0d46ef0b0b82d238772b4ad82735123a"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "左边梭形图在本版定为 Island，右边三个三角画法同属 Triangle。邻图 Circle 另列。",
+        "refs": [
+          {
+            "asset": "h9.png",
+            "box": [
+              327,
+              546,
+              425,
+              915
+            ],
+            "gray_sha256": "f30e164dc9a72d26bbcbe382b98bdee8e165382a043523de64af4cd7cfec224c",
+            "locator": "Plate IX · Fig.14 和 Fig.15，扫描横置，顺时针旋转后截取",
+            "pdf_page": 211,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 90,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "locator": "原书第 13 页 List of Illustrations，图版 I–IX 对照",
+            "pdf_page": 22,
+            "role": "basis",
+            "source_id": "src/b28125721.pdf"
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "图式"
+        ],
+        "task": "plate",
+        "truth": [
+          "island",
+          "triangle"
+        ],
+        "unit": "ALLEN-Signs"
+      }
+    },
+    "K-7abcced234fb555bfea59efa": {
+      "item": "K4303",
+      "key": {
+        "answer": [
+          "文化",
+          "明治",
+          "上卷"
+        ],
+        "id": "K4303",
+        "variants": [
+          [
+            "文化",
+            "明治",
+            "卷上"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "目录线索只定年号。原刻、旧版后印和残存册数分栏记录。两机构所记物件不作同一册。",
+        "family": "京都文化四年刊相书及同版后印",
+        "id": "K4303",
+        "level": "两馆书目互校",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "原版为文化四年。馆方说明写明东京中川氏明治间用旧版印行，另部同书坊本的著录与之相符。日本书目所记三册完本不能代替馆藏残本。",
+        "refs": [
+          {
+            "locator": "production 与 description，京都原刊三册",
+            "role": "basis",
+            "source_id": "src/wc_ud65umr8.json"
+          },
+          {
+            "locator": "production 与 description，旧板后印、缺首卷与原刊记",
+            "role": "basis",
+            "source_id": "src/wc_st8g4693.json"
+          },
+          {
+            "locator": "出版者与出版年，文化四年梅村伊兵衛等四肆",
+            "role": "basis",
+            "source_id": "src/cinii1807.html"
+          },
+          {
+            "locator": "出版年、刊记及册数，明治年間中川仁三郎",
+            "role": "basis",
+            "source_id": "src/ciniimeiji.html"
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "图像史",
+          "版本",
+          "辨伪"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "文化",
+          "明治",
+          "上卷"
+        ],
+        "unit": "JAPAN12-附目"
+      }
+    },
+    "K-81f4a3dc2506adde6df253e2": {
+      "item": "K3009",
+      "key": {
+        "answer": [
+          "唇",
+          "齿",
+          "舌",
+          "喉",
+          "丹田"
+        ],
+        "id": "K3009",
+        "variants": [
+          [
+            "唇",
+            "齒",
+            "舌",
+            "喉",
+            "丹田"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3009",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "从唇到丹田逆读，辨与转分属齿、舌。",
+        "refs": [
+          {
+            "anchor": "始於丹田，發於喉，轉於舌，辨於齒，出於唇",
+            "end": 2612,
+            "locator": "声音章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 2592
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "声相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "唇",
+          "齿",
+          "舌",
+          "喉",
+          "丹田"
+        ],
+        "unit": "BING-声音章"
+      }
+    },
+    "K-833f1fab94176a3915f8a641": {
+      "item": "K3003",
+      "key": {
+        "answer": "金带火、水带土、木带金",
+        "id": "K3003",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3003",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "每对中的前项是本段举出的逆合，交换主次会改变归类。",
+        "refs": [
+          {
+            "anchor": "金形帶火則然，火形帶金則三十死矣；水形帶土則然，土形帶水則孤寒老矣；木形帶金則然，金形帶木則刀劍隨身矣",
+            "end": 1178,
+            "locator": "刚柔章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 1127
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "刚柔"
+        ],
+        "task": "interpretation",
+        "truth": "金带火、水带土、木带金",
+        "unit": "BING-刚柔章"
+      }
+    },
+    "K-8bf924c38333b5e544f67c38": {
+      "item": "K5204",
+      "key": {
+        "answer": [
+          "血",
+          "筋",
+          "骨",
+          "肌",
+          "气"
+        ],
+        "id": "K5204",
+        "variants": [
+          [
+            "血",
+            "筋",
+            "骨",
+            "肌",
+            "氣"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5204",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "此本用木骨金筋，与其他传统的配法可能相异。",
+        "refs": [
+          {
+            "anchor": "其在體也木骨金筋火氣土肌水血五物之象也",
+            "end": 657,
+            "locator": "九徴第一·四库本刘昞注·五物之象",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 638
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "形相",
+          "五行"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "血",
+          "筋",
+          "骨",
+          "肌",
+          "气"
+        ],
+        "unit": "D-R-element"
+      }
+    },
+    "K-90b6ae58c28884cbd83e3706": {
+      "item": "K5220",
+      "key": {
+        "answer": [
+          "愠",
+          "妒惑",
+          "忧患",
+          "喜"
+        ],
+        "id": "K5220",
+        "variants": [
+          [
+            "慍",
+            "妒惑",
+            "憂患",
+            "喜"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5220",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "从后半句反查原文标题。妒惑与忧患在此各为一项，愠不是怒字。",
+        "refs": [
+          {
+            "anchor": "憂患之色，乏而且荒",
+            "end": 638,
+            "locator": "八观·分篇录文·忧患",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 629
+          },
+          {
+            "anchor": "喜色，愉然以懌；慍色，厲然以揚；妒惑之色，冒昧無常",
+            "end": 674,
+            "locator": "八观·分篇录文·喜愠妒惑",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 649
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "面相",
+          "气色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "愠",
+          "妒惑",
+          "忧患",
+          "喜"
+        ],
+        "unit": "D-Eight-color"
+      }
+    },
+    "K-9118c157ba94e6dfe3a739dc": {
+      "item": "K3005",
+      "key": {
+        "answer": "背圆、腹突坦、手温软、足丰满",
+        "id": "K3005",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3005",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "四处各有质地或形态要求。手另有曲若弯弓的附加描述。",
+        "refs": [
+          {
+            "anchor": "背宜圓，腹宜突坦，手宜溫軟，曲若彎弓，足宜豐滿",
+            "end": 1433,
+            "locator": "容貌章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 1410
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "手形"
+        ],
+        "task": "interpretation",
+        "truth": "背圆、腹突坦、手温软、足丰满",
+        "unit": "BING-容貌章"
+      }
+    },
+    "K-92fd9a654970a91425f54826": {
+      "item": "K5201",
+      "key": {
+        "answer": [
+          "阴阳",
+          "五行",
+          "元一"
+        ],
+        "id": "K5201",
+        "variants": [
+          [
+            "陰陽",
+            "五行",
+            "元一"
+          ],
+          [
+            "隂陽",
+            "五行",
+            "元一"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5201",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "立性接阴阳，著形接五行，为质接元一。",
+        "refs": [
+          {
+            "anchor": "莫不含元一以為質",
+            "end": 133,
+            "locator": "九徴第一·四库本刘昞注·含",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 125
+          },
+          {
+            "anchor": "禀隂陽以立性",
+            "end": 153,
+            "locator": "九徴第一·四库本刘昞注·禀",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 147
+          },
+          {
+            "anchor": "體五行而著形",
+            "end": 173,
+            "locator": "九徴第一·四库本刘昞注·体",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 167
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "神色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "阴阳",
+          "五行",
+          "元一"
+        ],
+        "unit": "D-R-substance"
+      }
+    },
+    "K-93d116b6668a471aa6f7f7f0": {
+      "item": "K5115",
+      "key": {
+        "answer": [
+          "部位",
+          "德行",
+          "气色",
+          "骨法"
+        ],
+        "id": "K5115",
+        "variants": [
+          [
+            "部位",
+            "德行",
+            "氣色",
+            "骨法"
+          ],
+          [
+            "部位",
+            "徳行",
+            "氣色",
+            "骨法"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5115",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "部位系时间、德行统摄三者，气色与骨法各有位置。",
+        "refs": [
+          {
+            "anchor": "夫骨法為祿相表氣色為吉凶𠉀部位為年時徳行為三者招",
+            "end": 2070,
+            "locator": "相列第二十七·四库本·四个为字段",
+            "role": "basis",
+            "source_id": "ws/潛夫論 (四庫全書本)/卷06",
+            "start": 2046
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "气色",
+          "面相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "部位",
+          "德行",
+          "气色",
+          "骨法"
+        ],
+        "unit": "D-Q-role"
+      }
+    },
+    "K-9b4636a2bcf0b289bfe2b0df": {
+      "item": "K5103",
+      "key": {
+        "answer": [
+          "姑",
+          "姑布",
+          "子卿"
+        ],
+        "id": "K5103",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5103",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "此注先明姓、名，又称有本无姑字。省文是校记，并非命读者把姓一律改短。",
+        "refs": [
+          {
+            "anchor": "姑布子卿〈姑布姓子卿名相趙襄子者或本無姑字〉",
+            "end": 121,
+            "locator": "非相篇·四库本杨倞注·开篇姓名小注",
+            "role": "basis",
+            "source_id": "ws/荀子 (四庫全書本)/卷03",
+            "start": 99
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "版本"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "姑",
+          "姑布",
+          "子卿"
+        ],
+        "unit": "D-X-note"
+      }
+    },
+    "K-9f28d57de7f496011e3d499a": {
+      "item": "K5107",
+      "key": {
+        "answer": [
+          "容",
+          "貌"
+        ],
+        "id": "K5107",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5107",
+        "level": "多篇或多本辨析",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "相似引语在甲用容，在乙用貌。题干只限定标点分篇本，不据此校改其他版本。",
+        "refs": [
+          {
+            "anchor": "以容取人乎，失之子羽",
+            "end": 1230,
+            "locator": "显学·分篇录文·容字",
+            "role": "basis",
+            "source_id": "ws/韓非子/顯學",
+            "start": 1220
+          },
+          {
+            "anchor": "以貌取人，失於子羽",
+            "end": 2614,
+            "locator": "骨相篇·标点分篇录文·貌字",
+            "role": "basis",
+            "source_id": "ws/論衡/11",
+            "start": 2605
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "面相",
+          "版本"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "容",
+          "貌"
+        ],
+        "unit": "D-H-loss"
+      }
+    },
+    "K-9f624e56d4922a066796ffa2": {
+      "item": "K5108",
+      "key": {
+        "answer": [
+          "试之官职",
+          "课其功伐"
+        ],
+        "id": "K5108",
+        "variants": [
+          [
+            "試之官職",
+            "課其功伐"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5108",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "试官职在先，课功伐在后。这里只还原原文用来替代观容的程序。",
+        "refs": [
+          {
+            "anchor": "觀容服，聽辭言，仲尼不能以必士；試之官職，課其功伐",
+            "end": 1425,
+            "locator": "显学·分篇录文·容服与实绩",
+            "role": "basis",
+            "source_id": "ws/韓非子/顯學",
+            "start": 1400
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "面相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "试之官职",
+          "课其功伐"
+        ],
+        "unit": "D-H-test"
+      }
+    },
+    "K-a2523b944c907fd8d76237c4": {
+      "item": "K3007",
+      "key": {
+        "answer": [
+          "疏懒态",
+          "狂态"
+        ],
+        "id": "K3007",
+        "variants": [
+          [
+            "疏懶態",
+            "狂態"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3007",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "两条都可能表现为随意。原文用坐立问答和衣履举止作区分。",
+        "refs": [
+          {
+            "anchor": "不衫不履，旁若無人，此狂態也。坐立自如，問答隨意，此疏懶態也",
+            "end": 1942,
+            "locator": "情态章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 1912
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "神态",
+          "形相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "疏懒态",
+          "狂态"
+        ],
+        "unit": "BING-情态章"
+      }
+    },
+    "K-a5c14d00c702e624946d2fa3": {
+      "item": "K5223",
+      "key": {
+        "answer": [
+          "烈名",
+          "任名",
+          "休名",
+          "能名"
+        ],
+        "id": "K5223",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5223",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "须依两项相合后的称谓，不凭单独的气清推断。",
+        "refs": [
+          {
+            "anchor": "骨直氣清，則休名生焉；氣清力勁，則烈名生焉；勁智精理，則能名生焉；智直彊愨，則任名生焉",
+            "end": 885,
+            "locator": "八观·分篇录文·四种名",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 842
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "骨相",
+          "气色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "烈名",
+          "任名",
+          "休名",
+          "能名"
+        ],
+        "unit": "D-Eight-name"
+      }
+    },
+    "K-ab0897b1380ffcbe671529a0": {
+      "item": "K5105",
+      "key": {
+        "answer": [
+          "眉",
+          "眸"
+        ],
+        "id": "K5105",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5105",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "注以麋为眉、牟为眸。不直接根据现代字面取义。",
+        "refs": [
+          {
+            "anchor": "靣無須麋〈麋與眉同〉",
+            "end": 1021,
+            "locator": "非相篇·四库本杨倞注·麋字注",
+            "role": "basis",
+            "source_id": "ws/荀子 (四庫全書本)/卷03",
+            "start": 1011
+          },
+          {
+            "anchor": "堯舜參牟子〈牟與眸同",
+            "end": 1097,
+            "locator": "非相篇·四库本杨倞注·牟字注",
+            "role": "basis",
+            "source_id": "ws/荀子 (四庫全書本)/卷03",
+            "start": 1087
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "面相",
+          "目相",
+          "眉相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "眉",
+          "眸"
+        ],
+        "unit": "D-X-gloss"
+      }
+    },
+    "K-ad61181137ede851b6ad8306": {
+      "item": "K5206",
+      "key": {
+        "answer": [
+          "安闲",
+          "劲固",
+          "进猛"
+        ],
+        "id": "K5206",
+        "variants": [
+          [
+            "安閒",
+            "勁固",
+            "進猛"
+          ],
+          [
+            "安閑",
+            "勁固",
+            "進猛"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5206",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "平理对应安闲，亮直对应劲固，休决对应进猛。",
+        "refs": [
+          {
+            "anchor": "心質亮直其儀勁固心質休决其儀進猛心質平理其儀安閒",
+            "end": 1130,
+            "locator": "九徴第一·四库本刘昞注·心质与仪",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1106
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "神态",
+          "神色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "安闲",
+          "劲固",
+          "进猛"
+        ],
+        "unit": "D-R-position"
+      }
+    },
+    "K-b04ae35cc692dfe911732e19": {
+      "item": "K5217",
+      "key": {
+        "answer": [
+          "偏材",
+          "德行",
+          "中庸"
+        ],
+        "id": "K5217",
+        "variants": [
+          [
+            "偏材",
+            "徳行",
+            "中庸"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5217",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "按题设的三度先后填，不能改填圣人、大雅、小雅等后续评价。",
+        "refs": [
+          {
+            "anchor": "兼徳而至謂之中庸",
+            "end": 2158,
+            "locator": "九徴第一·四库本刘昞注·兼德",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 2150
+          },
+          {
+            "anchor": "具體而㣲謂之徳行",
+            "end": 2208,
+            "locator": "九徴第一·四库本刘昞注·具体",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 2200
+          },
+          {
+            "anchor": "一至謂之偏材",
+            "end": 2245,
+            "locator": "九徴第一·四库本刘昞注·一至",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 2239
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "形神",
+          "神色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "偏材",
+          "德行",
+          "中庸"
+        ],
+        "unit": "D-R-final"
+      }
+    },
+    "K-b9bc2d2ed0a34110f68d8a9a": {
+      "item": "K5102",
+      "key": {
+        "answer": [
+          "小人",
+          "君子"
+        ],
+        "id": "K5102",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5102",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "正文先说乙，后说甲。分类依据是心术。",
+        "refs": [
+          {
+            "anchor": "形相雖惡而心術善無害為君子也形相雖善而心術惡無害為小人也",
+            "end": 237,
+            "locator": "非相篇·四库本杨倞注·分论正反两例",
+            "role": "basis",
+            "source_id": "ws/荀子 (四庫全書本)/卷03",
+            "start": 209
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "面相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "小人",
+          "君子"
+        ],
+        "unit": "D-X-pair"
+      }
+    },
+    "K-bb8c5d4b621c05f797e89c9e": {
+      "item": "K5118",
+      "key": {
+        "answer": [
+          "循行改尤",
+          "修善迎之"
+        ],
+        "id": "K5118",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5118",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "原文先祥后忧，题目要求交换次序。",
+        "refs": [
+          {
+            "anchor": "有智者見祥修善迎之其有憂色循行改尤",
+            "end": 2500,
+            "locator": "相列第二十七·四库本·五色与德行",
+            "role": "basis",
+            "source_id": "ws/潛夫論 (四庫全書本)/卷06",
+            "start": 2483
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "气色",
+          "神色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "循行改尤",
+          "修善迎之"
+        ],
+        "unit": "D-Q-conduct"
+      }
+    },
+    "K-c199c2c653dbbb90cea105b1": {
+      "item": "K4101",
+      "key": {
+        "answer": [
+          "指端",
+          "拇指侧",
+          "腕部"
+        ],
+        "id": "K4101",
+        "variants": [
+          [
+            "指端",
+            "拇指側",
+            "腕部"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "英国 1648 年手稿所用图式。用今天通行的中文星座名作答，只看指定位置。",
+        "family": "英格兰 1648 年掌相手稿",
+        "id": "K4101",
+        "image_hashes": {
+          "c1.png": "ef0b78f59267c0fb97e2d526c5d5461407f94b82163ae526cf9b22f694214d4a"
+        },
+        "level": "原手稿图·读图",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "手稿把 East 放在指端，North 放在拇指一侧，West 在腕下，朝向与现代上北地图不同。",
+        "refs": [
+          {
+            "asset": "c1.png",
+            "box": [
+              2130,
+              990,
+              4020,
+              3030
+            ],
+            "gray_sha256": "67711d394b92b86bc06c12ce70f014df8f2176906cf4f550fda283585fb7ac84",
+            "locator": "MS.8727 第 4 页右上图 · Zenith East / North / Nadir West",
+            "raster": [
+              4040,
+              5300
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/L0068571.jpg"
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "图式",
+          "方位"
+        ],
+        "task": "plate",
+        "truth": [
+          "指端",
+          "拇指侧",
+          "腕部"
+        ],
+        "unit": "WC-MS8727"
+      }
+    },
+    "K-c7ecc77e951b6dad5cd0aaa4": {
+      "item": "K5101",
+      "key": {
+        "answer": [
+          "择术",
+          "论心",
+          "相形"
+        ],
+        "id": "K5101",
+        "variants": [
+          [
+            "擇術",
+            "論心",
+            "相形"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5101",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "两层不如均以后者为优。此处术指道术。",
+        "refs": [
+          {
+            "anchor": "相形不如論心論心不如擇術〈術道術也〉",
+            "end": 194,
+            "locator": "非相篇·四库本杨倞注·两层不如",
+            "role": "basis",
+            "source_id": "ws/荀子 (四庫全書本)/卷03",
+            "start": 176
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "面相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "择术",
+          "论心",
+          "相形"
+        ],
+        "unit": "D-X-order"
+      }
+    },
+    "K-d1bad53040bf24e73774ea93": {
+      "item": "K4207",
+      "key": {
+        "answer": [
+          "腕端",
+          "指端"
+        ],
+        "id": "K4207",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "以 1892 年英文第六版当页手绘图、图下题名和图版目录为准。",
+        "family": "Heron-Allen 手相学手册第六版",
+        "id": "K4207",
+        "image_hashes": {
+          "h10.png": "08510104567adeec1105002b1c9fbffb8ad028f526bb1e300be5430e1cc32c2b"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "弧线上端标个位数、下端及腕，近直线由近腕的 5 增到指根下的 90。两列增序相反。",
+        "refs": [
+          {
+            "asset": "h10.png",
+            "box": [
+              106,
+              44,
+              714,
+              969
+            ],
+            "gray_sha256": "231937f4451d1baf28afb37824c119aef12ef3a18527a2574f1ef9e36ca6464b",
+            "locator": "Plate XI · Ages upon the Lines of Life and of Fortune",
+            "pdf_page": 237,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "locator": "原书第 14 页 List of Illustrations · XI",
+            "pdf_page": 23,
+            "role": "basis",
+            "source_id": "src/b28125721.pdf"
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "年序",
+          "图式"
+        ],
+        "task": "plate",
+        "truth": [
+          "腕端",
+          "指端"
+        ],
+        "unit": "ALLEN-Ages"
+      }
+    },
+    "K-d7750fbfb502fb2fd4d72dc8": {
+      "item": "K5216",
+      "key": {
+        "answer": "前者未必质平淡，后者未必仪正直",
+        "id": "K5216",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5216",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "两种表现各自只说明一部分条件。注文明说两种缺项，不能因两项表现就填齐全部九项。",
+        "refs": [
+          {
+            "anchor": "則偏雜之材也〈或聲清色懌而質不平淡或筋勁植固而儀不正直〉",
+            "end": 2046,
+            "locator": "九徴第一·四库本刘昞注·九征有违注",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 2018
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "气色",
+          "骨相"
+        ],
+        "task": "interpretation",
+        "truth": "前者未必质平淡，后者未必仪正直",
+        "unit": "D-R-mismatch"
+      }
+    },
+    "K-dab143ef8d529f4bfcf29d03": {
+      "item": "K5114",
+      "key": {
+        "answer": [
+          "手足",
+          "音声",
+          "行步",
+          "面部"
+        ],
+        "id": "K5114",
+        "variants": [
+          [
+            "手足",
+            "音聲",
+            "行步",
+            "面部"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5114",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "依本段四个欲字前的对象取词。上句‘或在声响’的声响不代题中音声。",
+        "refs": [
+          {
+            "anchor": "面部欲溥平潤澤手足欲深細明直行步欲安穏覆載音聲欲温和中宫",
+            "end": 2028,
+            "locator": "相列第二十七·四库本·四个欲字之前的对象",
+            "role": "basis",
+            "source_id": "ws/潛夫論 (四庫全書本)/卷06",
+            "start": 2000
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "面相",
+          "手相",
+          "足相",
+          "步态",
+          "声相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "手足",
+          "音声",
+          "行步",
+          "面部"
+        ],
+        "unit": "D-Q-parts"
+      }
+    },
+    "K-de59a10ac68db6782ff9c21a": {
+      "item": "K5210",
+      "key": {
+        "answer": [
+          "明达",
+          "温柔",
+          "矜奋"
+        ],
+        "id": "K5210",
+        "variants": [
+          [
+            "明達",
+            "溫柔",
+            "矜奮"
+          ],
+          [
+            "明逹",
+            "温柔",
+            "矜奮"
+          ],
+          [
+            "明達",
+            "温柔",
+            "矜奮"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5210",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "三项取色的形容，不能填下句中的目精形容。",
+        "refs": [
+          {
+            "anchor": "誠仁必有温柔之色誠勇必有矜奮之色誠智必有明逹之色",
+            "end": 1297,
+            "locator": "九徴第一·四库本刘昞注·仁勇智三色",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1273
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "面相",
+          "气色",
+          "神色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "明达",
+          "温柔",
+          "矜奋"
+        ],
+        "unit": "D-R-colors"
+      }
+    },
+    "K-e00f270974680bc9e93e1395": {
+      "item": "K5110",
+      "key": {
+        "answer": [
+          "彩",
+          "采"
+        ],
+        "id": "K5110",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5110",
+        "level": "多篇或多本辨析",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "两份录文此处一作彩，一作采。两字不能作为本题互通的答案。",
+        "refs": [
+          {
+            "anchor": "堯眉八彩舜目重瞳",
+            "end": 1787,
+            "locator": "骨相篇·四库本·四库本文字",
+            "role": "basis",
+            "source_id": "ws/論衡 (四庫全書本)/卷03",
+            "start": 1779
+          },
+          {
+            "anchor": "堯眉八采，舜目重瞳",
+            "end": 112,
+            "locator": "骨相篇·标点分篇录文·标点本文字",
+            "role": "basis",
+            "source_id": "ws/論衡/11",
+            "start": 103
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "眉相",
+          "版本"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "彩",
+          "采"
+        ],
+        "unit": "D-L-glyph"
+      }
+    },
+    "K-e7adaeaad8e3090f0db9356a": {
+      "item": "K5208",
+      "key": {
+        "answer": [
+          "吕",
+          "律"
+        ],
+        "id": "K5208",
+        "variants": [
+          [
+            "呂",
+            "律"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5208",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "吕对应和而平，律对应清而亮。",
+        "refs": [
+          {
+            "anchor": "夫氣合成聲聲應律吕〈清而亮者律和而平者吕〉",
+            "end": 1222,
+            "locator": "九徴第一·四库本刘昞注·律吕注",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1201
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "声相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "吕",
+          "律"
+        ],
+        "unit": "D-R-tone"
+      }
+    },
+    "K-f093dd5930d8e41efebd2fbb": {
+      "item": "K5222",
+      "key": {
+        "answer": [
+          "意愤溢",
+          "强所不然"
+        ],
+        "id": "K5222",
+        "variants": [
+          [
+            "意憤溢",
+            "彊所不然"
+          ],
+          [
+            "意憤溢",
+            "強所不然"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5222",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "一条在言未发，一条在言将发。强的古字按白名单处理。与言色相违同组。",
+        "refs": [
+          {
+            "anchor": "言未發而怒色先見者，意憤溢也；言將發而怒氣送之者，彊所不然也",
+            "end": 752,
+            "locator": "八观·分篇录文·言发先后",
+            "role": "basis",
+            "source_id": "ws/人物誌/八觀",
+            "start": 722
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "气色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "意愤溢",
+          "强所不然"
+        ],
+        "unit": "D-Eight-speech"
+      }
+    },
+    "K-f518da3a81ca0192be7f5a13": {
+      "item": "K4203",
+      "key": {
+        "answer": [
+          "elementary",
+          "knotty"
+        ],
+        "id": "K4203",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "以 1892 年英文第六版当页手绘图、图下题名和图版目录为准。",
+        "family": "Heron-Allen 手相学手册第六版",
+        "id": "K4203",
+        "image_hashes": {
+          "h1.png": "4e4b42c25e105fd01507face65a8c5a3ab48f3962e93f2735b950f216c7f7029",
+          "h5.png": "c772f30c29caec6c1038b21d03b54d7b7c21f2293dac2c0a3d336b858873adba"
+        },
+        "level": "原刊图·图文核对",
+        "medium": "图文",
+        "origin": "据原件新编",
+        "reason": "依两图正背面的轮廓核对。目录把第二图的指节型列作 Knotty，副名 Philosophic。 原扫描近书脊处可能截去少量轮廓，保留所见。",
+        "refs": [
+          {
+            "asset": "h1.png",
+            "box": [
+              42,
+              26,
+              718,
+              915
+            ],
+            "gray_sha256": "f4b1c704265a30ddb32993af10a40a439721d8babee5ed3d77609e0f24674ea4",
+            "locator": "Plate I · The Elementary Hand",
+            "pdf_page": 147,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "asset": "h5.png",
+            "box": [
+              42,
+              26,
+              718,
+              915
+            ],
+            "gray_sha256": "01cf5621eb78f0fcfc6fa91583880416a53e04b69467f299837482f9969d065a",
+            "locator": "Plate V · The Knotty, or Philosophic Hand",
+            "pdf_page": 170,
+            "raster": [
+              778,
+              1100
+            ],
+            "role": "basis",
+            "rotate_clockwise": 0,
+            "source_id": "src/b28125721.pdf"
+          },
+          {
+            "locator": "原书第 13 页 List of Illustrations，图版 I–IX 对照",
+            "pdf_page": 22,
+            "role": "basis",
+            "source_id": "src/b28125721.pdf"
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "手形",
+          "图式"
+        ],
+        "task": "plate",
+        "truth": [
+          "elementary",
+          "knotty"
+        ],
+        "unit": "ALLEN-HandTypes"
+      }
+    },
+    "K-f6d122f4d0b08998bde4a479": {
+      "item": "K5211",
+      "key": {
+        "answer": [
+          "征神",
+          "目",
+          "心候"
+        ],
+        "id": "K5211",
+        "variants": [
+          [
+            "徵神",
+            "目",
+            "心候"
+          ],
+          [
+            "徴神",
+            "目",
+            "心候"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5211",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "中间环节为征神，正文言目，小注把目称作心候。",
+        "refs": [
+          {
+            "anchor": "夫色見於貌所謂徴神",
+            "end": 1317,
+            "locator": "九徴第一·四库本刘昞注·正文上层",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1308
+          },
+          {
+            "anchor": "徴神見貌則情發於目〈目為心候",
+            "end": 1342,
+            "locator": "九徴第一·四库本刘昞注·正文下层及小注",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1328
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "面相",
+          "目相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "征神",
+          "目",
+          "心候"
+        ],
+        "unit": "D-R-eye"
+      }
+    },
+    "K-f715dcac717bdfe62494c918": {
+      "item": "K3004",
+      "key": {
+        "answer": 21,
+        "id": "K3004",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3004",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "两段为 13 至 39、19 至 46。交集 19 至 39，含首尾共 21。",
+        "refs": [
+          {
+            "anchor": "科名星，十三歲至三十九歲隨時而見；陰騭紋，十九歲至四十六歲隨時而見",
+            "end": 1578,
+            "locator": "容貌章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 1545
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "面相",
+          "纹相"
+        ],
+        "task": "interpretation",
+        "truth": 21,
+        "unit": "BING-容貌章"
+      }
+    },
+    "K-f75c75be5ff6da02774c5844": {
+      "item": "K5225",
+      "key": {
+        "answer": [
+          "真实",
+          "虚华"
+        ],
+        "id": "K5225",
+        "variants": [
+          [
+            "真實",
+            "虛華"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5225",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "误认的方向是把巧饰当真实、直露当虚华。与同段二尤之失合组。",
+        "refs": [
+          {
+            "anchor": "或以直露為虛華，或以巧飭為真實",
+            "end": 1569,
+            "locator": "七缪·分篇录文·四个或以的末两项",
+            "role": "basis",
+            "source_id": "ws/人物誌/七繆",
+            "start": 1554
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "形相",
+          "神态"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "真实",
+          "虚华"
+        ],
+        "unit": "D-Seven-extreme"
+      }
+    },
+    "K-f79844ebdf659e00572240fe": {
+      "item": "K3001",
+      "key": {
+        "answer": [
+          "面部",
+          "两目"
+        ],
+        "id": "K3001",
+        "variants": [
+          [
+            "面部",
+            "兩目"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3001",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "原文以两目见精神、面部见骨相。题面从骨相问起。",
+        "refs": [
+          {
+            "anchor": "一身精神，具乎兩目；一身骨相，具乎面部",
+            "end": 500,
+            "locator": "神骨章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 481
+          }
+        ],
+        "skill": "理解",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "骨相",
+          "面相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "面部",
+          "两目"
+        ],
+        "unit": "BING-神骨章"
+      }
+    },
+    "K-f7b6b12fbb270e9453b2b5b1": {
+      "item": "K5215",
+      "key": {
+        "answer": [
+          "言",
+          "色",
+          "容",
+          "仪",
+          "气"
+        ],
+        "id": "K5215",
+        "variants": [
+          [
+            "言",
+            "色",
+            "容",
+            "儀",
+            "氣"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5215",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "言与缓急相配，容与态度相配，仪与衰正相配。与总表另一题同组。",
+        "refs": [
+          {
+            "anchor": "躁靜之決在於氣，慘懌之情在於色，衰正之形在於儀，態度之動在於容，緩急之狀在於言",
+            "end": 1747,
+            "locator": "九徵·分篇录文·篇末总表后五",
+            "role": "basis",
+            "source_id": "ws/人物誌/九徵",
+            "start": 1708
+          }
+        ],
+        "skill": "辨析",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "气色",
+          "神态",
+          "声相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "言",
+          "色",
+          "容",
+          "仪",
+          "气"
+        ],
+        "unit": "D-R-grid"
+      }
+    },
+    "K-f7f5bf75aab028dfbe3a97cb": {
+      "item": "K5112",
+      "key": {
+        "answer": [
+          "性",
+          "命",
+          "命",
+          "性"
+        ],
+        "id": "K5112",
+        "variants": []
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "先秦两汉相术论争",
+        "id": "K5112",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "作者把操行归性，把贵贱贫富归命。末句对表证和符验作了分派。",
+        "refs": [
+          {
+            "anchor": "貴賤貧富命也操行清濁性也非徒命有骨法性亦有骨法惟知命有明相莫知性有骨法此見命之表證不見性之符驗也",
+            "end": 3429,
+            "locator": "骨相篇·四库本·性命分判",
+            "role": "basis",
+            "source_id": "ws/論衡 (四庫全書本)/卷03",
+            "start": 3381
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "骨相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "性",
+          "命",
+          "命",
+          "性"
+        ],
+        "unit": "D-L-two"
+      }
+    },
+    "K-fc38d81d765324a75abf8601": {
+      "item": "K5207",
+      "key": {
+        "answer": [
+          "德容",
+          "直容",
+          "休容"
+        ],
+        "id": "K5207",
+        "variants": [
+          [
+            "徳容",
+            "直容",
+            "休容"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "只按所列底本的限定语境作答。正文、注和转引分别定位。不同电子录文或许共享更早底本。异文题只核本次录文，不据此判断原作者手稿。",
+        "family": "九征与观察方法",
+        "id": "K5207",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "首项是德容。休容不可误作休决之后的仪态名称。",
+        "refs": [
+          {
+            "anchor": "直容之動矯矯行行休容之動業業蹌蹌徳容之動顒顒卬卬",
+            "end": 1163,
+            "locator": "九徴第一·四库本刘昞注·三容",
+            "role": "basis",
+            "source_id": "ws/人物志 (四庫全書本)/卷上",
+            "start": 1139
+          }
+        ],
+        "skill": "应用",
+        "split": "holdout",
+        "tags": [
+          "神态",
+          "形相"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "德容",
+          "直容",
+          "休容"
+        ],
+        "unit": "D-R-gesture"
+      }
+    },
+    "K-ffe07f07a89cec430a239325": {
+      "item": "K3012",
+      "key": {
+        "answer": [
+          "透",
+          "满",
+          "停",
+          "静"
+        ],
+        "id": "K3012",
+        "variants": [
+          [
+            "透",
+            "滿",
+            "停",
+            "靜"
+          ]
+        ]
+      },
+      "meta": {
+        "bounds": "简沙侣抄、简熙尧校本。题署与吴荣光跋的作者信息不一致，答案只限本段。",
+        "family": "冰鉴·简沙侣抄、简熙尧校本",
+        "id": "K3012",
+        "level": "原文定位",
+        "medium": "文本",
+        "origin": "据原件新编",
+        "reason": "正文按早、昼、晚、暮排列，晚和暮是两项。",
+        "refs": [
+          {
+            "anchor": "有一日之氣色，早透、晝滿、晚停、暮靜是也",
+            "end": 3131,
+            "locator": "气色章",
+            "role": "basis",
+            "source_id": "ws/冰鑑",
+            "start": 3111
+          }
+        ],
+        "skill": "推理",
+        "split": "holdout",
+        "tags": [
+          "神色",
+          "气色"
+        ],
+        "task": "interpretation",
+        "truth": [
+          "透",
+          "满",
+          "停",
+          "静"
+        ],
+        "unit": "BING-气色章"
+      }
+    }
+  },
+  "rotate": 0,
+  "seed": 205171,
+  "sources_sha256": "e02e0d3717dbafe409c3d77e44e42dc3ee201dcbb07fd8b7c1107d182379e4ab",
+  "split": "holdout",
+  "tasks": [],
+  "track": "knowledge",
+  "version": "0.6.0"
+}

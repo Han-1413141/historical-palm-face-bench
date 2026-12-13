@@ -1,0 +1,5547 @@
+{
+  "blind_files": {
+    "images/C-0a7cd8f5e9e8258880544f43_0.png": "0c809f710f6ff18aed6d45ab2ac2a515fbeba979d87d0be5072aef334994bb2e",
+    "images/C-0d93bad5ca042215231a2f43_0.png": "c6e0b08cb6058659e6633c78a4d1a8273f5d1dbd776b2314d82dc3a97f14a35c",
+    "images/C-0e92efc6717292a4874ae6d5_0.png": "8b27bc9934621067bd54a5e17172bfbc8e45cfcd6b0ba7ff32ef8fc9fb868383",
+    "images/C-23809ba6d918a62098d2ce84_0.png": "75c4e40c194df9d03c86db284761491a3c6cede367b840206c036ff2246f76c3",
+    "images/C-2c3236a4d3f4ebb081ccb191_0.png": "494547e10d3fbcde57df748694c5a49e3022bbc1adb4b2c71105afe50427df2b",
+    "images/C-38d278e2bed7c2a7d78cb4e1_0.png": "6e946342ffe20f7ed8df64fc965122b745b19cf7c676440e2d6acfd35f19b316",
+    "images/C-434fd41c0b3ab89689217c1f_0.png": "90a4b639258f9a6d3ba0a34e14a85620dc2d3879289a3e906fbc897fdea87dbc",
+    "images/C-5fff8a88754650e7605dbb4b_0.png": "830f8d215fc7e0e8d5cf2718ef957cce68ede2cdb480c92622e970bc15b5f4e2",
+    "images/C-6d3058b0a080598bb36ca97b_0.png": "b938c25564c2cc21ca10795822a32139f0d6cfedd3cefe30b7cdd38940b5d6ef",
+    "images/C-6e0b2d31d9784bee64870e2b_0.png": "21176abbb3016edf8d2477d9b0a9208ba28b4577f18eb815a7360e8b8f7e4dcc",
+    "images/C-7f5c353ee19c112e9790f0d4_0.png": "fb23718b0e6ec7811a094543db52046fc14e64562185bde078cae325d4d38c62",
+    "images/C-8c8fede0616b00375d6ec579_0.png": "2ceb6dc78a06ce0e4f6ef3afdc6f640653e1f5ea1f9bc26c241f5df68b73c44b",
+    "images/C-952ddebe27c3f8bb5edb3a2a_0.png": "e56f7ba414278c834b5fcbc0d6e30d3021bd4ca313cfd594a881ba841beb7e98",
+    "images/C-998bd4833d14d78da22e45b1_0.png": "a83a589f634ce09bb3131ab5c2ad4cac917cea5123fff5cb057595e980b4b890",
+    "images/C-a7a61df0f459a4a03c4f9c6c_0.png": "76ee52434f15dae5de74cea662c88aea04bc1512774cdf8caf05423447a22ec7",
+    "images/C-b0500032068eb9eefdd5423f_0.png": "2196ab7d7985912310366c93ad3ed32a571e677f12d97309df3770c6735be278",
+    "images/C-c6e27ec4ca1ccff3356fba0b_0.png": "2e3ca3cfafa7f3a41ff5ef75e44b807017f6ec39d077849af7643b4610859612",
+    "images/C-cd6acfe342b21786dd057476_0.png": "84f7c724a82a34b73e396851a0af8d07d27d46c9145b03801d92cdeb26461b3d",
+    "images/C-d63d1389420fd4dde336e4fa_0.png": "87b8f85a29190a0724b616d4c1d6a9ceb48940acfaa4099bd3746a3dd386f3da",
+    "images/C-e19966f379020c614ebd3f9d_0.png": "19d5bb3e32978f7085248cc99fcbc17b03b4b9919a4f1bb333ae14091e46b345",
+    "images/C-e4e046c6accf655449fcd9c0_0.png": "ae069e299e94e555844e581e259f390b67214497523f2da28580a03dfc11f05b",
+    "images/C-f1102d883ae49cbf7c27f2af_0.png": "42966c21aa9cf57c74bb755602f08a63824a478cde45b1c28c14c462baf2e7c8",
+    "images/C-f61aef4148c8dd0e5bf872eb_0.png": "b7b7404984f6681b8c921ee0112f726a0f825204174d110a21ed80854d299344",
+    "images/C-fb60f04d481d27c1439a87a0_0.png": "c8f5d81dffa91296e8101681555142cdf026e905ae789bd766b25b019e9a75cf",
+    "instructions.md": "aa6eaf333bfdcac5eb64bb3accbb961dc61107f12ffea1fa360907e80fac281a",
+    "questions.jsonl": "a164c9a8424f7e80d4fc759be1d018a040082a1b97e41d7edbe0c0c2b6c4d579"
+  },
+  "choices_seed": 20261212,
+  "control": "swapped",
+  "id_seed": 20261212,
+  "index": {
+    "C-0a7cd8f5e9e8258880544f43": {
+      "item": "C4113",
+      "key": {
+        "answer": [
+          {
+            "age": 16,
+            "event": "母亲去世"
+          },
+          {
+            "age": 18,
+            "event": "参军"
+          },
+          {
+            "age": 39,
+            "event": "获得勋章"
+          },
+          {
+            "age": 42,
+            "event": "初婚"
+          }
+        ],
+        "id": "C4113",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1839-12-07",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，遮去署名、日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Redvers Henry Buller",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4113",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h15.png": "21176abbb3016edf8d2477d9b0a9208ba28b4577f18eb815a7360e8b8f7e4dcc"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4118",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "母亲过世",
+              "母亲离世",
+              "丧母",
+              "失去母亲",
+              "母亲逝世",
+              "母亡",
+              "母丧",
+              "母亲身故"
+            ],
+            "event": "母亲去世",
+            "evidence": "DNB 传首父母段，母亲于 1855 年 12 月 15 日去世。",
+            "high": 16,
+            "low": 16,
+            "occurred": "1855-12-15",
+            "source_id": "src/bio-buller.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "入伍",
+              "入伍从军",
+              "加入军队",
+              "从军",
+              "进入军队",
+              "成为军人",
+              "投身军旅",
+              "入伍服役",
+              "参军入伍",
+              "成为军官",
+              "获授军职",
+              "获任少尉",
+              "加入陆军",
+              "成为陆军军官"
+            ],
+            "event": "参军",
+            "evidence": "DNB 早年段，1858 年 5 月 23 日初授陆军军职。",
+            "high": 18,
+            "low": 18,
+            "occurred": "1858-05-23",
+            "source_id": "src/bio-buller.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "获得维多利亚十字勋章",
+              "获维多利亚十字勋章",
+              "获得军功章",
+              "获授勋章",
+              "因军功获勋",
+              "被授予勋章",
+              "获得军功勋章",
+              "因战功获勋",
+              "因战功获得勋章",
+              "获勋",
+              "获授维多利亚十字勋章"
+            ],
+            "event": "获得勋章",
+            "evidence": "DNB，1879 年 6 月 17 日获 Victoria Cross。馆方传略同指该年。",
+            "high": 39,
+            "low": 39,
+            "occurred": "1879-06-17",
+            "source_id": "src/bio-buller.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "DNB 家属段，1882 年 8 月 10 日婚礼。",
+            "high": 42,
+            "low": 42,
+            "occurred": "1882-08-10",
+            "source_id": "src/bio-buller.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h15.png",
+            "extraction": {
+              "file": "h15.png",
+              "frame": [
+                80,
+                110,
+                445,
+                604
+              ],
+              "page": 253,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  88,
+                  458,
+                  145,
+                  501
+                ],
+                [
+                  88,
+                  501,
+                  178,
+                  569
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "21176abbb3016edf8d2477d9b0a9208ba28b4577f18eb815a7360e8b8f7e4dcc",
+              "size": [
+                730,
+                988
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate LII，Sir Redvers Buller。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 253,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "DNB 补编生平首段。",
+            "role": "date",
+            "source_id": "src/bio-buller.html"
+          },
+          {
+            "locator": "National Army Museum 2000-06-64-1，藏品说明记 1879 年获勋。仅交叉核年，不取图为输入。",
+            "role": "crosscheck",
+            "source_id": "src/bulnam.html"
+          },
+          {
+            "locator": "DNB 传首父母段，母亲于 1855 年 12 月 15 日去世。",
+            "role": "outcome",
+            "source_id": "src/bio-buller.html"
+          },
+          {
+            "locator": "DNB 早年段，1858 年 5 月 23 日初授陆军军职。",
+            "role": "outcome",
+            "source_id": "src/bio-buller.html"
+          },
+          {
+            "locator": "DNB，1879 年 6 月 17 日获 Victoria Cross。馆方传略同指该年。",
+            "role": "outcome",
+            "source_id": "src/bio-buller.html"
+          },
+          {
+            "locator": "DNB 家属段，1882 年 8 月 10 日婚礼。",
+            "role": "outcome",
+            "source_id": "src/bio-buller.html"
+          }
+        ],
+        "research_round": 194,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1855-12-15 母亲去世、1858-05-23 参军、1879-06-17 获得勋章、1882-08-10 初婚",
+        "unit": "CH-253"
+      }
+    },
+    "C-0d93bad5ca042215231a2f43": {
+      "item": "C4112",
+      "key": {
+        "answer": [
+          {
+            "age": 20,
+            "event": "初婚"
+          },
+          {
+            "age": 29,
+            "event": "开始环球旅行"
+          },
+          {
+            "age": 36,
+            "event": "出版第一本书"
+          },
+          {
+            "age": 36,
+            "event": "出任全国妇女理事会主席"
+          }
+        ],
+        "id": "C4112",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1857-03-14",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894-07-16 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894-07-16",
+        "dispute": "婚后姓氏、封号与娘家姓合并。1891 年出行和 1893 年出版由原传分列，出版时间按书的出版年。",
+        "entity": "Ishbel Maria Marjoribanks, Countess of Aberdeen",
+        "event_cutoff": "1894-07-16",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4112",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h14.png": "ae069e299e94e555844e581e259f390b67214497523f2da28580a03dfc11f05b"
+        },
+        "independence": "婚姻和丈夫任职不各计一次。1893 年出版游记与妇女团体任职分属不同机构和领域。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4105",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "成家",
+              "婚嫁",
+              "嫁人",
+              "出嫁",
+              "第一次出嫁",
+              "嫁给丈夫"
+            ],
+            "event": "初婚",
+            "evidence": "DCB 传首，1877 年 11 月 7 日在伦敦结婚。",
+            "high": 20,
+            "low": 20,
+            "occurred": "1877-11-07",
+            "source_id": "src/bio-aberdeendcb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "环球旅行",
+              "环球旅游",
+              "启程环球旅行",
+              "与丈夫环球旅行",
+              "开始环游世界",
+              "环游世界",
+              "环球远行",
+              "环球游历",
+              "周游世界"
+            ],
+            "event": "开始环球旅行",
+            "evidence": "DCB 爱尔兰经历段，丈夫卸任后开始 1886 至 1887 年的环球旅行。只按启程年。",
+            "high": 29,
+            "low": 28,
+            "occurred": "1886",
+            "source_id": "src/bio-aberdeendcb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "出版首部著作",
+              "出版第一部著作",
+              "首次出书",
+              "出版首部游记",
+              "出版游记",
+              "出版旅行著作",
+              "出版第一本游记",
+              "出版加拿大游记",
+              "出版首本书",
+              "出版旅行摄影集"
+            ],
+            "event": "出版第一本书",
+            "evidence": "DCB 加拿大之行段，1893 年在爱丁堡出版首本书 Through Canada with a Kodak，部分用自己的照片。",
+            "high": 36,
+            "low": 35,
+            "occurred": "1893",
+            "source_id": "src/bio-aberdeendcb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "担任妇女组织主席",
+              "出任妇女团体主席",
+              "出任妇女组织主席",
+              "担任妇女团体主席",
+              "成为妇女组织负责人",
+              "担任全国妇女理事会主席",
+              "担任加拿大妇女理事会主席",
+              "出任全国妇女协会主席",
+              "担任妇女协会会长"
+            ],
+            "event": "出任全国妇女理事会主席",
+            "evidence": "DCB 多伦多成立大会，1893 年 10 月接受 National Council of Women of Canada 主席职务。",
+            "high": 36,
+            "low": 36,
+            "occurred": "1893-10",
+            "source_id": "src/bio-aberdeendcb.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h14.png",
+            "extraction": {
+              "file": "h14.png",
+              "frame": [
+                80,
+                122,
+                449,
+                609
+              ],
+              "page": 289,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  354,
+                  524,
+                  445,
+                  561
+                ],
+                [
+                  362,
+                  505,
+                  445,
+                  527
+                ],
+                [
+                  369,
+                  493,
+                  445,
+                  506
+                ],
+                [
+                  378,
+                  455,
+                  445,
+                  495
+                ],
+                [
+                  385,
+                  422,
+                  445,
+                  457
+                ],
+                [
+                  390,
+                  402,
+                  445,
+                  428
+                ],
+                [
+                  395,
+                  368,
+                  445,
+                  408
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "ae069e299e94e555844e581e259f390b67214497523f2da28580a03dfc11f05b",
+              "size": [
+                738,
+                974
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXVIII，Countess of Aberdeen。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 289,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "《加拿大传记辞典》Marjoribanks, Ishbel Maria 传首生卒婚姻栏。",
+            "role": "date",
+            "source_id": "src/bio-aberdeendcb.html"
+          },
+          {
+            "locator": "DCB 传首，1877 年 11 月 7 日在伦敦结婚。",
+            "role": "outcome",
+            "source_id": "src/bio-aberdeendcb.html"
+          },
+          {
+            "locator": "DCB 爱尔兰经历段，丈夫卸任后开始 1886 至 1887 年的环球旅行。只按启程年。",
+            "role": "outcome",
+            "source_id": "src/bio-aberdeendcb.html"
+          },
+          {
+            "locator": "DCB 加拿大之行段，1893 年在爱丁堡出版首本书 Through Canada with a Kodak，部分用自己的照片。",
+            "role": "outcome",
+            "source_id": "src/bio-aberdeendcb.html"
+          },
+          {
+            "locator": "DCB 多伦多成立大会，1893 年 10 月接受 National Council of Women of Canada 主席职务。",
+            "role": "outcome",
+            "source_id": "src/bio-aberdeendcb.html"
+          }
+        ],
+        "research_round": 192,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1877-11-07 初婚、1886 开始环球旅行、1893 出版第一本书、1893-10 出任全国妇女理事会主席",
+        "unit": "CH-289"
+      }
+    },
+    "C-0e92efc6717292a4874ae6d5": {
+      "item": "C4205",
+      "key": {
+        "answer": [
+          {
+            "age": 19,
+            "event": "书院毕业"
+          },
+          {
+            "age": 32,
+            "event": "赴英国留学"
+          },
+          {
+            "age": 38,
+            "event": "获委任为议员"
+          },
+          {
+            "age": 54,
+            "event": "获任驻外公使"
+          }
+        ],
+        "id": "C4205",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1842",
+        "control_stratum": "清末官员与士人肖像",
+        "cutoff": "1900 年原照。只选在拍照前已有具体记载的经历。",
+        "cutoff_date": "1900",
+        "dispute": "两份中文资料对出生地、回港年份及兼使国名有出入。本案不取这些内容，首次出使只计任命。任议员用立法会的临时委任记录。",
+        "entity": "伍廷芳",
+        "event_cutoff": "1900",
+        "family": "美国国会图书馆 · 历史摄影肖像",
+        "id": "C4205",
+        "identity_risk": "著名公开肖像，身份记忆风险高",
+        "image_hashes": {
+          "f05.png": "87b8f85a29190a0724b616d4c1d6a9ceb48940acfaa4099bd3746a3dd386f3da"
+        },
+        "independence": "1882 年入李鸿章幕府，与 C4203 按直接共事关系合组。照片来源不同，两人均在留出区。",
+        "legacy_overlap": "不据旧卷计人数",
+        "level": "档案回顾",
+        "material_id": "C4204",
+        "medium": "历史人物实照",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "中学毕业",
+              "从书院毕业",
+              "从学校毕业",
+              "毕业",
+              "完成学业",
+              "从圣保罗书院毕业",
+              "在香港毕业"
+            ],
+            "event": "书院毕业",
+            "evidence": "早年段的书院毕业，另见《晚清归侨伍廷芳的侨务业绩》首段。不是英国法律培训结业。",
+            "high": 19,
+            "low": 18,
+            "occurred": "1861",
+            "source_id": "src/wtf-xh.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "出国留学",
+              "赴英留学",
+              "到英国留学",
+              "赴英学法律",
+              "出国学法律",
+              "出国读法律",
+              "赴英学法",
+              "留学英国",
+              "到伦敦学法律",
+              "出国深造",
+              "赴英国学习法律",
+              "赴英深造"
+            ],
+            "event": "赴英国留学",
+            "evidence": "1874 年自费赴伦敦学习法律，另见侨务资料早年段。",
+            "high": 32,
+            "low": 31,
+            "occurred": "1874",
+            "source_id": "src/wtf-xh.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "成为议员",
+              "获任议员",
+              "担任议员",
+              "获委任进入立法局",
+              "进入立法局",
+              "出任立法局议员",
+              "任立法局议员",
+              "获委任立法局议员",
+              "获委任为立法局议员"
+            ],
+            "event": "获委任为议员",
+            "evidence": "香港立法会沿革，1880 年初，伍才即伍廷芳以临时委任补入立法局。与民选议员有别。",
+            "high": 38,
+            "low": 37,
+            "occurred": "1880",
+            "source_id": "src/wtf-hk"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "获任驻美公使",
+              "受命出使美国",
+              "获任公使",
+              "被任命为公使",
+              "被任命为驻美公使",
+              "被任命为驻外公使",
+              "获派出使美国",
+              "受命出使",
+              "被任命为外交使节"
+            ],
+            "event": "获任驻外公使",
+            "evidence": "驻外公使段，首次任命在 1896 年，以任命为准，不用到任日替代。",
+            "high": 54,
+            "low": 53,
+            "occurred": "1896",
+            "source_id": "src/wtf-qw.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "按原图图题和署名核对人物，另查生平，盲面只保留摄影原件头部区域。",
+        "refs": [
+          {
+            "asset": "f05.png",
+            "extraction": {
+              "file": "f05.png",
+              "original_sha256": "bde05d6a15e160ad361092fc691891bc3aab3ca967273e961c4966df1a696305",
+              "program": "work/Select-PhotographRegion.ps1",
+              "sha256": "87b8f85a29190a0724b616d4c1d6a9ceb48940acfaa4099bd3746a3dd386f3da",
+              "source": "wtf1900.jpg",
+              "source_size": [
+                783,
+                1024
+              ],
+              "xywh": [
+                299,
+                9,
+                209,
+                220
+              ]
+            },
+            "locator": "Johnston 摄，馆号 2001703934。馆方标 c1900 Dec. 6。原图 cph.3a40590 全身含折扇文字，取头部至领口。",
+            "original_sha256": "bde05d6a15e160ad361092fc691891bc3aab3ca967273e961c4966df1a696305",
+            "role": "input",
+            "source_id": "src/wtf1900.jpg"
+          },
+          {
+            "locator": "文化遗产照片条目，馆号、原作者、1900 年题记与馆方文件地址。",
+            "role": "crosscheck",
+            "source_id": "src/wtf-pic.html"
+          },
+          {
+            "locator": "《新会县志》首行生卒 1842–1922。",
+            "role": "date",
+            "source_id": "src/wtf-xh.html"
+          },
+          {
+            "locator": "1861 年和 1874 年段；另核首次出使的任命年份。回港年文内存在前后倒置，不用来定年。",
+            "role": "crosscheck",
+            "source_id": "src/wtf-qw.html"
+          },
+          {
+            "locator": "早年段的书院毕业，另见《晚清归侨伍廷芳的侨务业绩》首段。不是英国法律培训结业。",
+            "role": "outcome",
+            "source_id": "src/wtf-xh.html"
+          },
+          {
+            "locator": "1874 年自费赴伦敦学习法律，另见侨务资料早年段。",
+            "role": "outcome",
+            "source_id": "src/wtf-xh.html"
+          },
+          {
+            "locator": "香港立法会沿革，1880 年初，伍才即伍廷芳以临时委任补入立法局。与民选议员有别。",
+            "role": "outcome",
+            "source_id": "src/wtf-hk"
+          },
+          {
+            "locator": "驻外公使段，首次任命在 1896 年，以任命为准，不用到任日替代。",
+            "role": "outcome",
+            "source_id": "src/wtf-qw.html"
+          }
+        ],
+        "research_round": 189,
+        "signal": "历史人物实照",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "面相",
+          "神色"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "照片有明确题年",
+        "truth": "1861 书院毕业、1874 赴英国留学、1880 获委任为议员、1896 获任驻外公使",
+        "unit": "PHOTO-4203"
+      }
+    },
+    "C-23809ba6d918a62098d2ce84": {
+      "item": "C4109",
+      "key": {
+        "answer": [
+          {
+            "age": 19,
+            "event": "上大学"
+          },
+          {
+            "age": 24,
+            "event": "担任父亲的私人秘书"
+          },
+          {
+            "age": 28,
+            "event": "当选议员"
+          },
+          {
+            "age": 30,
+            "event": "成为助理党鞭"
+          }
+        ],
+        "id": "C4109",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1863-10-16",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "诺贝尔奖传记写 1892 年入议会时二十九岁。按其载 1863 年 10 月生日和英国议会 1892 年 3 月任期起点，尚未过二十九岁生日，核为二十八周岁。只用生日，不采用机构间不一致的卒日。",
+        "entity": "Austen Chamberlain",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4109",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h11b.png": "6e946342ffe20f7ed8df64fc965122b745b19cf7c676440e2d6acfd35f19b316"
+        },
+        "independence": "与父亲同刊、同族、同组。任其秘书的记录不拆成回国和入职两件。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4104",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "考入大学",
+              "进入大学",
+              "进入剑桥大学",
+              "入读大学",
+              "进入剑桥",
+              "上剑桥大学",
+              "入读剑桥大学",
+              "开始大学学业",
+              "在大学学习历史",
+              "开始读大学",
+              "入读剑桥"
+            ],
+            "event": "上大学",
+            "evidence": "伯明翰大学家族档案指南，Austen Chamberlain 小节，1882 至 1885 年在剑桥三一学院攻读历史。",
+            "high": 19,
+            "low": 18,
+            "occurred": "1882",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当父亲的秘书",
+              "做父亲的秘书",
+              "担任私人秘书",
+              "做私人秘书",
+              "给父亲当秘书",
+              "担任秘书",
+              "成为父亲的助手",
+              "担任父亲的助手",
+              "为父亲做秘书",
+              "回国担任秘书"
+            ],
+            "event": "担任父亲的私人秘书",
+            "evidence": "诺贝尔奖传记第一段，1887 年回伯明翰后实际从事其父私人秘书工作。按工作内容记，不声称正式获聘。",
+            "high": 24,
+            "low": 23,
+            "occurred": "1887",
+            "source_id": "src/ac-nobel.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当选国会议员",
+              "当选下院议员",
+              "成为议员",
+              "首次当选议员",
+              "进入议会",
+              "进入国会",
+              "首次进入议会",
+              "当选下议院议员",
+              "成为国会议员",
+              "进入下议院"
+            ],
+            "event": "当选议员",
+            "evidence": "Hansard，Constituencies 第一项，1892 年 3 月 30 日起任东伍斯特郡选区议员。",
+            "high": 28,
+            "low": 28,
+            "occurred": "1892-03-30",
+            "source_id": "src/ac-hansard.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "成为初级党鞭",
+              "出任助理党鞭",
+              "担任党鞭",
+              "担任初级党鞭",
+              "任初级党鞭",
+              "任助理党鞭",
+              "出任党鞭",
+              "当上党鞭",
+              "出任初级党鞭"
+            ],
+            "event": "成为助理党鞭",
+            "evidence": "伯明翰大学档案 XAC，Administrative History 任职列表中的 Junior Whip，1893 年。",
+            "high": 30,
+            "low": 29,
+            "occurred": "1893",
+            "source_id": "src/bio-austen.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h11b.png",
+            "extraction": {
+              "file": "h11b.png",
+              "frame": [
+                40,
+                107,
+                434,
+                620
+              ],
+              "page": 283,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  385,
+                  357,
+                  437,
+                  494
+                ],
+                [
+                  395,
+                  336,
+                  437,
+                  362
+                ],
+                [
+                  402,
+                  323,
+                  437,
+                  340
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "6e946342ffe20f7ed8df64fc965122b745b19cf7c676440e2d6acfd35f19b316",
+              "size": [
+                788,
+                1026
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXV，Austen Chamberlain。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 283,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "传记首段生日及留学归来、做父亲秘书。",
+            "role": "date",
+            "source_id": "src/ac-nobel.html"
+          },
+          {
+            "locator": "XAC 馆藏范围与 Administrative History 的党鞭任职、1892 年选举。",
+            "role": "crosscheck",
+            "source_id": "src/bio-austen.html"
+          },
+          {
+            "locator": "Austen 小传的学业与首次当选。",
+            "role": "crosscheck",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "locator": "伯明翰大学家族档案指南，Austen Chamberlain 小节，1882 至 1885 年在剑桥三一学院攻读历史。",
+            "role": "outcome",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "locator": "诺贝尔奖传记第一段，1887 年回伯明翰后实际从事其父私人秘书工作。按工作内容记，不声称正式获聘。",
+            "role": "outcome",
+            "source_id": "src/ac-nobel.html"
+          },
+          {
+            "locator": "Hansard，Constituencies 第一项，1892 年 3 月 30 日起任东伍斯特郡选区议员。",
+            "role": "outcome",
+            "source_id": "src/ac-hansard.html"
+          },
+          {
+            "locator": "伯明翰大学档案 XAC，Administrative History 任职列表中的 Junior Whip，1893 年。",
+            "role": "outcome",
+            "source_id": "src/bio-austen.html"
+          }
+        ],
+        "research_round": 192,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1882 上大学、1887 担任父亲的私人秘书、1892-03-30 当选议员、1893 成为助理党鞭",
+        "unit": "Chamberlain-family"
+      }
+    },
+    "C-2c3236a4d3f4ebb081ccb191": {
+      "item": "C4114",
+      "key": {
+        "answer": [
+          {
+            "age": 13,
+            "event": "参军"
+          },
+          {
+            "age": 20,
+            "event": "父亲去世"
+          },
+          {
+            "age": 27,
+            "event": "当选议员"
+          },
+          {
+            "age": 32,
+            "event": "初婚"
+          }
+        ],
+        "id": "C4114",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1846-02-10",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894-06-26 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894-06-26",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，遮去署名、日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Charles William de la Poer Beresford",
+        "event_cutoff": "1894-06-26",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4114",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h16.png": "2ceb6dc78a06ce0e4f6ef3afdc6f640653e1f5ea1f9bc26c241f5df68b73c44b"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4103",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "入伍",
+              "入伍从军",
+              "加入军队",
+              "从军",
+              "进入军队",
+              "成为军人",
+              "投身军旅",
+              "入伍服役",
+              "参军入伍",
+              "进入海军",
+              "加入海军",
+              "成为海军学员",
+              "以学员身份加入海军",
+              "加入皇家海军",
+              "开始海军生涯"
+            ],
+            "event": "参军",
+            "evidence": "爱尔兰传记开篇，1859 年 12 月以 cadet 身份进入海军。",
+            "high": 13,
+            "low": 13,
+            "occurred": "1859-12",
+            "source_id": "src/dib-beresford"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "父亲过世",
+              "父亲离世",
+              "丧父",
+              "失去父亲",
+              "父亲逝世",
+              "父亡",
+              "父丧"
+            ],
+            "event": "父亲去世",
+            "evidence": "DIB 首段父亲 John de la Poer Beresford 的生卒年记 1814 至 1866。",
+            "high": 20,
+            "low": 19,
+            "occurred": "1866",
+            "source_id": "src/dib-beresford"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当选国会议员",
+              "当选下院议员",
+              "成为议员",
+              "首次当选议员",
+              "进入议会",
+              "进入国会",
+              "首次进入议会",
+              "当选下议院议员",
+              "成为国会议员",
+              "进入下议院"
+            ],
+            "event": "当选议员",
+            "evidence": "Hansard 选区表第一项，Waterford 任期始于 1874 年 1 月 31 日。DIB 同载该选区及初任年。",
+            "high": 27,
+            "low": 27,
+            "occurred": "1874-01-31",
+            "source_id": "src/cb-hansard.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "DIB 婚姻段，1878 年与 Ellen Gardner 结婚。",
+            "high": 32,
+            "low": 31,
+            "occurred": "1878",
+            "source_id": "src/dib-beresford"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h16.png",
+            "extraction": {
+              "file": "h16.png",
+              "frame": [
+                63,
+                105,
+                434,
+                626
+              ],
+              "page": 249,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  55,
+                  391,
+                  88,
+                  444
+                ],
+                [
+                  55,
+                  444,
+                  104,
+                  475
+                ],
+                [
+                  55,
+                  475,
+                  118,
+                  504
+                ],
+                [
+                  55,
+                  504,
+                  132,
+                  521
+                ],
+                [
+                  55,
+                  521,
+                  145,
+                  539
+                ],
+                [
+                  55,
+                  539,
+                  158,
+                  563
+                ],
+                [
+                  55,
+                  563,
+                  178,
+                  637
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "2ceb6dc78a06ce0e4f6ef3afdc6f640653e1f5ea1f9bc26c241f5df68b73c44b",
+              "size": [
+                742,
+                1042
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate L，Lord Charles Beresford。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 249,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "DIB，首段生日及进入海军时间。",
+            "role": "date",
+            "source_id": "src/dib-beresford"
+          },
+          {
+            "locator": "Crossref 题名和署名，用于确认原传 DOI。",
+            "role": "crosscheck",
+            "source_id": "src/dib000594.json"
+          },
+          {
+            "locator": "英国议会选区表第一项任期起点。",
+            "role": "crosscheck",
+            "source_id": "src/cb-hansard.html"
+          },
+          {
+            "locator": "爱尔兰传记开篇，1859 年 12 月以 cadet 身份进入海军。",
+            "role": "outcome",
+            "source_id": "src/dib-beresford"
+          },
+          {
+            "locator": "DIB 首段父亲 John de la Poer Beresford 的生卒年记 1814 至 1866。",
+            "role": "outcome",
+            "source_id": "src/dib-beresford"
+          },
+          {
+            "locator": "Hansard 选区表第一项，Waterford 任期始于 1874 年 1 月 31 日。DIB 同载该选区及初任年。",
+            "role": "outcome",
+            "source_id": "src/cb-hansard.html"
+          },
+          {
+            "locator": "DIB 婚姻段，1878 年与 Ellen Gardner 结婚。",
+            "role": "outcome",
+            "source_id": "src/dib-beresford"
+          }
+        ],
+        "research_round": 194,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1859-12 参军、1866 父亲去世、1874-01-31 当选议员、1878 初婚",
+        "unit": "CH-249"
+      }
+    },
+    "C-38d278e2bed7c2a7d78cb4e1": {
+      "item": "C4117",
+      "key": {
+        "answer": [
+          {
+            "age": 19,
+            "event": "进银行工作"
+          },
+          {
+            "age": 27,
+            "event": "初婚"
+          },
+          {
+            "age": 32,
+            "event": "在大火中抢运货物"
+          },
+          {
+            "age": 53,
+            "event": "出任世博会主席"
+          }
+        ],
+        "id": "C4117",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1838-10-10",
+        "control_stratum": "本人掌印",
+        "cutoff": "1895 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1895",
+        "dispute": "Jane Addams Digital Edition 写 1837 年。取本人自述和纽伯里档案馆录相合的 1838-10-10。基准年份变更会影响大火发生时的年龄。",
+        "entity": "Harlow Niles Higinbotham",
+        "event_cutoff": "1895",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4117",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h19.png": "c8f5d81dffa91296e8101681555142cdf026e905ae789bd766b25b019e9a75cf"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4109",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "自传明记十九岁入职，按同一手稿所载出生年核对相符。",
+            "aliases": [
+              "在银行工作",
+              "到银行做出纳",
+              "进入银行工作",
+              "当银行出纳",
+              "去银行工作",
+              "入银行任职",
+              "当银行职员",
+              "在银行做记账员",
+              "成为银行出纳",
+              "在银行当出纳"
+            ],
+            "event": "进银行工作",
+            "evidence": "自传教育段末，1857 年入 Joliet 银行做记账员和出纳。",
+            "high": 19,
+            "low": 19,
+            "occurred": "1857",
+            "source_id": "src/higpdftext.txt"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "回忆录婚礼段，1865 年 12 月 7 日与 Rachel Davison 成婚。",
+            "high": 27,
+            "low": 27,
+            "occurred": "1865-12-07",
+            "source_id": "src/higpdftext.txt"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "遭遇大火",
+              "亲历大火",
+              "火灾中抢救货物",
+              "经历大火",
+              "在大火中抢救货物",
+              "经历火灾",
+              "商店遭遇火灾",
+              "任职的商店被烧毁",
+              "经历芝加哥大火",
+              "在大火中转移货物",
+              "组织抢救商店货物",
+              "店铺失火",
+              "遭遇火灾",
+              "亲历火灾"
+            ],
+            "event": "在大火中抢运货物",
+            "evidence": "Chicago fire 段，1871 年 10 月 9 日调车抢运货物。这里用行动日，恰在生日前一天。",
+            "high": 32,
+            "low": 32,
+            "occurred": "1871-10-09",
+            "source_id": "src/higpdftext.txt"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "担任世博会主席",
+              "当选世博会主席",
+              "担任世界博览会主席",
+              "出任世界博览会主席",
+              "就任世博会主席",
+              "出任博览会主席",
+              "出任芝加哥世博会主席",
+              "出任世博会董事会主席",
+              "负责筹办世博会"
+            ],
+            "event": "出任世博会主席",
+            "evidence": "世博会筹备段，1892 年 8 月 18 日接受董事会主席职务。1893 是博览会举办年。",
+            "high": 53,
+            "low": 53,
+            "occurred": "1892-08-18",
+            "source_id": "src/higpdftext.txt"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h19.png",
+            "extraction": {
+              "file": "h19.png",
+              "frame": [
+                91,
+                130,
+                467,
+                606
+              ],
+              "page": 257,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  435,
+                  300,
+                  469,
+                  356
+                ],
+                [
+                  410,
+                  350,
+                  469,
+                  442
+                ],
+                [
+                  400,
+                  439,
+                  469,
+                  541
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "c8f5d81dffa91296e8101681555142cdf026e905ae789bd766b25b019e9a75cf",
+              "size": [
+                752,
+                952
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate LIV，Harlow Niles Higinbotham。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 257,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "自传开头出生日期，后部林肯演说开头自述生年，均为 1838。",
+            "role": "date",
+            "source_id": "src/higpdftext.txt"
+          },
+          {
+            "locator": "纽伯里藏信馆录，生平段，1838 年 10 月 10 日。",
+            "role": "crosscheck",
+            "source_id": "src/hig-newberry"
+          },
+          {
+            "locator": "Jane Addams Digital Edition，另记 1837-10-10 及姓氏双 g 拼法。婚姻及展会职务方向相合。",
+            "role": "crosscheck",
+            "source_id": "src/hig2.html"
+          },
+          {
+            "locator": "机构网页先行查阅笔记，后取得同版全文，以全文为核验底本。",
+            "role": "crosscheck",
+            "source_id": "src/hig-monroe"
+          },
+          {
+            "locator": "自传教育段末，1857 年入 Joliet 银行做记账员和出纳。",
+            "role": "outcome",
+            "source_id": "src/higpdftext.txt"
+          },
+          {
+            "locator": "回忆录婚礼段，1865 年 12 月 7 日与 Rachel Davison 成婚。",
+            "role": "outcome",
+            "source_id": "src/higpdftext.txt"
+          },
+          {
+            "locator": "Chicago fire 段，1871 年 10 月 9 日调车抢运货物。这里用行动日，恰在生日前一天。",
+            "role": "outcome",
+            "source_id": "src/higpdftext.txt"
+          },
+          {
+            "locator": "世博会筹备段，1892 年 8 月 18 日接受董事会主席职务。1893 是博览会举办年。",
+            "role": "outcome",
+            "source_id": "src/higpdftext.txt"
+          }
+        ],
+        "research_round": 195,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1857 进银行工作、1865-12-07 初婚、1871-10-09 在大火中抢运货物、1892-08-18 出任世博会主席",
+        "unit": "CH-257"
+      }
+    },
+    "C-434fd41c0b3ab89689217c1f": {
+      "item": "C4118",
+      "key": {
+        "answer": [
+          {
+            "age": 21,
+            "event": "取得律师资格"
+          },
+          {
+            "age": 28,
+            "event": "初婚"
+          },
+          {
+            "age": 29,
+            "event": "被俘"
+          },
+          {
+            "age": 34,
+            "event": "出任州总检察长"
+          }
+        ],
+        "id": "C4118",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1833-08-11",
+        "control_stratum": "本人掌印",
+        "cutoff": "1895-04-06 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1895-04-06",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，遮去署名、日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Robert Green Ingersoll",
+        "event_cutoff": "1895-04-06",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4118",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h20.png": "0c809f710f6ff18aed6d45ab2ac2a515fbeba979d87d0be5072aef334994bb2e"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4101",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "成为律师",
+              "获律师资格",
+              "成为执业律师",
+              "取得律师执业资格",
+              "获准律师执业",
+              "获准执业",
+              "开始当律师",
+              "获准从事律师工作"
+            ],
+            "event": "取得律师资格",
+            "evidence": "年表，1854-12-20，Mount Vernon 的准许律师执业记录。",
+            "high": 21,
+            "low": 21,
+            "occurred": "1854-12-20",
+            "source_id": "src/ingprof.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "年表，1862 年 2 月 13 日与 Eva Parker 结婚。",
+            "high": 28,
+            "low": 28,
+            "occurred": "1862-02-13",
+            "source_id": "src/ingprof.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "被俘虏",
+              "遭俘",
+              "成为战俘",
+              "在战争中被俘",
+              "被敌方俘虏",
+              "战时被俘",
+              "在内战中被俘",
+              "作战被俘",
+              "沦为战俘",
+              "被敌军俘虏"
+            ],
+            "event": "被俘",
+            "evidence": "年表，1862 年 12 月 17 日 Lexington，记录当事人被俘。",
+            "high": 29,
+            "low": 29,
+            "occurred": "1862-12-17",
+            "source_id": "src/ingprof.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "出任州检察长",
+              "出任伊利诺伊州总检察长",
+              "任州总检察长",
+              "担任州检察长",
+              "担任州总检察长",
+              "获任州总检察长",
+              "担任州司法部长",
+              "出任州司法部长",
+              "获任总检察长",
+              "成为州总检察长"
+            ],
+            "event": "出任州总检察长",
+            "evidence": "国会图书馆藏手稿说明，1867 年由州长委任。",
+            "high": 34,
+            "low": 33,
+            "occurred": "1867",
+            "source_id": "src/loc-ing"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h20.png",
+            "extraction": {
+              "file": "h20.png",
+              "frame": [
+                53,
+                112,
+                449,
+                586
+              ],
+              "page": 275,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  387,
+                  310,
+                  448,
+                  383
+                ],
+                [
+                  382,
+                  378,
+                  448,
+                  426
+                ],
+                [
+                  373,
+                  423,
+                  448,
+                  452
+                ],
+                [
+                  369,
+                  452,
+                  448,
+                  478
+                ],
+                [
+                  363,
+                  478,
+                  448,
+                  516
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "0c809f710f6ff18aed6d45ab2ac2a515fbeba979d87d0be5072aef334994bb2e",
+              "size": [
+                792,
+                948
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXI，Robert Ingersoll。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 275,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "Ingersoll Chronology 出生条。",
+            "role": "date",
+            "source_id": "src/ingprof.html"
+          },
+          {
+            "locator": "美国国会图书馆，1867 年委任方式与任期，未将任期终点作上任年份。",
+            "role": "crosscheck",
+            "source_id": "src/loc-ing"
+          },
+          {
+            "locator": "年表，1854-12-20，Mount Vernon 的准许律师执业记录。",
+            "role": "outcome",
+            "source_id": "src/ingprof.html"
+          },
+          {
+            "locator": "年表，1862 年 2 月 13 日与 Eva Parker 结婚。",
+            "role": "outcome",
+            "source_id": "src/ingprof.html"
+          },
+          {
+            "locator": "年表，1862 年 12 月 17 日 Lexington，记录当事人被俘。",
+            "role": "outcome",
+            "source_id": "src/ingprof.html"
+          },
+          {
+            "locator": "国会图书馆藏手稿说明，1867 年由州长委任。",
+            "role": "outcome",
+            "source_id": "src/loc-ing"
+          }
+        ],
+        "research_round": 195,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1854-12-20 取得律师资格、1862-02-13 初婚、1862-12-17 被俘、1867 出任州总检察长",
+        "unit": "CH-275"
+      }
+    },
+    "C-5fff8a88754650e7605dbb4b": {
+      "item": "C4102",
+      "key": {
+        "answer": [
+          {
+            "age": 21,
+            "event": "结婚"
+          },
+          {
+            "age": 23,
+            "event": "生子"
+          },
+          {
+            "age": 32,
+            "event": "继承遗产"
+          },
+          {
+            "age": 39,
+            "event": "当选协会主席"
+          }
+        ],
+        "id": "C4102",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1851-08-03",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Isabella Caroline Somerset",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4102",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h04.png": "42966c21aa9cf57c74bb755602f08a63824a478cde45b1c28c14c462baf2e7c8"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4106",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "初婚",
+              "成婚",
+              "嫁人",
+              "出嫁",
+              "第一次结婚",
+              "成家",
+              "与丈夫结婚"
+            ],
+            "event": "结婚",
+            "evidence": "家世段记 1872 年嫁 Lord Henry Somerset。",
+            "high": 21,
+            "low": 20,
+            "occurred": "1872",
+            "source_id": "src/bio-somerset.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "生下儿子",
+              "生下一个儿子",
+              "儿子出生",
+              "生下孩子",
+              "生育",
+              "生育孩子",
+              "生下第一个孩子",
+              "生下独子",
+              "成为母亲",
+              "生下长子",
+              "生孩子"
+            ],
+            "event": "生子",
+            "evidence": "婚姻段明确写 1874 年唯一的孩子 Henry Charles Somers Augustus 出生。",
+            "high": 23,
+            "low": 22,
+            "occurred": "1874",
+            "source_id": "src/bio-somerset.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "继承父亲的遗产",
+              "继承父亲的地产",
+              "继承地产",
+              "继承父产",
+              "继承父亲遗产",
+              "继承家产",
+              "继承庄园",
+              "继承产业"
+            ],
+            "event": "继承遗产",
+            "evidence": "1883 年 Earl Somers 去世后继承其地产。只锁继承这一件事，父丧不另算第二项。",
+            "high": 32,
+            "low": 31,
+            "occurred": "1883",
+            "source_id": "src/bio-somerset.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "出任协会主席",
+              "担任协会主席",
+              "当选会长",
+              "当选妇女协会会长",
+              "当选禁酒协会主席",
+              "当选妇女禁酒协会主席",
+              "当选协会会长",
+              "出任协会会长",
+              "成为协会主席",
+              "当选禁酒协会会长"
+            ],
+            "event": "当选协会主席",
+            "evidence": "禁酒运动段，1890 年当选 British Women's Temperance Association 主席。",
+            "high": 39,
+            "low": 38,
+            "occurred": "1890",
+            "source_id": "src/bio-somerset.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h04.png",
+            "extraction": {
+              "file": "h04.png",
+              "frame": [
+                84,
+                122,
+                464,
+                590
+              ],
+              "page": 269,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  417,
+                  326,
+                  478,
+                  431
+                ],
+                [
+                  398,
+                  392,
+                  478,
+                  479
+                ],
+                [
+                  380,
+                  450,
+                  477,
+                  563
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "42966c21aa9cf57c74bb755602f08a63824a478cde45b1c28c14c462baf2e7c8",
+              "size": [
+                760,
+                936
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLVII，Lady Henry Somerset。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 269,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "开篇 1851 年 8 月 3 日，婚后称 Lady Henry Somerset。",
+            "role": "date",
+            "source_id": "src/bio-somerset.html"
+          },
+          {
+            "locator": "White Ribbon Association 对 Lady Henry Somerset 的传记和社会工作记录。",
+            "role": "crosscheck",
+            "source_id": "src/bio-somersetwr.html"
+          },
+          {
+            "locator": "家世段记 1872 年嫁 Lord Henry Somerset。",
+            "role": "outcome",
+            "source_id": "src/bio-somerset.html"
+          },
+          {
+            "locator": "婚姻段明确写 1874 年唯一的孩子 Henry Charles Somers Augustus 出生。",
+            "role": "outcome",
+            "source_id": "src/bio-somerset.html"
+          },
+          {
+            "locator": "1883 年 Earl Somers 去世后继承其地产。只锁继承这一件事，父丧不另算第二项。",
+            "role": "outcome",
+            "source_id": "src/bio-somerset.html"
+          },
+          {
+            "locator": "禁酒运动段，1890 年当选 British Women's Temperance Association 主席。",
+            "role": "outcome",
+            "source_id": "src/bio-somerset.html"
+          }
+        ],
+        "research_round": 171,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1872 结婚、1874 生子、1883 继承遗产、1890 当选协会主席",
+        "unit": "CH-269"
+      }
+    },
+    "C-6d3058b0a080598bb36ca97b": {
+      "item": "C4108",
+      "key": {
+        "answer": [
+          {
+            "age": 18,
+            "event": "离乡到亲属的工厂工作"
+          },
+          {
+            "age": 25,
+            "event": "初婚"
+          },
+          {
+            "age": 37,
+            "event": "当选市长"
+          },
+          {
+            "age": 39,
+            "event": "当选议员"
+          }
+        ],
+        "id": "C4108",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1836-07-08",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "1854 年从伦敦迁至伯明翰有年份和年龄互证。家族档案还记 1887 年赴美谈判，本版选四类经历时优先采用有直接年龄依据的迁居。首婚与其余婚姻分开，后来的改选不重复计分。",
+        "entity": "Joseph Chamberlain",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4108",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h10.png": "2196ab7d7985912310366c93ad3ed32a571e677f12d97309df3770c6735be278"
+        },
+        "independence": "与下一位图主为父子，图 XXXV 题下明示。合并为一个分析组，禁止拆分和彼此调图。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4115",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "据伯明翰大学家族档案指南的 at the age of eighteen。",
+            "aliases": [
+              "迁往外地进亲属工厂",
+              "到亲戚的工厂工作",
+              "到伯明翰工作",
+              "迁居伯明翰",
+              "移居伯明翰",
+              "搬到伯明翰",
+              "外出进厂",
+              "到外地工厂工作",
+              "离乡进厂",
+              "离家到外地工作",
+              "去外地工作",
+              "赴外地工作",
+              "离家工作",
+              "离乡工作",
+              "离家到亲戚处工作",
+              "到亲戚的企业工作",
+              "迁居外地工作",
+              "外出谋生",
+              "离乡谋生"
+            ],
+            "event": "离乡到亲属的工厂工作",
+            "evidence": "资源指南第 1 页第二段。派去外地照料父亲在亲属工厂的投资，早在伦敦已有学徒经历，不能把它计为首次工作。",
+            "high": 18,
+            "low": 18,
+            "occurred": "1854",
+            "source_id": "src/w-birm-j.pdf"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "Joseph 小节家庭段，1861 年与 Harriet Kenrick 结婚。",
+            "high": 25,
+            "low": 24,
+            "occurred": "1861",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "出任市长",
+              "任市长",
+              "成为市长",
+              "担任市长",
+              "就任市长",
+              "当上市长",
+              "首次出任市长",
+              "出任伯明翰市长"
+            ],
+            "event": "当选市长",
+            "evidence": "Joseph 小节任职段，任伯明翰市长始于 1873 年。",
+            "high": 37,
+            "low": 36,
+            "occurred": "1873",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当选国会议员",
+              "当选下院议员",
+              "成为议员",
+              "首次当选议员",
+              "进入议会",
+              "进入国会",
+              "首次进入议会",
+              "当选下议院议员",
+              "成为国会议员",
+              "进入下议院"
+            ],
+            "event": "当选议员",
+            "evidence": "Hansard，Constituencies 第一项，1876 年 6 月 27 日起任伯明翰选区议员。1885 年转区不另算。",
+            "high": 39,
+            "low": 39,
+            "occurred": "1876-06-27",
+            "source_id": "src/jc-hansard.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h10.png",
+            "extraction": {
+              "file": "h10.png",
+              "frame": [
+                29,
+                115,
+                429,
+                631
+              ],
+              "page": 281,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  365,
+                  387,
+                  429,
+                  588
+                ],
+                [
+                  396,
+                  350,
+                  429,
+                  393
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "2196ab7d7985912310366c93ad3ed32a571e677f12d97309df3770c6735be278",
+              "size": [
+                800,
+                1032
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXIV，Joseph Chamberlain。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 281,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "家族档案指南 Joseph 小节明记十八岁移居协助亲属经营。另查首婚和市长任期。",
+            "role": "crosscheck",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "locator": "Hansard 任职表可交叉核对其入议会与任职时间，区分伯明翰选区及后来的西区。",
+            "role": "crosscheck",
+            "source_id": "src/jc-hansard.html"
+          },
+          {
+            "locator": "第 1 页第二段，出生于伦敦的具体日期、先当学徒与 1854 年受派到伯明翰的先后。",
+            "role": "date",
+            "source_id": "src/w-birm-j.pdf"
+          },
+          {
+            "locator": "资源指南第 1 页第二段。派去外地照料父亲在亲属工厂的投资，早在伦敦已有学徒经历，不能把它计为首次工作。",
+            "role": "outcome",
+            "source_id": "src/w-birm-j.pdf"
+          },
+          {
+            "locator": "Joseph 小节家庭段，1861 年与 Harriet Kenrick 结婚。",
+            "role": "outcome",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "locator": "Joseph 小节任职段，任伯明翰市长始于 1873 年。",
+            "role": "outcome",
+            "source_id": "src/bio-joseph.html"
+          },
+          {
+            "locator": "Hansard，Constituencies 第一项，1876 年 6 月 27 日起任伯明翰选区议员。1885 年转区不另算。",
+            "role": "outcome",
+            "source_id": "src/jc-hansard.html"
+          }
+        ],
+        "research_round": 191,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1854 离乡到亲属的工厂工作、1861 初婚、1873 当选市长、1876-06-27 当选议员",
+        "unit": "Chamberlain-family"
+      }
+    },
+    "C-6e0b2d31d9784bee64870e2b": {
+      "item": "C4115",
+      "key": {
+        "answer": [
+          {
+            "age": 23,
+            "event": "从神学院毕业"
+          },
+          {
+            "age": 23,
+            "event": "初婚"
+          },
+          {
+            "age": 31,
+            "event": "辞去牧师职务"
+          },
+          {
+            "age": 33,
+            "event": "赴波士顿任牧师"
+          }
+        ],
+        "id": "C4115",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1841-06-10",
+        "control_stratum": "本人掌印",
+        "cutoff": "1895 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1895",
+        "dispute": "两份资料对脱离原教会与改宗的叙述口径不同。取有明确年份的辞职与异地任职。毕业和结婚同年，先后不考。",
+        "entity": "Minot Judson Savage",
+        "event_cutoff": "1895",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4115",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h17.png": "b938c25564c2cc21ca10795822a32139f0d6cfedd3cefe30b7cdd38940b5d6ef"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4113",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "神学院毕业",
+              "神学毕业",
+              "完成神学学业",
+              "读完神学院",
+              "毕业于神学院",
+              "完成神学训练",
+              "神学课程毕业"
+            ],
+            "event": "从神学院毕业",
+            "evidence": "SPR 生平首段及哈佛神学院馆藏传记，1864 年从 Bangor Theological Seminary 毕业。",
+            "high": 23,
+            "low": 22,
+            "occurred": "1864",
+            "source_id": "src/savage2.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "SPR，婚姻段，1864 年与一位教士的女儿结婚。",
+            "high": 23,
+            "low": 22,
+            "occurred": "1864",
+            "source_id": "src/savage2.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "辞去牧职",
+              "辞去教会职务",
+              "辞去牧师职位",
+              "辞去牧师一职",
+              "辞去当地牧职",
+              "辞去教职",
+              "辞去教会工作",
+              "辞去牧职离开教会",
+              "辞去本堂牧职"
+            ],
+            "event": "辞去牧师职务",
+            "evidence": "哈佛神学院图书馆传记次段，1872 年从 Hannibal 教会辞职。",
+            "high": 31,
+            "low": 30,
+            "occurred": "1872",
+            "source_id": "src/hds-savage"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "到波士顿任牧师",
+              "到波士顿传教",
+              "转到波士顿任职",
+              "调往波士顿",
+              "去波士顿任职",
+              "在波士顿任牧师",
+              "转到波士顿教会",
+              "赴波士顿任职",
+              "到波士顿工作"
+            ],
+            "event": "赴波士顿任牧师",
+            "evidence": "SPR 生平段，1874 年起在波士顿 Church of the Unity 任职。哈佛馆描述其在芝加哥的一年任期。",
+            "high": 33,
+            "low": 32,
+            "occurred": "1874",
+            "source_id": "src/savage2.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h17.png",
+            "extraction": {
+              "file": "h17.png",
+              "frame": [
+                70,
+                82,
+                447,
+                615
+              ],
+              "page": 255,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  61,
+                  446,
+                  152,
+                  470
+                ],
+                [
+                  61,
+                  470,
+                  166,
+                  482
+                ],
+                [
+                  61,
+                  482,
+                  186,
+                  503
+                ],
+                [
+                  61,
+                  503,
+                  202,
+                  519
+                ],
+                [
+                  61,
+                  519,
+                  218,
+                  542
+                ],
+                [
+                  61,
+                  542,
+                  238,
+                  568
+                ],
+                [
+                  61,
+                  568,
+                  265,
+                  616
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "b938c25564c2cc21ca10795822a32139f0d6cfedd3cefe30b7cdd38940b5d6ef",
+              "size": [
+                754,
+                1066
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate LIII，Minot J. Savage。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 255,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "SPR 生平段，生于 1841-06-10。",
+            "role": "date",
+            "source_id": "src/savage2.html"
+          },
+          {
+            "locator": "哈佛神学院图书馆，毕业、辞去牧职及到波士顿。",
+            "role": "crosscheck",
+            "source_id": "src/hds-savage"
+          },
+          {
+            "locator": "SPR 生平首段及哈佛神学院馆藏传记，1864 年从 Bangor Theological Seminary 毕业。",
+            "role": "outcome",
+            "source_id": "src/savage2.html"
+          },
+          {
+            "locator": "SPR，婚姻段，1864 年与一位教士的女儿结婚。",
+            "role": "outcome",
+            "source_id": "src/savage2.html"
+          },
+          {
+            "locator": "哈佛神学院图书馆传记次段，1872 年从 Hannibal 教会辞职。",
+            "role": "outcome",
+            "source_id": "src/hds-savage"
+          },
+          {
+            "locator": "SPR 生平段，1874 年起在波士顿 Church of the Unity 任职。哈佛馆描述其在芝加哥的一年任期。",
+            "role": "outcome",
+            "source_id": "src/savage2.html"
+          }
+        ],
+        "research_round": 193,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1864 从神学院毕业、1864 初婚、1872 辞去牧师职务、1874 赴波士顿任牧师",
+        "unit": "CH-255"
+      }
+    },
+    "C-7f5c353ee19c112e9790f0d4": {
+      "item": "C4119",
+      "key": {
+        "answer": [
+          {
+            "age": 18,
+            "event": "会见精神导师"
+          },
+          {
+            "age": 21,
+            "event": "父亲去世"
+          },
+          {
+            "age": 27,
+            "event": "开始云游"
+          },
+          {
+            "age": 30,
+            "event": "在世界宗教大会演讲"
+          }
+        ],
+        "id": "C4119",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1863-01-12",
+        "control_stratum": "本人掌印",
+        "cutoff": "1895 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1895",
+        "dispute": "俗名和出家名按同一人。会见导师取原传所列寺内会面，不就初见地点或正式入门日期作判断。",
+        "entity": "Swami Vivekananda",
+        "event_cutoff": "1895",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4119",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h21.png": "e56f7ba414278c834b5fcbc0d6e30d3021bd4ca313cfd594a881ba841beb7e98"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4116",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "会见师父",
+              "与师父见面",
+              "与导师见面",
+              "拜访恩师",
+              "拜访精神导师",
+              "见到精神导师",
+              "会见导师",
+              "与宗教导师见面",
+              "会见宗教导师",
+              "拜访导师",
+              "在寺庙见导师",
+              "会见罗摩克里希纳"
+            ],
+            "event": "会见精神导师",
+            "evidence": "Belur Math，1881 年 11 月前去见 Sri Ramakrishna。按见面计，不把这天写成正式受戒。",
+            "high": 18,
+            "low": 18,
+            "occurred": "1881-11",
+            "source_id": "src/vivekananda.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "父亲过世",
+              "父亲离世",
+              "丧父",
+              "失去父亲",
+              "父亲逝世",
+              "父亡",
+              "父丧"
+            ],
+            "event": "父亲去世",
+            "evidence": "原传，1884 年父亲突然过世，随后家境急变。",
+            "high": 21,
+            "low": 20,
+            "occurred": "1884",
+            "source_id": "src/vivekananda.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "开始云游印度",
+              "开始游历印度",
+              "开始全国游历",
+              "踏上云游之旅",
+              "离开寺院云游",
+              "离开寺院远行",
+              "在国内长期游历",
+              "离开寺院长期游历",
+              "出门云游",
+              "云游",
+              "周游印度",
+              "开始长途游历"
+            ],
+            "event": "开始云游",
+            "evidence": "原传，1890 年年中离开 Baranagar Math，启程长期遍访印度。",
+            "high": 27,
+            "low": 26,
+            "occurred": "1890",
+            "source_id": "src/vivekananda.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "参加世界宗教大会",
+              "在国外宗教大会演说",
+              "赴美演讲",
+              "在美国演讲",
+              "在芝加哥演讲",
+              "在国际宗教大会讲话",
+              "在世界宗教大会发言",
+              "出席世界宗教大会",
+              "在美国发表演讲",
+              "在宗教大会演讲",
+              "在国外演讲",
+              "在国际宗教会议上演讲"
+            ],
+            "event": "在世界宗教大会演讲",
+            "evidence": "大会开幕致辞头注，1893 年 9 月 11 日，芝加哥。传记也记同年 9 月。",
+            "high": 30,
+            "low": 30,
+            "occurred": "1893-09-11",
+            "source_id": "src/vivek1893.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h21.png",
+            "extraction": {
+              "file": "h21.png",
+              "frame": [
+                63,
+                103,
+                431,
+                604
+              ],
+              "page": 297,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  70,
+                  411,
+                  132,
+                  457
+                ],
+                [
+                  70,
+                  457,
+                  145,
+                  478
+                ],
+                [
+                  70,
+                  478,
+                  156,
+                  495
+                ],
+                [
+                  70,
+                  495,
+                  166,
+                  514
+                ],
+                [
+                  70,
+                  514,
+                  184,
+                  568
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "e56f7ba414278c834b5fcbc0d6e30d3021bd4ca313cfd594a881ba841beb7e98",
+              "size": [
+                736,
+                1002
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLII，Swami Vivekananda。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 297,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "Belur Math 原传出生段。",
+            "role": "date",
+            "source_id": "src/vivekananda.html"
+          },
+          {
+            "locator": "大会开幕演讲头注，用于核实公开发言日期。",
+            "role": "crosscheck",
+            "source_id": "src/chicago-vivek"
+          },
+          {
+            "locator": "补取的开幕演讲原页头注，1893-09-11。",
+            "role": "crosscheck",
+            "source_id": "src/vivek1893.html"
+          },
+          {
+            "locator": "Belur Math，1881 年 11 月前去见 Sri Ramakrishna。按见面计，不把这天写成正式受戒。",
+            "role": "outcome",
+            "source_id": "src/vivekananda.html"
+          },
+          {
+            "locator": "原传，1884 年父亲突然过世，随后家境急变。",
+            "role": "outcome",
+            "source_id": "src/vivekananda.html"
+          },
+          {
+            "locator": "原传，1890 年年中离开 Baranagar Math，启程长期遍访印度。",
+            "role": "outcome",
+            "source_id": "src/vivekananda.html"
+          },
+          {
+            "locator": "大会开幕致辞头注，1893 年 9 月 11 日，芝加哥。传记也记同年 9 月。",
+            "role": "outcome",
+            "source_id": "src/vivek1893.html"
+          }
+        ],
+        "research_round": 195,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1881-11 会见精神导师、1884 父亲去世、1890 开始云游、1893-09-11 在世界宗教大会演讲",
+        "unit": "CH-297"
+      }
+    },
+    "C-8c8fede0616b00375d6ec579": {
+      "item": "C4104",
+      "key": {
+        "answer": [
+          {
+            "age": 16,
+            "event": "做学徒"
+          },
+          {
+            "age": 31,
+            "event": "开店"
+          },
+          {
+            "age": 35,
+            "event": "结婚"
+          },
+          {
+            "age": 55,
+            "event": "店铺遭火灾"
+          }
+        ],
+        "id": "C4104",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1831-09-29",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "William Whiteley",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4104",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h06b.png": "75c4e40c194df9d03c86db284761491a3c6cede367b840206c036ff2246f76c3"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4114",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当学徒",
+              "开始当学徒",
+              "成为学徒",
+              "进入布店当学徒",
+              "到布店当学徒",
+              "做布商学徒",
+              "入布店学徒",
+              "开始学徒生涯"
+            ],
+            "event": "做学徒",
+            "evidence": "DNB 开篇，1848 年 6 月在 Wakefield 跟商家学习布匹零售。",
+            "high": 16,
+            "low": 16,
+            "occurred": "1848-06",
+            "source_id": "src/bio-whiteleydnb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "开设店铺",
+              "开设第一家商店",
+              "开第一家店",
+              "开办商店",
+              "自己开店",
+              "独立开店",
+              "开商店",
+              "开了第一家店",
+              "开店创业",
+              "开布店",
+              "自立门户开店"
+            ],
+            "event": "开店",
+            "evidence": "DNB，Westbourne Grove 段，1863 年 3 月 11 日开第一间店。",
+            "high": 31,
+            "low": 31,
+            "occurred": "1863-03-11",
+            "source_id": "src/bio-whiteleydnb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "初婚",
+              "成婚",
+              "娶妻",
+              "第一次结婚",
+              "成家"
+            ],
+            "event": "结婚",
+            "evidence": "婚礼日期见 Elmbridge Hundred，Harriet Sarah Hill 段。",
+            "high": 35,
+            "low": 35,
+            "occurred": "1867-02-23",
+            "source_id": "src/bio-whiteley.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "商店失火",
+              "店铺失火",
+              "商店遭大火",
+              "商铺被烧",
+              "店铺被烧毁",
+              "商店发生火灾",
+              "遭遇店铺火灾",
+              "商店被烧毁",
+              "商铺失火",
+              "商场失火",
+              "店铺遭遇火灾"
+            ],
+            "event": "店铺遭火灾",
+            "evidence": "DNB 叙历次火灾，取 1887 年 8 月 6 至 9 日那场损失最大者。不是第一次火灾，也不计私人住宅。",
+            "high": 55,
+            "low": 55,
+            "occurred": "1887-08",
+            "source_id": "src/bio-whiteleydnb.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h06b.png",
+            "extraction": {
+              "file": "h06b.png",
+              "frame": [
+                66,
+                145,
+                426,
+                558
+              ],
+              "page": 251,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  382,
+                  323,
+                  440,
+                  362
+                ],
+                [
+                  365,
+                  343,
+                  440,
+                  418
+                ],
+                [
+                  359,
+                  389,
+                  441,
+                  448
+                ],
+                [
+                  357,
+                  435,
+                  442,
+                  485
+                ],
+                [
+                  354,
+                  468,
+                  442,
+                  552
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "75c4e40c194df9d03c86db284761491a3c6cede367b840206c036ff2246f76c3",
+              "size": [
+                720,
+                826
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate LI，William Whiteley。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 251,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "DNB Whiteley 传开篇，1831 年 9 月 29 日出生。",
+            "role": "date",
+            "source_id": "src/bio-whiteleydnb.html"
+          },
+          {
+            "locator": "首店、婚礼和多次大火段，结婚日期精确到日。",
+            "role": "crosscheck",
+            "source_id": "src/bio-whiteley.html"
+          },
+          {
+            "locator": "DNB 开篇，1848 年 6 月在 Wakefield 跟商家学习布匹零售。",
+            "role": "outcome",
+            "source_id": "src/bio-whiteleydnb.html"
+          },
+          {
+            "locator": "DNB，Westbourne Grove 段，1863 年 3 月 11 日开第一间店。",
+            "role": "outcome",
+            "source_id": "src/bio-whiteleydnb.html"
+          },
+          {
+            "locator": "婚礼日期见 Elmbridge Hundred，Harriet Sarah Hill 段。",
+            "role": "outcome",
+            "source_id": "src/bio-whiteley.html"
+          },
+          {
+            "locator": "DNB 叙历次火灾，取 1887 年 8 月 6 至 9 日那场损失最大者。不是第一次火灾，也不计私人住宅。",
+            "role": "outcome",
+            "source_id": "src/bio-whiteleydnb.html"
+          }
+        ],
+        "research_round": 184,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1848-06 做学徒、1863-03-11 开店、1867-02-23 结婚、1887-08 店铺遭火灾",
+        "unit": "CH-251"
+      }
+    },
+    "C-952ddebe27c3f8bb5edb3a2a": {
+      "item": "C4110",
+      "key": {
+        "answer": [
+          {
+            "age": 20,
+            "event": "获得诗歌奖"
+          },
+          {
+            "age": 22,
+            "event": "初婚"
+          },
+          {
+            "age": 29,
+            "event": "成为报社社论撰稿人"
+          },
+          {
+            "age": 47,
+            "event": "出版长诗"
+          }
+        ],
+        "id": "C4110",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1832-06-10",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894-06-20 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894-06-20",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Edwin Arnold",
+        "event_cutoff": "1894-06-20",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4110",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h12b.png": "b7b7404984f6681b8c921ee0112f726a0f825204174d110a21ed80854d299344"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4119",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "获诗歌奖",
+              "获诗奖",
+              "诗歌获奖",
+              "写诗获奖",
+              "因诗作获奖",
+              "作品获得诗歌奖",
+              "获纽迪盖特诗歌奖",
+              "获纽迪盖特奖",
+              "诗作获奖",
+              "以诗获奖",
+              "大学诗歌比赛获奖",
+              "在诗歌比赛中获奖"
+            ],
+            "event": "获得诗歌奖",
+            "evidence": "首段，1852 年获牛津纽迪盖特诗歌奖，核的是获奖本身。",
+            "high": 20,
+            "low": 19,
+            "occurred": "1852",
+            "source_id": "src/bio-arnold.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "家属段第一次婚姻，1854 年与 Katharine Elizabeth 结婚。",
+            "high": 22,
+            "low": 21,
+            "occurred": "1854",
+            "source_id": "src/bio-arnold.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "任报纸主笔",
+              "担任报纸主笔",
+              "到报社工作",
+              "进入报社",
+              "任报社主笔",
+              "为报纸撰写社论",
+              "转行从事新闻工作",
+              "当报人",
+              "从事报业",
+              "成为社论作者",
+              "开始在报社工作",
+              "担任报社主笔",
+              "加入报社",
+              "从事新闻工作"
+            ],
+            "event": "成为报社社论撰稿人",
+            "evidence": "访英段，1861 年受聘为《每日电讯报》社论撰稿人。",
+            "high": 29,
+            "low": 28,
+            "occurred": "1861",
+            "source_id": "src/bio-arnold.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "发表长诗",
+              "出版史诗",
+              "发表史诗",
+              "出版叙事长诗",
+              "发表叙事长诗",
+              "出版亚洲之光",
+              "出版《亚洲之光》",
+              "长诗出版",
+              "史诗出版",
+              "诗作亚洲之光出版"
+            ],
+            "event": "出版长诗",
+            "evidence": "写作生涯段，1879 年出版 The Light of Asia。未把这一年记成首次发表诗作。",
+            "high": 47,
+            "low": 46,
+            "occurred": "1879",
+            "source_id": "src/bio-arnold.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h12b.png",
+            "extraction": {
+              "file": "h12b.png",
+              "frame": [
+                57,
+                100,
+                444,
+                615
+              ],
+              "page": 293,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  364,
+                  548,
+                  448,
+                  600
+                ],
+                [
+                  371,
+                  513,
+                  448,
+                  552
+                ],
+                [
+                  375,
+                  484,
+                  448,
+                  519
+                ],
+                [
+                  379,
+                  435,
+                  448,
+                  490
+                ],
+                [
+                  408,
+                  381,
+                  448,
+                  447
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "b7b7404984f6681b8c921ee0112f726a0f825204174d110a21ed80854d299344",
+              "size": [
+                774,
+                1030
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XL，Edwin Arnold。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 293,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "英国《国家人物传记辞典》第二补编，Arnold, Edwin 开篇。",
+            "role": "date",
+            "source_id": "src/bio-arnold.html"
+          },
+          {
+            "locator": "首段，1852 年获牛津纽迪盖特诗歌奖，核的是获奖本身。",
+            "role": "outcome",
+            "source_id": "src/bio-arnold.html"
+          },
+          {
+            "locator": "家属段第一次婚姻，1854 年与 Katharine Elizabeth 结婚。",
+            "role": "outcome",
+            "source_id": "src/bio-arnold.html"
+          },
+          {
+            "locator": "访英段，1861 年受聘为《每日电讯报》社论撰稿人。",
+            "role": "outcome",
+            "source_id": "src/bio-arnold.html"
+          },
+          {
+            "locator": "写作生涯段，1879 年出版 The Light of Asia。未把这一年记成首次发表诗作。",
+            "role": "outcome",
+            "source_id": "src/bio-arnold.html"
+          }
+        ],
+        "research_round": 191,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1852 获得诗歌奖、1854 初婚、1861 成为报社社论撰稿人、1879 出版长诗",
+        "unit": "CH-293"
+      }
+    },
+    "C-998bd4833d14d78da22e45b1": {
+      "item": "C4001",
+      "key": {
+        "answer": [
+          {
+            "age": 14,
+            "event": "到商行当学徒"
+          },
+          {
+            "age": 22,
+            "event": "任报纸主编"
+          },
+          {
+            "age": 24,
+            "event": "结婚"
+          },
+          {
+            "age": 36,
+            "event": "入狱"
+          }
+        ],
+        "id": "C4001",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1849-07-05",
+        "control_stratum": "手部实照",
+        "cutoff": "为 1893 年 7 月号摄制，卷面只用印页 76 整版。征稿至 8 月 15 日。生平记录截至拍摄以前，最晚一项在 1885 年。",
+        "cutoff_date": "1893-07",
+        "dispute": "主编本人出题，有来稿提前知道身份，受试者拿到的照片质量也不完全一致，刊物作了选登。原刊不构成随机或完全盲法。本人说十九岁起笔，不把它和 1871 年任主编合并。",
+        "entity": "William Thomas Stead",
+        "event_cutoff": "1893-07",
+        "family": "Borderland 匿名手部征答",
+        "id": "C4001",
+        "identity_risk": "原刊匿名，手部图有公开重印",
+        "image_hashes": {
+          "h01.png": "76ee52434f15dae5de74cea662c88aea04bc1512774cdf8caf05423447a22ec7"
+        },
+        "independence": "四张照片、两期材料与本人补述只算一位案主。",
+        "legacy_overlap": "旧版 P2001 同人，整组四张原图取代摘点，不沿用旧题。",
+        "level": "原征答有揭晓",
+        "material_id": "C4002",
+        "medium": "手部实照",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当学徒",
+              "做学徒",
+              "成为学徒",
+              "开始当学徒",
+              "进入商行当学徒",
+              "进商行当学徒",
+              "到商行做学徒",
+              "当商行学徒",
+              "到商行做事",
+              "到商行工作",
+              "进商行工作"
+            ],
+            "event": "到商行当学徒",
+            "evidence": "本人自述 I left school in 1863 段，离校后在商人账房当办公室学徒。只知年。",
+            "high": 14,
+            "low": 13,
+            "occurred": "1863",
+            "source_id": "src/stead-memoir.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当报纸主编",
+              "成为主编",
+              "担任主编",
+              "当上主编",
+              "任主编",
+              "升任主编",
+              "出任报社主编",
+              "担任报社主编",
+              "出任主编",
+              "当上报社主编"
+            ],
+            "event": "任报纸主编",
+            "evidence": "自述 I became editor，1871 年 7 月开始主持 Northern Echo，生日与上任在同月，未取定上任日。",
+            "high": 22,
+            "low": 21,
+            "occurred": "1871-07",
+            "source_id": "src/stead-memoir.html"
+          },
+          {
+            "age_evidence": "以本人在原刊报出的 24 岁收窄公历年对应的 23 至 24 岁。",
+            "aliases": [
+              "初婚",
+              "成婚",
+              "娶妻",
+              "第一次结婚",
+              "成家",
+              "与妻子结婚",
+              "与未婚妻成婚"
+            ],
+            "event": "结婚",
+            "evidence": "自述 In 1873 I married。另见 1893 年 10 月原刊印页 181 本人报婚龄 24。",
+            "high": 24,
+            "low": 24,
+            "occurred": "1873",
+            "source_id": "src/stead-memoir.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "被判入狱",
+              "坐牢",
+              "入监",
+              "服刑",
+              "被判监禁",
+              "被判坐牢",
+              "判刑入狱",
+              "被判刑入狱",
+              "被判三个月监禁",
+              "被判监禁三个月",
+              "入狱服刑",
+              "被关进监狱"
+            ],
+            "event": "入狱",
+            "evidence": "生平讣告 Central Criminal Court 段，1885 年 11 月 4 日判监三个月，记后续在押情况。本人在原刊报 36 岁。",
+            "high": 36,
+            "low": 36,
+            "occurred": "1885-11-04",
+            "source_id": "src/st-obit.html"
+          }
+        ],
+        "origin": "据原刊匿名征答改编",
+        "outcome_type": "既往经历",
+        "reason": "原问的第一部分请读者回顾已经发生的事。这里只取这部分，按本人早期自述、后刊回应与独立讣告核定。商行学徒、任主编、初婚和实际入狱互不相同。",
+        "refs": [
+          {
+            "asset": "h01.png",
+            "extraction": {
+              "file": "h01.png",
+              "origin": "取已落盘的 tmp/pdfs/bl1_75_1100.png 完整单页，保留原图字节。",
+              "page": 75,
+              "params": [
+                "-f",
+                75,
+                "-l",
+                75,
+                "-singlefile",
+                "-scale-to",
+                1100,
+                "-png"
+              ],
+              "program": "pdftoppm",
+              "scale_to": 1100,
+              "sha256": "76ee52434f15dae5de74cea662c88aea04bc1512774cdf8caf05423447a22ec7",
+              "source": "bl1.pdf",
+              "xywh": [
+                0,
+                0,
+                860,
+                1100
+              ]
+            },
+            "locator": "第 1 卷第 1 号印页 76，PDF 第 75 页，原版四幅手背和掌面一起给出。",
+            "original_sha256": "c860a89589791d147e7c394f1b40759d667e31ca3b264a7a10ec52b132dd5edf",
+            "pdf_page": 75,
+            "role": "input",
+            "source_id": "src/bl1.pdf"
+          },
+          {
+            "locator": "印页 77，Notice to Palmists，回顾、性格和预断三部分。仅保留回顾。",
+            "pdf_page": 76,
+            "role": "protocol",
+            "source_id": "src/bl1.pdf"
+          },
+          {
+            "locator": "印页 179，主编揭晓图中人及已知身份的个别投稿。",
+            "pdf_page": 87,
+            "role": "reveal",
+            "source_id": "src/bl2.pdf"
+          },
+          {
+            "locator": "印页 181 左栏，亲述婚姻及入狱年龄等。",
+            "pdf_page": 89,
+            "role": "crosscheck",
+            "source_id": "src/bl2.pdf"
+          },
+          {
+            "locator": "McGill 第一期，叶序 86、88。",
+            "role": "crosscheck",
+            "source_id": "src/bl22434.json"
+          },
+          {
+            "locator": "时间线首段记 1849 年 7 月 5 日出生。",
+            "role": "date",
+            "source_id": "src/stead-timeline.html"
+          },
+          {
+            "locator": "1893 年自述，商行、报社及 In 1873 I married 段。",
+            "role": "crosscheck",
+            "source_id": "src/stead-memoir.html"
+          },
+          {
+            "locator": "本人自述 I left school in 1863 段，离校后在商人账房当办公室学徒。只知年。",
+            "role": "outcome",
+            "source_id": "src/stead-memoir.html"
+          },
+          {
+            "locator": "自述 I became editor，1871 年 7 月开始主持 Northern Echo，生日与上任在同月，未取定上任日。",
+            "role": "outcome",
+            "source_id": "src/stead-memoir.html"
+          },
+          {
+            "locator": "自述 In 1873 I married。另见 1893 年 10 月原刊印页 181 本人报婚龄 24。",
+            "role": "outcome",
+            "source_id": "src/stead-memoir.html"
+          },
+          {
+            "locator": "生平讣告 Central Criminal Court 段，1885 年 11 月 4 日判监三个月，记后续在押情况。本人在原刊报 36 岁。",
+            "role": "outcome",
+            "source_id": "src/st-obit.html"
+          }
+        ],
+        "research_round": 159,
+        "signal": "手部实照",
+        "split": "dev",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "published_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "为本次征答拍摄，以首刊为上界",
+        "truth": "1863 到商行当学徒、1871-07 任报纸主编、1873 结婚、1885-11-04 入狱",
+        "unit": "BL-1893"
+      }
+    },
+    "C-a7a61df0f459a4a03c4f9c6c": {
+      "item": "C4002",
+      "key": {
+        "answer": [
+          {
+            "age": 11,
+            "event": "父亲去世"
+          },
+          {
+            "age": 21,
+            "event": "开始学领航"
+          },
+          {
+            "age": 34,
+            "event": "结婚"
+          },
+          {
+            "age": 36,
+            "event": "幼子去世"
+          }
+        ],
+        "id": "C4002",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1835-11-30",
+        "control_stratum": "手部实照",
+        "cutoff": "1894 年 7 月首刊之前据编辑提议拍摄。屏蔽当年 10 月揭晓和次年 1 月的回信。最晚一项在 1872 年。",
+        "cutoff_date": "1894-07",
+        "dispute": "当年编辑称印出的照片模糊，1895 年回信对四份意见发表评论。回信不含系统的全部事件审核。本文只把来信用于证明当事人回应，另依博物馆、大学档案核分。",
+        "entity": "Samuel Langhorne Clemens",
+        "event_cutoff": "1894-07",
+        "family": "Borderland 匿名手部征答",
+        "id": "C4002",
+        "identity_risk": "原刊匿名，手部图有公开重印",
+        "image_hashes": {
+          "h02.png": "a83a589f634ce09bb3131ab5c2ad4cac917cea5123fff5cb057595e980b4b890"
+        },
+        "independence": "手背和掌面来自同一人。重复图录、笔名、回应与其他版本均不增人数。",
+        "legacy_overlap": "旧版 P2002 同人。旧题按公历年份差计算，现以事件当日的实际年龄计。",
+        "level": "原征答有揭晓",
+        "material_id": "C4001",
+        "medium": "手部实照",
+        "milestones": [
+          {
+            "age_evidence": "馆方逐字记年龄 11。",
+            "aliases": [
+              "丧父",
+              "失去父亲",
+              "父亲过世",
+              "父亲病逝",
+              "父亡",
+              "父亲离世",
+              "父亲逝世"
+            ],
+            "event": "父亲去世",
+            "evidence": "博物馆 The Early Years 段明记父亲在 1847 年去世，案主 11 岁。",
+            "high": 11,
+            "low": 11,
+            "occurred": "1847",
+            "source_id": "src/clemens-bio.html"
+          },
+          {
+            "age_evidence": "传记明写 at the age of twenty-one。",
+            "aliases": [
+              "转学领航",
+              "当领航学徒",
+              "学开轮船",
+              "学习轮船领航",
+              "学当领航员",
+              "开始在船上学领航",
+              "在船上当学徒",
+              "开始学习驾驶轮船",
+              "当见习领航员",
+              "开始学习领航",
+              "做领航学徒",
+              "改行学开船",
+              "当见习引水员"
+            ],
+            "event": "开始学领航",
+            "evidence": "大学研究中心传记中 changed his careers 段，1857 年随 Bixby 实习，1859 年才领执照。",
+            "high": 21,
+            "low": 21,
+            "occurred": "1857",
+            "source_id": "src/tw-centre.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "初婚",
+              "成婚",
+              "娶妻",
+              "第一次结婚",
+              "成家",
+              "与妻子结婚",
+              "与未婚妻成婚"
+            ],
+            "event": "结婚",
+            "evidence": "Olivia Langdon Clemens 开篇记婚礼日期为 1870 年 2 月 2 日。生日前，实足 34 岁。",
+            "high": 34,
+            "low": 34,
+            "occurred": "1870-02-02",
+            "source_id": "src/clemens-livy.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "丧子",
+              "儿子去世",
+              "失去儿子",
+              "失去一个孩子",
+              "孩子夭折",
+              "儿子夭折",
+              "幼子夭折",
+              "失去幼子",
+              "儿子早夭",
+              "长子夭折",
+              "孩子去世",
+              "孩子早夭",
+              "长子去世",
+              "丧子之痛"
+            ],
+            "event": "幼子去世",
+            "evidence": "子女档案 Langdon 段，1872 年 6 月 2 日儿子去世。计父亲当日周岁。",
+            "high": 36,
+            "low": 36,
+            "occurred": "1872-06-02",
+            "source_id": "src/tw-house-child.html"
+          }
+        ],
+        "origin": "据原刊匿名征答改编",
+        "outcome_type": "既往经历",
+        "reason": "1894 年 7 月原问请读者谈到生活及性格。这里只保留既往生活，分别对照父丧、转学领航、结婚和幼子过世。本人觉得说得很准的句子均不当真值。",
+        "refs": [
+          {
+            "asset": "h02.png",
+            "extraction": {
+              "file": "h02.png",
+              "page": 69,
+              "params": [
+                "-f",
+                69,
+                "-l",
+                69,
+                "-singlefile",
+                "-scale-to",
+                2200,
+                "-x",
+                235,
+                "-y",
+                1299,
+                "-W",
+                1275,
+                "-H",
+                765,
+                "-png"
+              ],
+              "program": "pdftoppm",
+              "scale_to": 2200,
+              "sha256": "a83a589f634ce09bb3131ab5c2ad4cac917cea5123fff5cb057595e980b4b890",
+              "source": "bl5.pdf",
+              "xywh": [
+                235,
+                1299,
+                1275,
+                765
+              ]
+            },
+            "locator": "第 1 卷第 5 号，印页 463 下部。只取手背和掌面完整照片，去除原刊正文与页眉。",
+            "original_sha256": "fd7626ffd4defb6837ea2e266afe82769366f2022fd9b715449c5fd49a364716",
+            "pdf_page": 69,
+            "role": "input",
+            "source_id": "src/bl5.pdf"
+          },
+          {
+            "locator": "印页 463，A Suggested Test Reading，问题含 life and character。",
+            "pdf_page": 69,
+            "role": "protocol",
+            "source_id": "src/bl5.pdf"
+          },
+          {
+            "locator": "第 6 号印页 558，同图揭晓所写为 Mark Twain，编辑交代照片来历。",
+            "pdf_page": 68,
+            "role": "reveal",
+            "source_id": "src/bl6.pdf"
+          },
+          {
+            "locator": "McGill 第 5 号 leaf 68。",
+            "role": "crosscheck",
+            "source_id": "src/bl22437.json"
+          },
+          {
+            "locator": "McGill 第 6 号 leaf 67。",
+            "role": "crosscheck",
+            "source_id": "src/bl22438.json"
+          },
+          {
+            "locator": "1895 年 1 月印页 60–64。以 To the Editor 和 four hand-readers 定位本人复信，OCR 有讹字。",
+            "role": "crosscheck",
+            "source_id": "src/bl22439_djvu.txt"
+          },
+          {
+            "locator": "1895 年 1 月刊目复核，第 60–64 页。",
+            "role": "crosscheck",
+            "source_id": "src/tw-letter-ref.html"
+          },
+          {
+            "locator": "The Early Years 段，1835 年 11 月 30 日出生，印刷与领航先后有别。",
+            "role": "date",
+            "source_id": "src/clemens-bio.html"
+          },
+          {
+            "locator": "博物馆 The Early Years 段明记父亲在 1847 年去世，案主 11 岁。",
+            "role": "outcome",
+            "source_id": "src/clemens-bio.html"
+          },
+          {
+            "locator": "大学研究中心传记中 changed his careers 段，1857 年随 Bixby 实习，1859 年才领执照。",
+            "role": "outcome",
+            "source_id": "src/tw-centre.html"
+          },
+          {
+            "locator": "Olivia Langdon Clemens 开篇记婚礼日期为 1870 年 2 月 2 日。生日前，实足 34 岁。",
+            "role": "outcome",
+            "source_id": "src/clemens-livy.html"
+          },
+          {
+            "locator": "子女档案 Langdon 段，1872 年 6 月 2 日儿子去世。计父亲当日周岁。",
+            "role": "outcome",
+            "source_id": "src/tw-house-child.html"
+          }
+        ],
+        "research_round": 164,
+        "signal": "手部实照",
+        "split": "dev",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "published_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "为本次征答拍摄，以首刊为上界",
+        "truth": "1847 父亲去世、1857 开始学领航、1870-02-02 结婚、1872-06-02 幼子去世",
+        "unit": "BL-1894"
+      }
+    },
+    "C-b0500032068eb9eefdd5423f": {
+      "item": "C4116",
+      "key": {
+        "answer": [
+          {
+            "age": 27,
+            "event": "到德国留学"
+          },
+          {
+            "age": 28,
+            "event": "初婚"
+          },
+          {
+            "age": 31,
+            "event": "获按立为牧师"
+          },
+          {
+            "age": 49,
+            "event": "当选预防犯罪协会主席"
+          }
+        ],
+        "id": "C4116",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1842-04-17",
+        "control_stratum": "本人掌印",
+        "cutoff": "1895 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1895",
+        "dispute": "采用 Jane Addams Digital Edition 的人物小传，受按立时的具体教派未计分。四件事来自同一人物条目。",
+        "entity": "Charles Henry Parkhurst",
+        "event_cutoff": "1895",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4116",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h18.png": "fb23718b0e6ec7811a094543db52046fc14e64562185bde078cae325d4d38c62"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4108",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "赴德国深造",
+              "到德国学神学",
+              "出国留学",
+              "留学德国",
+              "赴德国留学",
+              "出国深造",
+              "出国读神学",
+              "在德国学习神学",
+              "去德国留学",
+              "海外求学",
+              "赴德留学"
+            ],
+            "event": "到德国留学",
+            "evidence": "人物简介，1869 年到德国 Halle 大学学神学。",
+            "high": 27,
+            "low": 26,
+            "occurred": "1869",
+            "source_id": "src/parkb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "家庭段，1870 年与 Ellen Bodman 结婚。",
+            "high": 28,
+            "low": 27,
+            "occurred": "1870",
+            "source_id": "src/parkb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "成为牧师",
+              "被按立为牧师",
+              "担任牧师",
+              "任牧师",
+              "受任牧师",
+              "获得牧师资格",
+              "成为教会牧师",
+              "当上牧师",
+              "做牧师"
+            ],
+            "event": "获按立为牧师",
+            "evidence": "人物简介，1873 年受按立。仅核任牧师的年份。",
+            "high": 31,
+            "low": 30,
+            "occurred": "1873",
+            "source_id": "src/parkb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "出任防罪协会会长",
+              "担任预防犯罪协会会长",
+              "出任预防犯罪协会主席",
+              "担任社会改革团体主席",
+              "当选防止犯罪协会主席",
+              "当选社会团体主席",
+              "担任防治犯罪组织负责人",
+              "出任防罪团体主席"
+            ],
+            "event": "当选预防犯罪协会主席",
+            "evidence": "人物简介，1891 年当选纽约 Society for the Prevention of Crime 主席。后来的演讲和改革另属不同事件。",
+            "high": 49,
+            "low": 48,
+            "occurred": "1891",
+            "source_id": "src/parkb.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h18.png",
+            "extraction": {
+              "file": "h18.png",
+              "frame": [
+                76,
+                103,
+                454,
+                592
+              ],
+              "page": 263,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  382,
+                  338,
+                  428,
+                  387
+                ],
+                [
+                  369,
+                  387,
+                  428,
+                  423
+                ],
+                [
+                  364,
+                  423,
+                  428,
+                  516
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "fb23718b0e6ec7811a094543db52046fc14e64562185bde078cae325d4d38c62",
+              "size": [
+                756,
+                978
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLIV，Charles H. Parkhurst。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 263,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "Jane Addams Digital Edition，Charles Henry Parkhurst 条目 Birth Date。",
+            "role": "date",
+            "source_id": "src/parkb.html"
+          },
+          {
+            "locator": "人物简介，1869 年到德国 Halle 大学学神学。",
+            "role": "outcome",
+            "source_id": "src/parkb.html"
+          },
+          {
+            "locator": "家庭段，1870 年与 Ellen Bodman 结婚。",
+            "role": "outcome",
+            "source_id": "src/parkb.html"
+          },
+          {
+            "locator": "人物简介，1873 年受按立。仅核任牧师的年份。",
+            "role": "outcome",
+            "source_id": "src/parkb.html"
+          },
+          {
+            "locator": "人物简介，1891 年当选纽约 Society for the Prevention of Crime 主席。后来的演讲和改革另属不同事件。",
+            "role": "outcome",
+            "source_id": "src/parkb.html"
+          }
+        ],
+        "research_round": 193,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1869 到德国留学、1870 初婚、1873 获按立为牧师、1891 当选预防犯罪协会主席",
+        "unit": "CH-263"
+      }
+    },
+    "C-c6e27ec4ca1ccff3356fba0b": {
+      "item": "C4105",
+      "key": {
+        "answer": [
+          {
+            "age": 21,
+            "event": "结婚"
+          },
+          {
+            "age": 22,
+            "event": "首次以女高音登台"
+          },
+          {
+            "age": 25,
+            "event": "随父亲出国"
+          },
+          {
+            "age": 26,
+            "event": "首次登台演歌剧"
+          }
+        ],
+        "id": "C4105",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1861-05-19",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894-07-15 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894-07-15",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Helen Porter Mitchell（Nellie Melba）",
+        "event_cutoff": "1894-07-15",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4105",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h07.png": "c6e0b08cb6058659e6633c78a4d1a8273f5d1dbd776b2314d82dc3a97f14a35c"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4111",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "初婚",
+              "成婚",
+              "嫁人",
+              "出嫁",
+              "第一次结婚",
+              "成家",
+              "与丈夫结婚"
+            ],
+            "event": "结婚",
+            "evidence": "Early career 段，1882 年与 Charles Armstrong 结婚。",
+            "high": 21,
+            "low": 20,
+            "occurred": "1882",
+            "source_id": "src/melbanla.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "首次以女高音演出",
+              "首次以女高音公开演唱",
+              "在音乐会首次以女高音登台",
+              "女高音首演"
+            ],
+            "event": "首次以女高音登台",
+            "evidence": "Early career 中 Melbourne Town Hall 演唱，1884 年 5 月 17 日，生日之前两天。指以女高音身份演出，不是儿时登台。",
+            "high": 22,
+            "low": 22,
+            "occurred": "1884-05-17",
+            "source_id": "src/melbanla.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "跟随父亲出国",
+              "跟父亲出国",
+              "随父赴英",
+              "与父亲前往英国",
+              "随父前往伦敦",
+              "随父亲去伦敦",
+              "随父亲去英国",
+              "随父亲赴伦敦"
+            ],
+            "event": "随父亲出国",
+            "evidence": "传记记 1886 年随父亲前往伦敦，后来跟 Marchesi 学习。",
+            "high": 25,
+            "low": 24,
+            "occurred": "1886",
+            "source_id": "src/melbanla.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "歌剧首演",
+              "首次出演歌剧",
+              "初次登上歌剧舞台",
+              "在欧洲首次演歌剧",
+              "第一次出演歌剧",
+              "以歌剧演员身份出道",
+              "首次演出歌剧"
+            ],
+            "event": "首次登台演歌剧",
+            "evidence": "布鲁塞尔歌剧初演在 1887 年，不能和在家乡音乐会以女高音首次演出混计。",
+            "high": 26,
+            "low": 25,
+            "occurred": "1887",
+            "source_id": "src/melbanla.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h07.png",
+            "extraction": {
+              "file": "h07.png",
+              "frame": [
+                90,
+                145,
+                453,
+                621
+              ],
+              "page": 273,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  416,
+                  287,
+                  469,
+                  365
+                ],
+                [
+                  393,
+                  334,
+                  469,
+                  557
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "c6e0b08cb6058659e6633c78a4d1a8273f5d1dbd776b2314d82dc3a97f14a35c",
+              "size": [
+                726,
+                952
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLIX，Madame Melba。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 273,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "National Portrait Gallery 原传开篇，1861 年 5 月 19 日生及 1882 年婚姻。",
+            "role": "date",
+            "source_id": "src/melbansw.html"
+          },
+          {
+            "locator": "Melba Collection，传记及藏品指南。",
+            "role": "crosscheck",
+            "source_id": "src/melbanla.html"
+          },
+          {
+            "locator": "Early career 段，1882 年与 Charles Armstrong 结婚。",
+            "role": "outcome",
+            "source_id": "src/melbanla.html"
+          },
+          {
+            "locator": "Early career 中 Melbourne Town Hall 演唱，1884 年 5 月 17 日，生日之前两天。指以女高音身份演出，不是儿时登台。",
+            "role": "outcome",
+            "source_id": "src/melbanla.html"
+          },
+          {
+            "locator": "传记记 1886 年随父亲前往伦敦，后来跟 Marchesi 学习。",
+            "role": "outcome",
+            "source_id": "src/melbanla.html"
+          },
+          {
+            "locator": "布鲁塞尔歌剧初演在 1887 年，不能和在家乡音乐会以女高音首次演出混计。",
+            "role": "outcome",
+            "source_id": "src/melbanla.html"
+          }
+        ],
+        "research_round": 184,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1882 结婚、1884-05-17 首次以女高音登台、1886 随父亲出国、1887 首次登台演歌剧",
+        "unit": "CH-273"
+      }
+    },
+    "C-cd6acfe342b21786dd057476": {
+      "item": "C4111",
+      "key": {
+        "answer": [
+          {
+            "age": 13,
+            "event": "父亲去世"
+          },
+          {
+            "age": 21,
+            "event": "取得事务律师资格"
+          },
+          {
+            "age": 25,
+            "event": "初婚"
+          },
+          {
+            "age": 48,
+            "event": "当选议员"
+          }
+        ],
+        "id": "C4111",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1832-11-10",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "律师一项针对事务律师资格。掌图所列首席法官职衔与签署同年，不拿来评分。",
+        "entity": "Charles Russell, Baron Russell of Killowen",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4111",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h13.png": "2e3ca3cfafa7f3a41ff5ef75e44b807017f6ec39d077849af7643b4610859612"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4107",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "父亲过世",
+              "父亲离世",
+              "丧父",
+              "失去父亲",
+              "父亲逝世",
+              "父亡",
+              "父丧"
+            ],
+            "event": "父亲去世",
+            "evidence": "DNB 早年家庭段，父亲 Arthur 去世，家由其母照管。",
+            "high": 13,
+            "low": 12,
+            "occurred": "1845",
+            "source_id": "src/bio-russelldnb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "取得律师资格",
+              "成为事务律师",
+              "成为律师",
+              "获律师资格",
+              "取得初级律师资格",
+              "成为初级律师",
+              "成为执业律师",
+              "取得律师执业资格",
+              "开始当律师",
+              "律师执业"
+            ],
+            "event": "取得事务律师资格",
+            "evidence": "DNB，早年师从 O’Rorke 段，1854 年 1 月获 solicitor 资格。1859 年取得出庭大律师资格另有其事。",
+            "high": 21,
+            "low": 21,
+            "occurred": "1854-01",
+            "source_id": "src/bio-russelldnb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "娶妻",
+              "成家",
+              "迎娶第一任妻子"
+            ],
+            "event": "初婚",
+            "evidence": "DNB，1858 年 8 月 10 日与 Ellen Mulholland 成婚。",
+            "high": 25,
+            "low": 25,
+            "occurred": "1858-08-10",
+            "source_id": "src/bio-russelldnb.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当选国会议员",
+              "当选下院议员",
+              "成为议员",
+              "首次当选议员",
+              "进入议会",
+              "进入国会",
+              "首次进入议会",
+              "当选下议院议员",
+              "成为国会议员",
+              "进入下议院"
+            ],
+            "event": "当选议员",
+            "evidence": "DNB，叙述两次落选后，在 Dundalk 当选。",
+            "high": 48,
+            "low": 47,
+            "occurred": "1880",
+            "source_id": "src/bio-russelldnb.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h13.png",
+            "extraction": {
+              "file": "h13.png",
+              "frame": [
+                37,
+                112,
+                458,
+                622
+              ],
+              "page": 287,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  394,
+                  430,
+                  458,
+                  590
+                ],
+                [
+                  405,
+                  334,
+                  458,
+                  438
+                ],
+                [
+                  433,
+                  287,
+                  458,
+                  349
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "2e3ca3cfafa7f3a41ff5ef75e44b807017f6ec39d077849af7643b4610859612",
+              "size": [
+                842,
+                1020
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXVII，Lord Russell of Killowen。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 287,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "DNB 1901 年补编，第一段给出年、月、日。",
+            "role": "date",
+            "source_id": "src/bio-russelldnb.html"
+          },
+          {
+            "locator": "爱尔兰皇家科学院，核生日、婚日及 1880 年任职。",
+            "role": "crosscheck",
+            "source_id": "src/dib-russell"
+          },
+          {
+            "locator": "DNB 早年家庭段，父亲 Arthur 去世，家由其母照管。",
+            "role": "outcome",
+            "source_id": "src/bio-russelldnb.html"
+          },
+          {
+            "locator": "DNB，早年师从 O’Rorke 段，1854 年 1 月获 solicitor 资格。1859 年取得出庭大律师资格另有其事。",
+            "role": "outcome",
+            "source_id": "src/bio-russelldnb.html"
+          },
+          {
+            "locator": "DNB，1858 年 8 月 10 日与 Ellen Mulholland 成婚。",
+            "role": "outcome",
+            "source_id": "src/bio-russelldnb.html"
+          },
+          {
+            "locator": "DNB，叙述两次落选后，在 Dundalk 当选。",
+            "role": "outcome",
+            "source_id": "src/bio-russelldnb.html"
+          }
+        ],
+        "research_round": 194,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1845 父亲去世、1854-01 取得事务律师资格、1858-08-10 初婚、1880 当选议员",
+        "unit": "CH-287"
+      }
+    },
+    "C-d63d1389420fd4dde336e4fa": {
+      "item": "C4204",
+      "key": {
+        "answer": [
+          {
+            "age": 30,
+            "event": "首次上书皇帝"
+          },
+          {
+            "age": 33,
+            "event": "创办学堂"
+          },
+          {
+            "age": 37,
+            "event": "考中进士"
+          },
+          {
+            "age": 40,
+            "event": "出逃海外"
+          }
+        ],
+        "id": "C4204",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1858",
+        "control_stratum": "清末官员与士人肖像",
+        "cutoff": "1905 年原照。只选在拍照前已有具体记载的经历。",
+        "cutoff_date": "1905",
+        "dispute": "第三版人物录作 1856，广州史稿、美国国会图书馆及 UCLA 异地照片权威记录均作 1858，取 1858 并按年份给年龄范围。流亡和学堂资料以当地史稿为准。保留名人记忆风险。",
+        "entity": "康有为",
+        "event_cutoff": "1905",
+        "family": "美国国会图书馆 · 历史摄影肖像",
+        "id": "C4204",
+        "identity_risk": "著名公开肖像，身份记忆风险高",
+        "image_hashes": {
+          "f04.png": "8b27bc9934621067bd54a5e17172bfbc8e45cfcd6b0ba7ff32ef8fc9fb868383"
+        },
+        "independence": "同一人的不同照相馆版本和重印不另计。",
+        "legacy_overlap": "不据旧卷计人数",
+        "level": "档案回顾",
+        "material_id": "C4205",
+        "medium": "历史人物实照",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "第一次上书皇帝",
+              "首次上书请求变法",
+              "上书请求变法",
+              "上书言事",
+              "上书皇帝",
+              "向皇帝上书",
+              "上书变法",
+              "向朝廷上书",
+              "上书请求改革"
+            ],
+            "event": "首次上书皇帝",
+            "evidence": "《越秀史稿》首段，在京第一次上书，未达。只按递送尝试计，不称奏章已被接受。",
+            "high": 30,
+            "low": 29,
+            "occurred": "1888",
+            "source_id": "src/kyw-yx.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "开办学堂",
+              "开设学堂",
+              "兴办学堂",
+              "开办学校",
+              "创办学校",
+              "创办私塾",
+              "办学",
+              "开办私塾",
+              "开设学馆",
+              "设馆授徒",
+              "创立长兴学舍",
+              "开办长兴学舍"
+            ],
+            "event": "创办学堂",
+            "evidence": "1891 年春正式开设长兴学舍。1890 年在家讲学和 1893 年正式命名万木草堂有别。",
+            "high": 33,
+            "low": 32,
+            "occurred": "1891",
+            "source_id": "src/kyw-yx.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "中进士",
+              "考取进士",
+              "进士及第",
+              "考上进士",
+              "进士登第",
+              "登进士第"
+            ],
+            "event": "考中进士",
+            "evidence": "开篇，光绪二十一年即 1895 年进士。举人属于另一次考试。",
+            "high": 37,
+            "low": 36,
+            "occurred": "1895",
+            "source_id": "src/kyw-yxbjl.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "流亡海外",
+              "流亡国外",
+              "流亡",
+              "逃往海外",
+              "出国避难",
+              "出逃香港",
+              "逃至香港",
+              "逃往香港",
+              "逃亡海外",
+              "流亡异国",
+              "出国流亡",
+              "被迫流亡海外",
+              "逃离国内",
+              "亡命海外"
+            ],
+            "event": "出逃海外",
+            "evidence": "1898 年 9 月政变段，逃到香港，继而长期海外流亡。",
+            "high": 40,
+            "low": 39,
+            "occurred": "1898-09",
+            "source_id": "src/kyw-yx.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "按原图图题和署名核对人物，另查生平，盲面只保留摄影原件头部区域。",
+        "refs": [
+          {
+            "asset": "f04.png",
+            "extraction": {
+              "file": "f04.png",
+              "original_sha256": "43cf8991f9adc9bb5720db9245e4db24cf6d675340f6579e6f5a0511b346b7e6",
+              "program": "work/Select-PhotographRegion.ps1",
+              "sha256": "8b27bc9934621067bd54a5e17172bfbc8e45cfcd6b0ba7ff32ef8fc9fb868383",
+              "source": "kyw1905.jpg",
+              "source_size": [
+                1156,
+                1496
+              ],
+              "xywh": [
+                382,
+                114,
+                398,
+                490
+              ]
+            },
+            "locator": "馆藏 LC-USZ62-44904，影像号 cph.3a45114，Elmer Chickering 摄。题年据图档 1905，裁去下方摄影者落款。",
+            "original_sha256": "43cf8991f9adc9bb5720db9245e4db24cf6d675340f6579e6f5a0511b346b7e6",
+            "role": "input",
+            "source_id": "src/kyw1905.jpg"
+          },
+          {
+            "locator": "图档 Summary、Author 与 Licensing，1905 年和原始馆号。",
+            "role": "rights",
+            "source_id": "src/kyw-pic.html"
+          },
+          {
+            "locator": "《越秀史稿》首段，1858–1927。",
+            "role": "date",
+            "source_id": "src/kyw-yx.html"
+          },
+          {
+            "locator": "洛杉矶另照馆藏的 Named subject 同载 1858–1927，不用这幅照片。",
+            "role": "crosscheck",
+            "source_id": "src/kyw-ark.html"
+          },
+          {
+            "locator": "第三版印页 403，生年写 1856，与史稿和机构规范记录冲突。记载 1895 年进士与 1898 年出走。",
+            "role": "variant",
+            "source_id": "src/kyw-who.html"
+          },
+          {
+            "locator": "《越秀史稿》首段，在京第一次上书，未达。只按递送尝试计，不称奏章已被接受。",
+            "role": "outcome",
+            "source_id": "src/kyw-yx.html"
+          },
+          {
+            "locator": "1891 年春正式开设长兴学舍。1890 年在家讲学和 1893 年正式命名万木草堂有别。",
+            "role": "outcome",
+            "source_id": "src/kyw-yx.html"
+          },
+          {
+            "locator": "开篇，光绪二十一年即 1895 年进士。举人属于另一次考试。",
+            "role": "outcome",
+            "source_id": "src/kyw-yxbjl.html"
+          },
+          {
+            "locator": "1898 年 9 月政变段，逃到香港，继而长期海外流亡。",
+            "role": "outcome",
+            "source_id": "src/kyw-yx.html"
+          }
+        ],
+        "research_round": 182,
+        "signal": "历史人物实照",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "面相",
+          "神色"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "照片有明确题年",
+        "truth": "1888 首次上书皇帝、1891 创办学堂、1895 考中进士、1898-09 出逃海外",
+        "unit": "PHOTO-4204"
+      }
+    },
+    "C-e19966f379020c614ebd3f9d": {
+      "item": "C4103",
+      "key": {
+        "answer": [
+          {
+            "age": 20,
+            "event": "结婚"
+          },
+          {
+            "age": 26,
+            "event": "与丈夫分居"
+          },
+          {
+            "age": 30,
+            "event": "合办出版社"
+          },
+          {
+            "age": 41,
+            "event": "当选学务委员"
+          }
+        ],
+        "id": "C4103",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1847",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894-07-22 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894-07-22",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Annie Besant",
+        "event_cutoff": "1894-07-22",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4103",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h05.png": "494547e10d3fbcde57df748694c5a49e3022bbc1adb4b2c71105afe50427df2b"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4120",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "初婚",
+              "成婚",
+              "嫁人",
+              "出嫁",
+              "第一次结婚",
+              "成家",
+              "与丈夫结婚"
+            ],
+            "event": "结婚",
+            "evidence": "Marriage and Separation 段，1867 年嫁给 Frank Besant。",
+            "high": 20,
+            "low": 19,
+            "occurred": "1867",
+            "source_id": "src/bio-besant.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "夫妻分居",
+              "婚姻分居",
+              "与配偶分居",
+              "与丈夫分开",
+              "与丈夫分离",
+              "分居",
+              "与夫分居",
+              "和丈夫分居",
+              "夫妇分居"
+            ],
+            "event": "与丈夫分居",
+            "evidence": "Marriage and Separation 段，1873 年夫妻分居，不能据此写成离婚。",
+            "high": 26,
+            "low": 25,
+            "occurred": "1873",
+            "source_id": "src/bio-besant.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "创办出版社",
+              "开办出版社",
+              "创立出版公司",
+              "成立出版公司",
+              "创办出版公司",
+              "合办出版公司",
+              "创立出版社",
+              "与人合办出版社"
+            ],
+            "event": "合办出版社",
+            "evidence": "Birth Control and Theosophy 段，1877 年与 Bradlaugh 共同创立 Freethought Publishing Company。",
+            "high": 30,
+            "low": 29,
+            "occurred": "1877",
+            "source_id": "src/bio-besant.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当选教育委员",
+              "当选学校委员会委员",
+              "当选教育委员会委员",
+              "获选教育委员",
+              "当选伦敦学务委员",
+              "当选学区委员",
+              "当选伦敦学校委员会委员",
+              "当选学务委员会委员"
+            ],
+            "event": "当选学务委员",
+            "evidence": "London School Board 段，Tower Hamlets 代表任期始于 1888 年。",
+            "high": 41,
+            "low": 40,
+            "occurred": "1888",
+            "source_id": "src/bio-besant.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h05.png",
+            "extraction": {
+              "file": "h05.png",
+              "frame": [
+                92,
+                118,
+                428,
+                619
+              ],
+              "page": 285,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  51,
+                  373,
+                  145,
+                  454
+                ],
+                [
+                  52,
+                  451,
+                  167,
+                  571
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "494547e10d3fbcde57df748694c5a49e3022bbc1adb4b2c71105afe50427df2b",
+              "size": [
+                672,
+                1002
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXVI，Annie Besant。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 285,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "蓝牌与标题均给 1847–1933，未以未核实的月日缩小年龄范围。",
+            "role": "date",
+            "source_id": "src/bio-besant.html"
+          },
+          {
+            "locator": "Marriage and Separation 段，1867 年嫁给 Frank Besant。",
+            "role": "outcome",
+            "source_id": "src/bio-besant.html"
+          },
+          {
+            "locator": "Marriage and Separation 段，1873 年夫妻分居，不能据此写成离婚。",
+            "role": "outcome",
+            "source_id": "src/bio-besant.html"
+          },
+          {
+            "locator": "Birth Control and Theosophy 段，1877 年与 Bradlaugh 共同创立 Freethought Publishing Company。",
+            "role": "outcome",
+            "source_id": "src/bio-besant.html"
+          },
+          {
+            "locator": "London School Board 段，Tower Hamlets 代表任期始于 1888 年。",
+            "role": "outcome",
+            "source_id": "src/bio-besant.html"
+          }
+        ],
+        "research_round": 171,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1867 结婚、1873 与丈夫分居、1877 合办出版社、1888 当选学务委员",
+        "unit": "CH-285"
+      }
+    },
+    "C-e4e046c6accf655449fcd9c0": {
+      "item": "C4120",
+      "key": {
+        "answer": [
+          {
+            "age": 17,
+            "event": "初婚"
+          },
+          {
+            "age": 27,
+            "event": "出任杂志编辑"
+          },
+          {
+            "age": 41,
+            "event": "到加州旅行"
+          },
+          {
+            "age": 45,
+            "event": "正式改名"
+          }
+        ],
+        "id": "C4120",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1836",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894-09 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894-09",
+        "dispute": "签名使用依法改用的姓名，题注有 Mrs.。不能把掌印归给已故丈夫。首婚按仪式发生计，未将后来的婚姻变动或名称变动重复计为初婚。",
+        "entity": "Miriam Florence Follin Leslie",
+        "event_cutoff": "1894-09",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4120",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h22.png": "19d5bb3e32978f7085248cc99fcbc17b03b4b9919a4f1bb333ae14091e46b345"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4112",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "原报告与婚姻日同句注明十七岁，按该次登记计，日后撤销婚姻不改变此事。",
+            "aliases": [
+              "结婚",
+              "第一次结婚",
+              "成婚",
+              "首次结婚",
+              "成家",
+              "婚嫁",
+              "嫁人",
+              "出嫁",
+              "第一次出嫁",
+              "嫁给丈夫"
+            ],
+            "event": "初婚",
+            "evidence": "Rose Young 编委会报告，PDF 第 5 页婚姻段，1854 年 3 月 27 日与 David Peacock 结婚，明记十七岁。",
+            "high": 17,
+            "low": 17,
+            "occurred": "1854-03-27",
+            "source_id": "src/leslie_report.pdf"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当杂志编辑",
+              "成为杂志编辑",
+              "开始做杂志编辑",
+              "担任杂志编辑",
+              "担任女性杂志编辑",
+              "开始担任编辑",
+              "成为编辑",
+              "担任妇女杂志编辑",
+              "任杂志主编",
+              "出任妇女杂志主编",
+              "任妇女杂志编辑",
+              "担任期刊编辑"
+            ],
+            "event": "出任杂志编辑",
+            "evidence": "《California》导言 PDF 第 4 页，1863 年担任 Frank Leslie’s Lady’s Magazine 编辑。",
+            "high": 27,
+            "low": 26,
+            "occurred": "1863",
+            "source_id": "src/le-cal.pdf"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "赴加州旅行",
+              "到加利福尼亚旅行",
+              "乘火车长途旅行",
+              "横穿美国旅行",
+              "横穿美国",
+              "乘火车横穿美国",
+              "长途铁路旅行",
+              "去加利福尼亚旅行",
+              "前往美国西部旅行",
+              "横贯美国的铁路旅行",
+              "乘火车横贯美国",
+              "去加州旅行"
+            ],
+            "event": "到加州旅行",
+            "evidence": "旅行原著扉页 PDF 第 16 页署 1877 年 4 至 6 月，导言第 5、6 页载由纽约出发。《California》正文记穿越大陆西行。",
+            "high": 41,
+            "low": 40,
+            "occurred": "1877",
+            "source_id": "src/le-cal.pdf"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "改名",
+              "更名",
+              "依法改名",
+              "更改姓名",
+              "改用丈夫姓名",
+              "依法改用丈夫姓名",
+              "改用亡夫的名字",
+              "正式更名",
+              "依法改用亡夫姓名",
+              "改用亡夫姓名",
+              "改成亡夫的名字",
+              "依法更名"
+            ],
+            "event": "正式改名",
+            "evidence": "普林斯顿图书馆图像艺术专题，1881 年依法改用亡夫 Frank Leslie 的名字。委员会报告第 7 页同记法律改名。",
+            "high": 45,
+            "low": 44,
+            "occurred": "1881",
+            "source_id": "src/les-prin.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h22.png",
+            "extraction": {
+              "file": "h22.png",
+              "frame": [
+                112,
+                113,
+                461,
+                567
+              ],
+              "page": 277,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  100,
+                  487,
+                  242,
+                  570
+                ],
+                [
+                  239,
+                  495,
+                  257,
+                  570
+                ],
+                [
+                  250,
+                  506,
+                  278,
+                  570
+                ],
+                [
+                  270,
+                  512,
+                  298,
+                  570
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "19d5bb3e32978f7085248cc99fcbc17b03b4b9919a4f1bb333ae14091e46b345",
+              "size": [
+                698,
+                908
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXII，Mrs. Frank Leslie。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 277,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "图书馆编号 calbk.115，附导言 PDF 第 3 页，出生年 1836。",
+            "role": "date",
+            "source_id": "src/le-cal.pdf"
+          },
+          {
+            "locator": "第 6、7 页，遗嘱所列遗孀与依法改名的出版人同一，原丈夫已于 1880 年去世。",
+            "pdf_page": 7,
+            "role": "crosscheck",
+            "source_id": "src/leslie_report.pdf"
+          },
+          {
+            "locator": "人物名变更段，出生年和曾用名，1881 年更名。",
+            "role": "crosscheck",
+            "source_id": "src/les-prin.html"
+          },
+          {
+            "locator": "生平开篇，短暂首婚和在妇女杂志任职。",
+            "role": "crosscheck",
+            "source_id": "src/le-smith.html"
+          },
+          {
+            "locator": "Rose Young 编委会报告，PDF 第 5 页婚姻段，1854 年 3 月 27 日与 David Peacock 结婚，明记十七岁。",
+            "role": "outcome",
+            "source_id": "src/leslie_report.pdf"
+          },
+          {
+            "locator": "《California》导言 PDF 第 4 页，1863 年担任 Frank Leslie’s Lady’s Magazine 编辑。",
+            "role": "outcome",
+            "source_id": "src/le-cal.pdf"
+          },
+          {
+            "locator": "旅行原著扉页 PDF 第 16 页署 1877 年 4 至 6 月，导言第 5、6 页载由纽约出发。《California》正文记穿越大陆西行。",
+            "role": "outcome",
+            "source_id": "src/le-cal.pdf"
+          },
+          {
+            "locator": "普林斯顿图书馆图像艺术专题，1881 年依法改用亡夫 Frank Leslie 的名字。委员会报告第 7 页同记法律改名。",
+            "role": "outcome",
+            "source_id": "src/les-prin.html"
+          }
+        ],
+        "research_round": 199,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1854-03-27 初婚、1863 出任杂志编辑、1877 到加州旅行、1881 正式改名",
+        "unit": "CH-277"
+      }
+    },
+    "C-f1102d883ae49cbf7c27f2af": {
+      "item": "C4101",
+      "key": {
+        "answer": [
+          {
+            "age": 11,
+            "event": "入皇家礼拜堂唱诗班"
+          },
+          {
+            "age": 16,
+            "event": "赴德国留学"
+          },
+          {
+            "age": 24,
+            "event": "父亲去世"
+          },
+          {
+            "age": 41,
+            "event": "受封骑士"
+          }
+        ],
+        "id": "C4101",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1842-05-13",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Arthur Seymour Sullivan",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4101",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h03.png": "90a4b639258f9a6d3ba0a34e14a85620dc2d3879289a3e906fbc897fdea87dbc"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4102",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "加入唱诗班",
+              "进入唱诗班",
+              "入唱诗班",
+              "成为唱诗班成员",
+              "进入合唱团",
+              "加入合唱团",
+              "入选皇家唱诗班",
+              "进入皇家唱诗班"
+            ],
+            "event": "入皇家礼拜堂唱诗班",
+            "evidence": "入学段，1854 年 4 月 12 日被 Chapel Royal 录取，当时未满十二岁。",
+            "high": 11,
+            "low": 11,
+            "occurred": "1854-04-12",
+            "source_id": "src/bio-sullivan.html"
+          },
+          {
+            "age_evidence": "生于五月，传记明确是该年秋季。",
+            "aliases": [
+              "出国留学",
+              "留学德国",
+              "出国深造",
+              "赴德留学",
+              "赴国外学音乐",
+              "留学莱比锡",
+              "赴莱比锡学习音乐",
+              "赴德国学习音乐",
+              "到海外留学"
+            ],
+            "event": "赴德国留学",
+            "evidence": "Mendelssohn scholarship 段，1858 年秋赴 Leipzig 音乐学院。",
+            "high": 16,
+            "low": 16,
+            "occurred": "1858",
+            "source_id": "src/bio-sullivan.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "丧父",
+              "失去父亲",
+              "父亲过世",
+              "父亡",
+              "父亲离世",
+              "父亲逝世",
+              "父亲突然去世"
+            ],
+            "event": "父亲去世",
+            "evidence": "父亲 Thomas 条和 In Memoriam 序曲段均写父亲猝逝日期 1866 年 9 月 22 日。",
+            "high": 24,
+            "low": 24,
+            "occurred": "1866-09-22",
+            "source_id": "src/bio-sullivan.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "被授予骑士称号",
+              "获封骑士",
+              "被封为爵士",
+              "封为爵士",
+              "被授予爵士头衔",
+              "受封爵士",
+              "获封爵士",
+              "被封为骑士",
+              "获骑士爵位"
+            ],
+            "event": "受封骑士",
+            "evidence": "传记末荣誉段明确记载 knighted on 22 May 1883。",
+            "high": 41,
+            "low": 41,
+            "occurred": "1883-05-22",
+            "source_id": "src/bio-sullivan.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h03.png",
+            "extraction": {
+              "file": "h03.png",
+              "frame": [
+                82,
+                107,
+                444,
+                606
+              ],
+              "page": 267,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  390,
+                  405,
+                  464,
+                  565
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "90a4b639258f9a6d3ba0a34e14a85620dc2d3879289a3e906fbc897fdea87dbc",
+              "size": [
+                724,
+                998
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLVI，Arthur Sullivan。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 267,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "Arthur Seymour Sullivan 开头，1842 年 5 月 13 日生。",
+            "role": "date",
+            "source_id": "src/bio-sullivan.html"
+          },
+          {
+            "locator": "入学段，1854 年 4 月 12 日被 Chapel Royal 录取，当时未满十二岁。",
+            "role": "outcome",
+            "source_id": "src/bio-sullivan.html"
+          },
+          {
+            "locator": "Mendelssohn scholarship 段，1858 年秋赴 Leipzig 音乐学院。",
+            "role": "outcome",
+            "source_id": "src/bio-sullivan.html"
+          },
+          {
+            "locator": "父亲 Thomas 条和 In Memoriam 序曲段均写父亲猝逝日期 1866 年 9 月 22 日。",
+            "role": "outcome",
+            "source_id": "src/bio-sullivan.html"
+          },
+          {
+            "locator": "传记末荣誉段明确记载 knighted on 22 May 1883。",
+            "role": "outcome",
+            "source_id": "src/bio-sullivan.html"
+          }
+        ],
+        "research_round": 171,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1854-04-12 入皇家礼拜堂唱诗班、1858 赴德国留学、1866-09-22 父亲去世、1883-05-22 受封骑士",
+        "unit": "CH-267"
+      }
+    },
+    "C-f61aef4148c8dd0e5bf872eb": {
+      "item": "C4106",
+      "key": {
+        "answer": [
+          {
+            "age": 14,
+            "event": "进入银行工作"
+          },
+          {
+            "age": 22,
+            "event": "结婚"
+          },
+          {
+            "age": 36,
+            "event": "当选议员"
+          },
+          {
+            "age": 45,
+            "event": "妻子去世"
+          }
+        ],
+        "id": "C4106",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1834-04-30",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894-07-16 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894-07-16",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "John Lubbock",
+        "event_cutoff": "1894-07-16",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4106",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h08.png": "830f8d215fc7e0e8d5cf2718ef957cce68ede2cdb480c92622e970bc15b5f4e2"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4110",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "进银行工作",
+              "进入家族银行",
+              "到银行任职",
+              "加入家族银行",
+              "进银行任职",
+              "入银行工作",
+              "在银行工作",
+              "进入银行任职"
+            ],
+            "event": "进入银行工作",
+            "evidence": "Banking career，1848 年进入父亲任合伙人的银行。",
+            "high": 14,
+            "low": 13,
+            "occurred": "1848",
+            "source_id": "src/bio-lubbocknat.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "初婚",
+              "成婚",
+              "娶妻",
+              "第一次结婚",
+              "成家"
+            ],
+            "event": "结婚",
+            "evidence": "Family life，1856 年与 Ellen Frances 结婚，1884 年为再婚，不混取。",
+            "high": 22,
+            "low": 21,
+            "occurred": "1856",
+            "source_id": "src/bio-lubbocknat.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "当选国会议员",
+              "进入议会",
+              "成为议员",
+              "进入国会",
+              "当选下议院议员",
+              "选上议员",
+              "当选国会下院议员",
+              "出任议员",
+              "当选英国议员"
+            ],
+            "event": "当选议员",
+            "evidence": "政治活动段，1870 年起代表 Maidstone 成为议员。",
+            "high": 36,
+            "low": 35,
+            "occurred": "1870",
+            "source_id": "src/bio-lubbocknat.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "丧妻",
+              "丧偶",
+              "失去妻子",
+              "妻子过世",
+              "妻亡",
+              "妻子离世",
+              "妻子逝世",
+              "发妻去世"
+            ],
+            "event": "妻子去世",
+            "evidence": "Family life，首任妻子 Ellen 于 1879 年去世。",
+            "high": 45,
+            "low": 44,
+            "occurred": "1879",
+            "source_id": "src/bio-lubbocknat.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h08.png",
+            "extraction": {
+              "file": "h08.png",
+              "frame": [
+                122,
+                120,
+                454,
+                608
+              ],
+              "page": 291,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  102,
+                  312,
+                  158,
+                  403
+                ],
+                [
+                  105,
+                  379,
+                  177,
+                  452
+                ],
+                [
+                  105,
+                  431,
+                  185,
+                  556
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "830f8d215fc7e0e8d5cf2718ef957cce68ede2cdb480c92622e970bc15b5f4e2",
+              "size": [
+                664,
+                976
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXIX，John Lubbock。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 291,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "John Lubbock 条，1834 年 4 月 30 日出生。",
+            "role": "date",
+            "source_id": "src/bio-lubbocknat.html"
+          },
+          {
+            "locator": "Banking career，1848 年进入父亲任合伙人的银行。",
+            "role": "outcome",
+            "source_id": "src/bio-lubbocknat.html"
+          },
+          {
+            "locator": "Family life，1856 年与 Ellen Frances 结婚，1884 年为再婚，不混取。",
+            "role": "outcome",
+            "source_id": "src/bio-lubbocknat.html"
+          },
+          {
+            "locator": "政治活动段，1870 年起代表 Maidstone 成为议员。",
+            "role": "outcome",
+            "source_id": "src/bio-lubbocknat.html"
+          },
+          {
+            "locator": "Family life，首任妻子 Ellen 于 1879 年去世。",
+            "role": "outcome",
+            "source_id": "src/bio-lubbocknat.html"
+          }
+        ],
+        "research_round": 184,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1848 进入银行工作、1856 结婚、1870 当选议员、1879 妻子去世",
+        "unit": "CH-291"
+      }
+    },
+    "C-fb60f04d481d27c1439a87a0": {
+      "item": "C4107",
+      "key": {
+        "answer": [
+          {
+            "age": 25,
+            "event": "画作被女王买下"
+          },
+          {
+            "age": 34,
+            "event": "购地建房"
+          },
+          {
+            "age": 43,
+            "event": "到叙利亚旅行"
+          },
+          {
+            "age": 48,
+            "event": "当选皇家美术学院院长"
+          }
+        ],
+        "id": "C4107",
+        "variants": []
+      },
+      "meta": {
+        "birth": "1830",
+        "control_stratum": "本人掌印",
+        "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+        "cutoff_date": "1894",
+        "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+        "entity": "Frederic Leighton",
+        "event_cutoff": "1894",
+        "family": "Cheiro 第九版署名掌印",
+        "id": "C4107",
+        "identity_risk": "公开署名掌印，卷面已去题签",
+        "image_hashes": {
+          "h09b.png": "84f7c724a82a34b73e396851a0af8d07d27d46c9145b03801d92cdeb26461b3d"
+        },
+        "independence": "同一人物的重印、笔名、不同职衔不另计。",
+        "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。",
+        "level": "档案回顾",
+        "material_id": "C4117",
+        "medium": "本人掌印",
+        "milestones": [
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "作品被女王购买",
+              "女王购买其画作",
+              "作品被王室收藏",
+              "画作被王室收藏",
+              "画作被女王收藏",
+              "作品获女王收藏",
+              "画作被女王购买"
+            ],
+            "event": "画作被女王买下",
+            "evidence": "馆方 Frederic Leighton 生平，1855 年维多利亚女王买下其重要画作。",
+            "high": 25,
+            "low": 24,
+            "occurred": "1855",
+            "source_id": "src/bio-leighton.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "买地建房",
+              "购置宅地",
+              "购地建宅",
+              "购入宅基地",
+              "买地建宅",
+              "购入建房用地",
+              "购买建房用地"
+            ],
+            "event": "购地建房",
+            "evidence": "馆史 A work of art，1864 年买下建宅土地，次年动工。",
+            "high": 34,
+            "low": 33,
+            "occurred": "1864",
+            "source_id": "src/leighton2.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "赴叙利亚",
+              "前往叙利亚",
+              "游历叙利亚",
+              "到大马士革旅行",
+              "前往大马士革",
+              "赴大马士革"
+            ],
+            "event": "到叙利亚旅行",
+            "evidence": "馆史 Arab Hall，1873 年出行至叙利亚和大马士革。与 1867、1868 年另两趟出行分开。",
+            "high": 43,
+            "low": 42,
+            "occurred": "1873",
+            "source_id": "src/leighton2.html"
+          },
+          {
+            "age_evidence": "按已知日期边界换算周岁",
+            "aliases": [
+              "出任皇家艺术学院院长",
+              "任美术学院院长",
+              "当选艺术学院院长",
+              "出任美术学院院长",
+              "成为皇家美术学院院长",
+              "担任院长",
+              "当选院长",
+              "出任院长"
+            ],
+            "event": "当选皇家美术学院院长",
+            "evidence": "生平记 1868 年成正式院士，十年后接任皇家艺术学院院长。",
+            "high": 48,
+            "low": 47,
+            "occurred": "1878",
+            "source_id": "src/bio-leighton.html"
+          }
+        ],
+        "origin": "据本人图像与档案新编",
+        "outcome_type": "既往经历",
+        "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+        "refs": [
+          {
+            "asset": "h09b.png",
+            "extraction": {
+              "file": "h09b.png",
+              "frame": [
+                55,
+                84,
+                449,
+                578
+              ],
+              "page": 295,
+              "program": "PyMuPDF",
+              "redactions": [
+                [
+                  384,
+                  292,
+                  441,
+                  379
+                ],
+                [
+                  362,
+                  309,
+                  441,
+                  417
+                ],
+                [
+                  346,
+                  327,
+                  440,
+                  427
+                ],
+                [
+                  335,
+                  349,
+                  436,
+                  428
+                ],
+                [
+                  316,
+                  370,
+                  430,
+                  430
+                ]
+              ],
+              "reference": 760,
+              "scale": 2,
+              "sha256": "84f7c724a82a34b73e396851a0af8d07d27d46c9145b03801d92cdeb26461b3d",
+              "size": [
+                788,
+                988
+              ],
+              "source": "cheiro.pdf",
+              "version": "1.27.2.3"
+            },
+            "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLI，Frederic Leighton。核对版下题名及掌旁署款。",
+            "original_sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+            "pdf_page": 295,
+            "role": "input",
+            "source_id": "src/cheiro.pdf"
+          },
+          {
+            "locator": "Leighton House 馆史开头 1830–1896。",
+            "role": "date",
+            "source_id": "src/leighton2.html"
+          },
+          {
+            "locator": "馆方 Frederic Leighton 生平，维多利亚女王及 Royal Academy 两段。",
+            "role": "crosscheck",
+            "source_id": "src/bio-leighton.html"
+          },
+          {
+            "locator": "馆方 Frederic Leighton 生平，1855 年维多利亚女王买下其重要画作。",
+            "role": "outcome",
+            "source_id": "src/bio-leighton.html"
+          },
+          {
+            "locator": "馆史 A work of art，1864 年买下建宅土地，次年动工。",
+            "role": "outcome",
+            "source_id": "src/leighton2.html"
+          },
+          {
+            "locator": "馆史 Arab Hall，1873 年出行至叙利亚和大马士革。与 1867、1868 年另两趟出行分开。",
+            "role": "outcome",
+            "source_id": "src/leighton2.html"
+          },
+          {
+            "locator": "生平记 1868 年成正式院士，十年后接任皇家艺术学院院长。",
+            "role": "outcome",
+            "source_id": "src/bio-leighton.html"
+          }
+        ],
+        "research_round": 184,
+        "signal": "本人掌印",
+        "split": "holdout",
+        "swap_status": "可调换",
+        "tags": [
+          "手相",
+          "掌纹",
+          "手形"
+        ],
+        "task": "archive_reading",
+        "temporal_basis": "只比对图像形成以前的经历。资料记载日与事件日分别核查。",
+        "time_grade": "本人掌印署年",
+        "truth": "1855 画作被女王买下、1864 购地建房、1873 到叙利亚旅行、1878 当选皇家美术学院院长",
+        "unit": "CH-295"
+      }
+    }
+  },
+  "rotate": 0,
+  "seed": 20261212,
+  "sources_sha256": "e02e0d3717dbafe409c3d77e44e42dc3ee201dcbb07fd8b7c1107d182379e4ab",
+  "split": "all",
+  "tasks": [],
+  "track": "cases",
+  "version": "0.6.0"
+}

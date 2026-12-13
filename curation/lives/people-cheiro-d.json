@@ -1,0 +1,234 @@
+[
+  {
+    "id": "C4111",
+    "kind": "print",
+    "picture": "h13.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-287",
+    "entity": "Charles Russell, Baron Russell of Killowen",
+    "birth": "1832-11-10",
+    "research_round": 194,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894",
+    "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "律师一项针对事务律师资格。掌图所列首席法官职衔与签署同年，不拿来评分。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXVII，Lord Russell of Killowen。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-russelldnb.html",
+        "DNB 1901 年补编，第一段给出年、月、日。",
+        "date"
+      ],
+      [
+        "dib-russell",
+        "爱尔兰皇家科学院，核生日、婚日及 1880 年任职。",
+        "crosscheck"
+      ]
+    ],
+    "events": [
+      [
+        "1845",
+        "父亲去世|父亲过世|父亲离世|丧父|失去父亲|父亲逝世|父亡|父丧",
+        "bio-russelldnb.html",
+        "DNB 早年家庭段，父亲 Arthur 去世，家由其母照管。"
+      ],
+      [
+        "1854-01",
+        "取得事务律师资格|取得律师资格|成为事务律师|成为律师|获律师资格|取得初级律师资格|成为初级律师|成为执业律师|取得律师执业资格|开始当律师|律师执业",
+        "bio-russelldnb.html",
+        "DNB，早年师从 O’Rorke 段，1854 年 1 月获 solicitor 资格。1859 年取得出庭大律师资格另有其事。"
+      ],
+      [
+        "1858-08-10",
+        "初婚|结婚|第一次结婚|成婚|首次结婚|娶妻|成家|迎娶第一任妻子",
+        "bio-russelldnb.html",
+        "DNB，1858 年 8 月 10 日与 Ellen Mulholland 成婚。"
+      ],
+      [
+        "1880",
+        "当选议员|当选国会议员|当选下院议员|成为议员|首次当选议员|进入议会|进入国会|首次进入议会|当选下议院议员|成为国会议员|进入下议院",
+        "bio-russelldnb.html",
+        "DNB，叙述两次落选后，在 Dundalk 当选。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4112",
+    "kind": "print",
+    "picture": "h14.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-289",
+    "entity": "Ishbel Maria Marjoribanks, Countess of Aberdeen",
+    "birth": "1857-03-14",
+    "research_round": 192,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894-07-16",
+    "cutoff": "1894-07-16 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "婚后姓氏、封号与娘家姓合并。1891 年出行和 1893 年出版由原传分列，出版时间按书的出版年。",
+    "independence": "婚姻和丈夫任职不各计一次。1893 年出版游记与妇女团体任职分属不同机构和领域。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXVIII，Countess of Aberdeen。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-aberdeendcb.html",
+        "《加拿大传记辞典》Marjoribanks, Ishbel Maria 传首生卒婚姻栏。",
+        "date"
+      ]
+    ],
+    "events": [
+      [
+        "1877-11-07",
+        "初婚|结婚|第一次结婚|成婚|首次结婚|成家|婚嫁|嫁人|出嫁|第一次出嫁|嫁给丈夫",
+        "bio-aberdeendcb.html",
+        "DCB 传首，1877 年 11 月 7 日在伦敦结婚。"
+      ],
+      [
+        "1886",
+        "开始环球旅行|环球旅行|环球旅游|启程环球旅行|与丈夫环球旅行|开始环游世界|环游世界|环球远行|环球游历|周游世界",
+        "bio-aberdeendcb.html",
+        "DCB 爱尔兰经历段，丈夫卸任后开始 1886 至 1887 年的环球旅行。只按启程年。"
+      ],
+      [
+        "1893",
+        "出版第一本书|出版首部著作|出版第一部著作|首次出书|出版首部游记|出版游记|出版旅行著作|出版第一本游记|出版加拿大游记|出版首本书|出版旅行摄影集",
+        "bio-aberdeendcb.html",
+        "DCB 加拿大之行段，1893 年在爱丁堡出版首本书 Through Canada with a Kodak，部分用自己的照片。"
+      ],
+      [
+        "1893-10",
+        "出任全国妇女理事会主席|担任妇女组织主席|出任妇女团体主席|出任妇女组织主席|担任妇女团体主席|成为妇女组织负责人|担任全国妇女理事会主席|担任加拿大妇女理事会主席|出任全国妇女协会主席|担任妇女协会会长",
+        "bio-aberdeendcb.html",
+        "DCB 多伦多成立大会，1893 年 10 月接受 National Council of Women of Canada 主席职务。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4113",
+    "kind": "print",
+    "picture": "h15.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-253",
+    "entity": "Redvers Henry Buller",
+    "birth": "1839-12-07",
+    "research_round": 194,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894",
+    "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，遮去署名、日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate LII，Sir Redvers Buller。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-buller.html",
+        "DNB 补编生平首段。",
+        "date"
+      ],
+      [
+        "bulnam.html",
+        "National Army Museum 2000-06-64-1，藏品说明记 1879 年获勋。仅交叉核年，不取图为输入。",
+        "crosscheck"
+      ]
+    ],
+    "events": [
+      [
+        "1855-12-15",
+        "母亲去世|母亲过世|母亲离世|丧母|失去母亲|母亲逝世|母亡|母丧|母亲身故",
+        "bio-buller.html",
+        "DNB 传首父母段，母亲于 1855 年 12 月 15 日去世。"
+      ],
+      [
+        "1858-05-23",
+        "参军|入伍|入伍从军|加入军队|从军|进入军队|成为军人|投身军旅|入伍服役|参军入伍|成为军官|获授军职|获任少尉|加入陆军|成为陆军军官",
+        "bio-buller.html",
+        "DNB 早年段，1858 年 5 月 23 日初授陆军军职。"
+      ],
+      [
+        "1879-06-17",
+        "获得勋章|获得维多利亚十字勋章|获维多利亚十字勋章|获得军功章|获授勋章|因军功获勋|被授予勋章|获得军功勋章|因战功获勋|因战功获得勋章|获勋|获授维多利亚十字勋章",
+        "bio-buller.html",
+        "DNB，1879 年 6 月 17 日获 Victoria Cross。馆方传略同指该年。"
+      ],
+      [
+        "1882-08-10",
+        "初婚|结婚|第一次结婚|成婚|首次结婚|娶妻|成家|迎娶第一任妻子",
+        "bio-buller.html",
+        "DNB 家属段，1882 年 8 月 10 日婚礼。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4114",
+    "kind": "print",
+    "picture": "h16.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-249",
+    "entity": "Charles William de la Poer Beresford",
+    "birth": "1846-02-10",
+    "research_round": 194,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894-06-26",
+    "cutoff": "1894-06-26 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，遮去署名、日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate L，Lord Charles Beresford。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "dib-beresford",
+        "DIB，首段生日及进入海军时间。",
+        "date"
+      ],
+      [
+        "dib000594.json",
+        "Crossref 题名和署名，用于确认原传 DOI。",
+        "crosscheck"
+      ],
+      [
+        "cb-hansard.html",
+        "英国议会选区表第一项任期起点。",
+        "crosscheck"
+      ]
+    ],
+    "events": [
+      [
+        "1859-12",
+        "参军|入伍|入伍从军|加入军队|从军|进入军队|成为军人|投身军旅|入伍服役|参军入伍|进入海军|加入海军|成为海军学员|以学员身份加入海军|加入皇家海军|开始海军生涯",
+        "dib-beresford",
+        "爱尔兰传记开篇，1859 年 12 月以 cadet 身份进入海军。"
+      ],
+      [
+        "1866",
+        "父亲去世|父亲过世|父亲离世|丧父|失去父亲|父亲逝世|父亡|父丧",
+        "dib-beresford",
+        "DIB 首段父亲 John de la Poer Beresford 的生卒年记 1814 至 1866。"
+      ],
+      [
+        "1874-01-31",
+        "当选议员|当选国会议员|当选下院议员|成为议员|首次当选议员|进入议会|进入国会|首次进入议会|当选下议院议员|成为国会议员|进入下议院",
+        "cb-hansard.html",
+        "Hansard 选区表第一项，Waterford 任期始于 1874 年 1 月 31 日。DIB 同载该选区及初任年。"
+      ],
+      [
+        "1878",
+        "初婚|结婚|第一次结婚|成婚|首次结婚|娶妻|成家|迎娶第一任妻子",
+        "dib-beresford",
+        "DIB 婚姻段，1878 年与 Ellen Gardner 结婚。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  }
+]

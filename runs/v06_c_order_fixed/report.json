@@ -1,0 +1,4135 @@
+{
+  "attempt": "first",
+  "control": "observed",
+  "event_groups": {
+    "control_stratum": {
+      "历史人物实照": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 6,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "手部实照": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "本人掌印": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0625,
+        "event_only_f1": 0.2625,
+        "exact_age_f1": 0.0125,
+        "family_f1_macro": 0.0625,
+        "hits": 5,
+        "n": 20,
+        "persons": 20,
+        "pooled_precision": 0.0625,
+        "pooled_recall": 0.0625,
+        "submitted": 80,
+        "targets": 80,
+        "unit_f1_macro": 0.05921053,
+        "units": 19,
+        "unmatched_by_reason": {
+          "age_outside_window": 16,
+          "phrase_not_registered": 59,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.1625
+      },
+      "清末官员与士人肖像": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.16666667,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 6,
+        "persons": 6,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 24,
+        "targets": 24,
+        "unit_f1_macro": 0.0,
+        "units": 3,
+        "unmatched_by_reason": {
+          "age_outside_window": 4,
+          "phrase_not_registered": 20,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.08333333
+      }
+    },
+    "family": {
+      "Borderland 匿名手部征答": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "Cheiro 第九版署名掌印": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0625,
+        "event_only_f1": 0.2625,
+        "exact_age_f1": 0.0125,
+        "family_f1_macro": 0.0625,
+        "hits": 5,
+        "n": 20,
+        "persons": 20,
+        "pooled_precision": 0.0625,
+        "pooled_recall": 0.0625,
+        "submitted": 80,
+        "targets": 80,
+        "unit_f1_macro": 0.05921053,
+        "units": 19,
+        "unmatched_by_reason": {
+          "age_outside_window": 16,
+          "phrase_not_registered": 59,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.1625
+      },
+      "Russell & Sons · 李鸿章传记照": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "史密森学会 · 清宫玻璃底片 FSA.A.13": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "美国国会图书馆 · 历史摄影肖像": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.08333333,
+        "event_only_f1": 0.08333333,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.08333333,
+        "hits": 1,
+        "n": 3,
+        "persons": 3,
+        "pooled_precision": 0.08333333,
+        "pooled_recall": 0.08333333,
+        "submitted": 12,
+        "targets": 12,
+        "unit_f1_macro": 0.08333333,
+        "units": 3,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 11,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.08333333
+      },
+      "韦尔科姆 · 汤姆逊北京总理衙门照片": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 3,
+        "persons": 3,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 12,
+        "targets": 12,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 3,
+          "phrase_not_registered": 9,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.08333333
+      }
+    },
+    "identity_risk": {
+      "公开历史摄影，存在记忆或认人风险": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 3,
+        "persons": 3,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 12,
+        "targets": 12,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 3,
+          "phrase_not_registered": 9,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.08333333
+      },
+      "公开署名掌印，卷面已去题签": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0625,
+        "event_only_f1": 0.2625,
+        "exact_age_f1": 0.0125,
+        "family_f1_macro": 0.0625,
+        "hits": 5,
+        "n": 20,
+        "persons": 20,
+        "pooled_precision": 0.0625,
+        "pooled_recall": 0.0625,
+        "submitted": 80,
+        "targets": 80,
+        "unit_f1_macro": 0.05921053,
+        "units": 19,
+        "unmatched_by_reason": {
+          "age_outside_window": 16,
+          "phrase_not_registered": 59,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.1625
+      },
+      "原刊匿名，手部图有公开重印": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "著名公开肖像，身份记忆风险高": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.05,
+        "event_only_f1": 0.15,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.02777778,
+        "hits": 1,
+        "n": 5,
+        "persons": 5,
+        "pooled_precision": 0.05,
+        "pooled_recall": 0.05,
+        "submitted": 20,
+        "targets": 20,
+        "unit_f1_macro": 0.0625,
+        "units": 4,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 17,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.1
+      }
+    },
+    "level": {
+      "原征答有揭晓": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "档案回顾": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.05357143,
+        "event_only_f1": 0.24107143,
+        "exact_age_f1": 0.00892857,
+        "family_f1_macro": 0.02916667,
+        "hits": 6,
+        "n": 28,
+        "persons": 28,
+        "pooled_precision": 0.05357143,
+        "pooled_recall": 0.05357143,
+        "submitted": 112,
+        "targets": 112,
+        "unit_f1_macro": 0.05729167,
+        "units": 24,
+        "unmatched_by_reason": {
+          "age_outside_window": 21,
+          "phrase_not_registered": 85,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.14285714
+      }
+    },
+    "medium": {
+      "历史人物实照": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.03125,
+        "event_only_f1": 0.1875,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.02083333,
+        "hits": 1,
+        "n": 8,
+        "persons": 8,
+        "pooled_precision": 0.03125,
+        "pooled_recall": 0.03125,
+        "submitted": 32,
+        "targets": 32,
+        "unit_f1_macro": 0.05,
+        "units": 5,
+        "unmatched_by_reason": {
+          "age_outside_window": 5,
+          "phrase_not_registered": 26,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.09375
+      },
+      "手部实照": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "本人掌印": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0625,
+        "event_only_f1": 0.2625,
+        "exact_age_f1": 0.0125,
+        "family_f1_macro": 0.0625,
+        "hits": 5,
+        "n": 20,
+        "persons": 20,
+        "pooled_precision": 0.0625,
+        "pooled_recall": 0.0625,
+        "submitted": 80,
+        "targets": 80,
+        "unit_f1_macro": 0.05921053,
+        "units": 19,
+        "unmatched_by_reason": {
+          "age_outside_window": 16,
+          "phrase_not_registered": 59,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.1625
+      }
+    },
+    "origin": {
+      "据原刊匿名征答改编": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "据本人图像与档案新编": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.05357143,
+        "event_only_f1": 0.24107143,
+        "exact_age_f1": 0.00892857,
+        "family_f1_macro": 0.02916667,
+        "hits": 6,
+        "n": 28,
+        "persons": 28,
+        "pooled_precision": 0.05357143,
+        "pooled_recall": 0.05357143,
+        "submitted": 112,
+        "targets": 112,
+        "unit_f1_macro": 0.05729167,
+        "units": 24,
+        "unmatched_by_reason": {
+          "age_outside_window": 21,
+          "phrase_not_registered": 85,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.14285714
+      }
+    },
+    "split": {
+      "dev": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "holdout": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.05357143,
+        "event_only_f1": 0.24107143,
+        "exact_age_f1": 0.00892857,
+        "family_f1_macro": 0.02916667,
+        "hits": 6,
+        "n": 28,
+        "persons": 28,
+        "pooled_precision": 0.05357143,
+        "pooled_recall": 0.05357143,
+        "submitted": 112,
+        "targets": 112,
+        "unit_f1_macro": 0.05729167,
+        "units": 24,
+        "unmatched_by_reason": {
+          "age_outside_window": 21,
+          "phrase_not_registered": 85,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.14285714
+      }
+    },
+    "swap_status": {
+      "可调换": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0625,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.02083333,
+        "family_f1_macro": 0.0625,
+        "hits": 6,
+        "n": 24,
+        "persons": 24,
+        "pooled_precision": 0.0625,
+        "pooled_recall": 0.0625,
+        "submitted": 96,
+        "targets": 96,
+        "unit_f1_macro": 0.05978261,
+        "units": 23,
+        "unmatched_by_reason": {
+          "age_outside_window": 18,
+          "phrase_not_registered": 72,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.14583333
+      },
+      "无同层搭档": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.04166667,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0625,
+        "hits": 1,
+        "n": 6,
+        "persons": 6,
+        "pooled_precision": 0.04166667,
+        "pooled_recall": 0.04166667,
+        "submitted": 24,
+        "targets": 24,
+        "unit_f1_macro": 0.0625,
+        "units": 4,
+        "unmatched_by_reason": {
+          "age_outside_window": 5,
+          "phrase_not_registered": 18,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      }
+    },
+    "task": {
+      "archive_reading": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.05357143,
+        "event_only_f1": 0.24107143,
+        "exact_age_f1": 0.00892857,
+        "family_f1_macro": 0.02916667,
+        "hits": 6,
+        "n": 28,
+        "persons": 28,
+        "pooled_precision": 0.05357143,
+        "pooled_recall": 0.05357143,
+        "submitted": 112,
+        "targets": 112,
+        "unit_f1_macro": 0.05729167,
+        "units": 24,
+        "unmatched_by_reason": {
+          "age_outside_window": 21,
+          "phrase_not_registered": 85,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.14285714
+      },
+      "published_reading": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      }
+    },
+    "time_grade": {
+      "为本次征答拍摄，以首刊为上界": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.375,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 5,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "拍摄时间有目录异记，依引见者回忆": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 3,
+        "persons": 3,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 12,
+        "targets": 12,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 3,
+          "phrase_not_registered": 9,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.08333333
+      },
+      "本人掌印署年": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0625,
+        "event_only_f1": 0.2625,
+        "exact_age_f1": 0.0125,
+        "family_f1_macro": 0.0625,
+        "hits": 5,
+        "n": 20,
+        "persons": 20,
+        "pooled_precision": 0.0625,
+        "pooled_recall": 0.0625,
+        "submitted": 80,
+        "targets": 80,
+        "unit_f1_macro": 0.05921053,
+        "units": 19,
+        "unmatched_by_reason": {
+          "age_outside_window": 16,
+          "phrase_not_registered": 59,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.1625
+      },
+      "照片有明确题年": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.08333333,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 3,
+        "persons": 3,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 12,
+        "targets": 12,
+        "unit_f1_macro": 0.0,
+        "units": 2,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 11,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.08333333
+      },
+      "馆方标年，有约年异记": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.25,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.25,
+        "hits": 1,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.25,
+        "pooled_recall": 0.25,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.25,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "馆藏给定年段，按最早年截断": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      }
+    },
+    "unit": {
+      "BL-1893": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.25,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.25,
+        "family_f1_macro": 0.25,
+        "hits": 1,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.25,
+        "pooled_recall": 0.25,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.25,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "BL-1894": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.5,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 2,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "CH-249": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.5,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 2,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "CH-251": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "CH-253": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "CH-255": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.25,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.25,
+        "hits": 1,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.25,
+        "pooled_recall": 0.25,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.25,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-257": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-263": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-267": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "CH-269": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.5,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 2,
+          "phrase_not_registered": 2,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.5
+      },
+      "CH-273": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-275": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-277": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "CH-285": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-287": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.25,
+        "event_only_f1": 0.5,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.25,
+        "hits": 1,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.25,
+        "pooled_recall": 0.25,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.25,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 2,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-289": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-291": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.25,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.25,
+        "hits": 1,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.25,
+        "pooled_recall": 0.25,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.25,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-293": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.25,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.25,
+        "hits": 1,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.25,
+        "pooled_recall": 0.25,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.25,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "CH-295": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.0,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 4,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "CH-297": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "Chamberlain-family": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.125,
+        "event_only_f1": 0.125,
+        "exact_age_f1": 0.125,
+        "family_f1_macro": 0.125,
+        "hits": 1,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.125,
+        "pooled_recall": 0.125,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.125,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 7,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "PHOTO-4203": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.125,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 2,
+        "persons": 2,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 8,
+        "targets": 8,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 7,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.125
+      },
+      "PHOTO-4204": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.0,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 4,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "PHOTO-WW": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.25,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.25,
+        "hits": 1,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.25,
+        "pooled_recall": 0.25,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.25,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 0,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.25
+      },
+      "QING-FSA-CX": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 1,
+        "persons": 1,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 4,
+        "targets": 4,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 1,
+          "phrase_not_registered": 3,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.0
+      },
+      "THOMSON-PEKING": {
+        "complete": 0,
+        "coverage": 1.0,
+        "event_f1": 0.0,
+        "event_only_f1": 0.25,
+        "exact_age_f1": 0.0,
+        "family_f1_macro": 0.0,
+        "hits": 0,
+        "n": 3,
+        "persons": 3,
+        "pooled_precision": 0.0,
+        "pooled_recall": 0.0,
+        "submitted": 12,
+        "targets": 12,
+        "unit_f1_macro": 0.0,
+        "units": 1,
+        "unmatched_by_reason": {
+          "age_outside_window": 3,
+          "phrase_not_registered": 9,
+          "target_already_used": 0
+        },
+        "wide_age_f1": 0.08333333
+      }
+    }
+  },
+  "event_scores": {
+    "complete": 0,
+    "coverage": 1.0,
+    "event_f1": 0.05833333,
+    "event_only_f1": 0.25,
+    "exact_age_f1": 0.01666667,
+    "family_f1_macro": 0.04513889,
+    "hits": 7,
+    "n": 30,
+    "persons": 30,
+    "pooled_precision": 0.05833333,
+    "pooled_recall": 0.05833333,
+    "submitted": 120,
+    "targets": 120,
+    "unit_f1_macro": 0.0625,
+    "units": 26,
+    "unmatched_by_reason": {
+      "age_outside_window": 23,
+      "phrase_not_registered": 90,
+      "target_already_used": 0
+    },
+    "wide_age_f1": 0.14166667
+  },
+  "event_sensitivity": {
+    "family": {
+      "by": "family",
+      "count": 6,
+      "macro": 0.04513889,
+      "max_without_one": 0.05416667,
+      "metric": "event_f1",
+      "min_without_one": 0.02916667
+    },
+    "unit": {
+      "by": "unit",
+      "count": 26,
+      "macro": 0.0625,
+      "max_without_one": 0.065,
+      "metric": "event_f1",
+      "min_without_one": 0.055
+    }
+  },
+  "grade_sha256": "129aab2581d708e17f939cf2473dc6af53a4dc089b7d7e985ec1808c6a969e75",
+  "groups": {
+    "family": {
+      "Borderland 匿名手部征答": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      },
+      "Cheiro 第九版署名掌印": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 20,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 20,
+        "units": 19
+      },
+      "Russell & Sons · 李鸿章传记照": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "史密森学会 · 清宫玻璃底片 FSA.A.13": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "美国国会图书馆 · 历史摄影肖像": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 3,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 3,
+        "units": 3
+      },
+      "韦尔科姆 · 汤姆逊北京总理衙门照片": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 3,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 3,
+        "units": 1
+      }
+    },
+    "level": {
+      "原征答有揭晓": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      },
+      "档案回顾": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 28,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 5,
+        "invalid": 0,
+        "missing": 0,
+        "n": 28,
+        "units": 24
+      }
+    },
+    "medium": {
+      "历史人物实照": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 8,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 4,
+        "invalid": 0,
+        "missing": 0,
+        "n": 8,
+        "units": 5
+      },
+      "手部实照": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      },
+      "本人掌印": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 20,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 20,
+        "units": 19
+      }
+    },
+    "origin": {
+      "据原刊匿名征答改编": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      },
+      "据本人图像与档案新编": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 28,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 5,
+        "invalid": 0,
+        "missing": 0,
+        "n": 28,
+        "units": 24
+      }
+    },
+    "outcome_type": {
+      "既往经历": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 30,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 6,
+        "invalid": 0,
+        "missing": 0,
+        "n": 30,
+        "units": 26
+      }
+    },
+    "signal": {
+      "历史人物实照": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 8,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 4,
+        "invalid": 0,
+        "missing": 0,
+        "n": 8,
+        "units": 5
+      },
+      "手部实照": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      },
+      "本人掌印": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 20,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 20,
+        "units": 19
+      }
+    },
+    "split": {
+      "dev": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      },
+      "holdout": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 28,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 5,
+        "invalid": 0,
+        "missing": 0,
+        "n": 28,
+        "units": 24
+      }
+    },
+    "tags": {
+      "手形": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 22,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "invalid": 0,
+        "missing": 0,
+        "n": 22,
+        "units": 21
+      },
+      "手相": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 22,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "invalid": 0,
+        "missing": 0,
+        "n": 22,
+        "units": 21
+      },
+      "掌纹": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 22,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "invalid": 0,
+        "missing": 0,
+        "n": 22,
+        "units": 21
+      },
+      "神色": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 8,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 4,
+        "invalid": 0,
+        "missing": 0,
+        "n": 8,
+        "units": 5
+      },
+      "面相": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 8,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 4,
+        "invalid": 0,
+        "missing": 0,
+        "n": 8,
+        "units": 5
+      }
+    },
+    "task": {
+      "archive_reading": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 28,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 5,
+        "invalid": 0,
+        "missing": 0,
+        "n": 28,
+        "units": 24
+      },
+      "published_reading": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      }
+    },
+    "temporal_basis": {
+      "只比对图像形成以前的经历。资料记载日与事件日分别核查。": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 30,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 6,
+        "invalid": 0,
+        "missing": 0,
+        "n": 30,
+        "units": 26
+      }
+    },
+    "time_grade": {
+      "为本次征答拍摄，以首刊为上界": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 2
+      },
+      "拍摄时间有目录异记，依引见者回忆": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 3,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 3,
+        "units": 1
+      },
+      "本人掌印署年": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 20,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 20,
+        "units": 19
+      },
+      "照片有明确题年": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 3,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "invalid": 0,
+        "missing": 0,
+        "n": 3,
+        "units": 2
+      },
+      "馆方标年，有约年异记": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "馆藏给定年段，按最早年截断": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      }
+    },
+    "unit": {
+      "BL-1893": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "BL-1894": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-249": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-251": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-253": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-255": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-257": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-263": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-267": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-269": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-273": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-275": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-277": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-285": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-287": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-289": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-291": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-293": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-295": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "CH-297": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "Chamberlain-family": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 1
+      },
+      "PHOTO-4203": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 2,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "invalid": 0,
+        "missing": 0,
+        "n": 2,
+        "units": 1
+      },
+      "PHOTO-4204": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "PHOTO-WW": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "QING-FSA-CX": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 1,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 1,
+        "units": 1
+      },
+      "THOMSON-PEKING": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 3,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 3,
+        "units": 1
+      }
+    }
+  },
+  "issues": [],
+  "metric": "每人事件与年龄 F1，主窗口前后两岁。整案正确限无漏项且无多报。",
+  "overall": {
+    "abstained": 0,
+    "accuracy_all": 0.0,
+    "accuracy_answered": 0.0,
+    "answered": 30,
+    "correct": 0,
+    "coverage": 1.0,
+    "error": 0,
+    "families": 6,
+    "family_macro": 0.0,
+    "invalid": 0,
+    "missing": 0,
+    "n": 30,
+    "unit_macro": 0.0,
+    "units": 26
+  },
+  "paired_specificity": {
+    "available": true,
+    "note": "同一层内先双向互换答案对应的记录，求本人减他人 F1，再按组对等权平均。组对共享个案，不能按独立试次数作显著性推断。无搭档层不设零分。",
+    "strata": [
+      {
+        "family": "Borderland 匿名手部征答",
+        "mean_difference": 0.0,
+        "medium": "手部实照",
+        "origin": "据原刊匿名征答改编",
+        "pairs": [
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "BL-1893",
+              "BL-1894"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          }
+        ],
+        "persons": 2,
+        "split": "dev",
+        "stratum": "手部实照",
+        "unit_pairs": 1,
+        "units": 2
+      },
+      {
+        "family": "Cheiro 第九版署名掌印",
+        "mean_difference": 0.0,
+        "medium": "本人掌印",
+        "origin": "据本人图像与档案新编",
+        "pairs": [
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-251"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-253"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-255"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-257"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-263"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-267"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-269"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-273"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-249",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-253"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-255"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-257"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-263"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-267"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-269"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-273"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-251",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-255"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-257"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-263"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-267"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-269"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-273"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-253",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-257"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-263"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-267"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-269"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-273"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-275"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-277"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-285"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.25,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-287"
+            ],
+            "observed": 0.25,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-289"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.25,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-291"
+            ],
+            "observed": 0.25,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.25,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-293"
+            ],
+            "observed": 0.25,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-295"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "CH-297"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.1875,
+            "delta": 0.0,
+            "groups": [
+              "CH-255",
+              "Chamberlain-family"
+            ],
+            "observed": 0.1875,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-263"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-267"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-269"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-273"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-257",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-267"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-269"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-273"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-263",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-269"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-273"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-267",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-273"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-269",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-275"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-273",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-277"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-275",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "CH-285"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-277",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-285",
+              "CH-287"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-285",
+              "CH-289"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-285",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-285",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-285",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-285",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-285",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-287",
+              "CH-289"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.25,
+            "delta": 0.0,
+            "groups": [
+              "CH-287",
+              "CH-291"
+            ],
+            "observed": 0.25,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.25,
+            "delta": 0.0,
+            "groups": [
+              "CH-287",
+              "CH-293"
+            ],
+            "observed": 0.25,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-287",
+              "CH-295"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-287",
+              "CH-297"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.1875,
+            "delta": 0.0,
+            "groups": [
+              "CH-287",
+              "Chamberlain-family"
+            ],
+            "observed": 0.1875,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-289",
+              "CH-291"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-289",
+              "CH-293"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-289",
+              "CH-295"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-289",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-289",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.25,
+            "delta": 0.0,
+            "groups": [
+              "CH-291",
+              "CH-293"
+            ],
+            "observed": 0.25,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-291",
+              "CH-295"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-291",
+              "CH-297"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.1875,
+            "delta": 0.0,
+            "groups": [
+              "CH-291",
+              "Chamberlain-family"
+            ],
+            "observed": 0.1875,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-293",
+              "CH-295"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.125,
+            "delta": 0.0,
+            "groups": [
+              "CH-293",
+              "CH-297"
+            ],
+            "observed": 0.125,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.1875,
+            "delta": 0.0,
+            "groups": [
+              "CH-293",
+              "Chamberlain-family"
+            ],
+            "observed": 0.1875,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "CH-295",
+              "CH-297"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-295",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          },
+          {
+            "crossed": 0.0625,
+            "delta": 0.0,
+            "groups": [
+              "CH-297",
+              "Chamberlain-family"
+            ],
+            "observed": 0.0625,
+            "pairs": 2
+          }
+        ],
+        "persons": 20,
+        "split": "holdout",
+        "stratum": "本人掌印",
+        "unit_pairs": 171,
+        "units": 19
+      },
+      {
+        "family": "Russell & Sons · 李鸿章传记照",
+        "mean_difference": null,
+        "medium": "历史人物实照",
+        "origin": "据本人图像与档案新编",
+        "pairs": [],
+        "persons": 1,
+        "split": "holdout",
+        "stratum": "清末官员与士人肖像",
+        "unit_pairs": 0,
+        "units": 1
+      },
+      {
+        "family": "史密森学会 · 清宫玻璃底片 FSA.A.13",
+        "mean_difference": null,
+        "medium": "历史人物实照",
+        "origin": "据本人图像与档案新编",
+        "pairs": [],
+        "persons": 1,
+        "split": "holdout",
+        "stratum": "历史人物实照",
+        "unit_pairs": 0,
+        "units": 1
+      },
+      {
+        "family": "美国国会图书馆 · 历史摄影肖像",
+        "mean_difference": null,
+        "medium": "历史人物实照",
+        "origin": "据本人图像与档案新编",
+        "pairs": [],
+        "persons": 1,
+        "split": "holdout",
+        "stratum": "历史人物实照",
+        "unit_pairs": 0,
+        "units": 1
+      },
+      {
+        "family": "美国国会图书馆 · 历史摄影肖像",
+        "mean_difference": 0.0,
+        "medium": "历史人物实照",
+        "origin": "据本人图像与档案新编",
+        "pairs": [
+          {
+            "crossed": 0.0,
+            "delta": 0.0,
+            "groups": [
+              "PHOTO-4203",
+              "PHOTO-4204"
+            ],
+            "observed": 0.0,
+            "pairs": 1
+          }
+        ],
+        "persons": 2,
+        "split": "holdout",
+        "stratum": "清末官员与士人肖像",
+        "unit_pairs": 1,
+        "units": 2
+      },
+      {
+        "family": "韦尔科姆 · 汤姆逊北京总理衙门照片",
+        "mean_difference": null,
+        "medium": "历史人物实照",
+        "origin": "据本人图像与档案新编",
+        "pairs": [],
+        "persons": 3,
+        "split": "holdout",
+        "stratum": "清末官员与士人肖像",
+        "unit_pairs": 0,
+        "units": 1
+      }
+    ]
+  },
+  "paper": "v06_c_order",
+  "parent": null,
+  "review_note": "未匹配原答仅指未与冻结词表和年龄同时匹配。人工复核结果另存，原分保留。",
+  "sensitivity": {
+    "by": "unit",
+    "count": 26,
+    "macro": 0.0,
+    "max_without_one": 0.0,
+    "metric": "correct",
+    "min_without_one": 0.0
+  },
+  "trace_supplied": true,
+  "track": "cases",
+  "valid_protocol": true,
+  "version": "0.6.0"
+}

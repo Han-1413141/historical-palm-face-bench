@@ -1,0 +1,244 @@
+{
+  "attempt": "first",
+  "by_medium": {
+    "匿名图像笔录": {
+      "abstained": 0,
+      "accuracy_all": 0.18181818,
+      "accuracy_answered": 0.18181818,
+      "answered": 11,
+      "correct": 2,
+      "coverage": 1.0,
+      "error": 0,
+      "families": 1,
+      "invalid": 0,
+      "missing": 0,
+      "n": 11,
+      "units": 1
+    }
+  },
+  "control": "observed",
+  "grade_sha256": "7a252cae4434624b91a3d8fcd469a87de7b15131cc43964f9fa2fe3070587fc8",
+  "groups": {
+    "family": {
+      "Cambridge Darwin 在线表情调查": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "level": {
+      "公开逐图频数": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "medium": {
+      "匿名图像笔录": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "origin": {
+      "据原调查新编": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "outcome_type": {
+      "人类选择复现": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "split": {
+      "holdout": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "tags": {
+      "神态": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      },
+      "神色": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      },
+      "面相": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "task": {
+      "observer_choice": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "temporal_basis": {
+      "题图先于线上提交，几何和外观为事后据原图转写。无逐人作答时间。": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    },
+    "unit": {
+      "DCP-online": {
+        "abstained": 0,
+        "accuracy_all": 0.18181818,
+        "accuracy_answered": 0.18181818,
+        "answered": 11,
+        "correct": 2,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 1,
+        "invalid": 0,
+        "missing": 0,
+        "n": 11,
+        "units": 1
+      }
+    }
+  },
+  "interpretation": "同组多个观测点。回答者、图版人物均可能重复，只计实验组。",
+  "issues": [],
+  "metric": "modal_word_exact",
+  "overall": {
+    "abstained": 0,
+    "accuracy_all": 0.18181818,
+    "accuracy_answered": 0.18181818,
+    "answered": 11,
+    "correct": 2,
+    "coverage": 1.0,
+    "error": 0,
+    "families": 1,
+    "family_macro": 0.18181818,
+    "invalid": 0,
+    "missing": 0,
+    "n": 11,
+    "unit_macro": 0.18181818,
+    "units": 1
+  },
+  "paper": "v06_o_main",
+  "parent": null,
+  "sensitivity": {
+    "by": "unit",
+    "count": 1,
+    "macro": 0.18181818,
+    "max_without_one": null,
+    "metric": "correct",
+    "min_without_one": null
+  },
+  "trace_supplied": true,
+  "track": "observer",
+  "valid_protocol": true,
+  "version": "0.6.0"
+}

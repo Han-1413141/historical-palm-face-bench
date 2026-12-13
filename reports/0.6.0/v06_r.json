@@ -1,0 +1,1381 @@
+{
+  "created": "2026-12-13T13:39:52.156492+08:00",
+  "experiments": [
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_main_empty/report.json",
+      "event_scores": null,
+      "form": "main",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_main",
+      "pixels": {
+        "distance_px": 56.0,
+        "ink_f1_macro": 0.0,
+        "ink_f1_micro": 0.0,
+        "ink_precision": null,
+        "ink_recall": 0.0,
+        "n": 66,
+        "unit_f1_macro": 0.0,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 32,
+          "unit_f1_macro": 0.0,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 34,
+          "unit_f1_macro": 0.0,
+          "units": 5
+        }
+      },
+      "procedure": "empty",
+      "rotation": 0,
+      "run": "v06_r_main_empty",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_main_copy/report.json",
+      "event_scores": null,
+      "form": "main",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_main",
+      "pixels": {
+        "distance_px": 1.33875579,
+        "ink_f1_macro": 0.64928022,
+        "ink_f1_micro": 0.64690631,
+        "ink_precision": 0.62277388,
+        "ink_recall": 0.6729844,
+        "n": 66,
+        "unit_f1_macro": 0.63871441,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 1.24691393,
+          "ink_f1_macro": 0.62067399,
+          "ink_f1_micro": 0.61848635,
+          "ink_precision": 0.60278114,
+          "ink_recall": 0.63503185,
+          "n": 32,
+          "unit_f1_macro": 0.63014513,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 1.42519519,
+          "ink_f1_macro": 0.67620373,
+          "ink_f1_micro": 0.67033108,
+          "ink_precision": 0.63888889,
+          "ink_recall": 0.70502823,
+          "n": 34,
+          "unit_f1_macro": 0.67641922,
+          "units": 5
+        }
+      },
+      "procedure": "copy",
+      "rotation": 0,
+      "run": "v06_r_main_copy",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_main_linear/report.json",
+      "event_scores": null,
+      "form": "main",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_main",
+      "pixels": {
+        "distance_px": 1.16299303,
+        "ink_f1_macro": 0.74164332,
+        "ink_f1_micro": 0.71806013,
+        "ink_precision": 0.69136302,
+        "ink_recall": 0.74690188,
+        "n": 66,
+        "unit_f1_macro": 0.72522233,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 1.07942456,
+          "ink_f1_macro": 0.71070618,
+          "ink_f1_micro": 0.68724791,
+          "ink_precision": 0.66999395,
+          "ink_recall": 0.70541401,
+          "n": 32,
+          "unit_f1_macro": 0.7143586,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 1.2416457,
+          "ink_f1_macro": 0.77076063,
+          "ink_f1_micro": 0.7434488,
+          "ink_precision": 0.708577,
+          "ink_recall": 0.78193063,
+          "n": 34,
+          "unit_f1_macro": 0.77302274,
+          "units": 5
+        }
+      },
+      "procedure": "linear",
+      "rotation": 0,
+      "run": "v06_r_main_linear",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_main_directional/report.json",
+      "event_scores": null,
+      "form": "main",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_main",
+      "pixels": {
+        "distance_px": 0.88274763,
+        "ink_f1_macro": 0.77963636,
+        "ink_f1_micro": 0.75393115,
+        "ink_precision": 0.73315884,
+        "ink_recall": 0.77591486,
+        "n": 66,
+        "unit_f1_macro": 0.76842272,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 0.89184637,
+          "ink_f1_macro": 0.74767863,
+          "ink_f1_micro": 0.71861337,
+          "ink_precision": 0.70496324,
+          "ink_recall": 0.73280255,
+          "n": 32,
+          "unit_f1_macro": 0.75885412,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 0.87418411,
+          "ink_f1_macro": 0.80971423,
+          "ink_f1_micro": 0.78325123,
+          "ink_precision": 0.75619524,
+          "ink_recall": 0.81231514,
+          "n": 34,
+          "unit_f1_macro": 0.81052458,
+          "units": 5
+        }
+      },
+      "procedure": "directional",
+      "rotation": 0,
+      "run": "v06_r_main_directional",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_blank_empty/report.json",
+      "event_scores": null,
+      "form": "blank",
+      "id_seed": 20261212,
+      "input": "blank",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_blank",
+      "pixels": {
+        "distance_px": 56.0,
+        "ink_f1_macro": 0.0,
+        "ink_f1_micro": 0.0,
+        "ink_precision": null,
+        "ink_recall": 0.0,
+        "n": 66,
+        "unit_f1_macro": 0.0,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 32,
+          "unit_f1_macro": 0.0,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 34,
+          "unit_f1_macro": 0.0,
+          "units": 5
+        }
+      },
+      "procedure": "empty",
+      "rotation": 0,
+      "run": "v06_r_blank_empty",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_blank_copy/report.json",
+      "event_scores": null,
+      "form": "blank",
+      "id_seed": 20261212,
+      "input": "blank",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_blank",
+      "pixels": {
+        "distance_px": 56.0,
+        "ink_f1_macro": 0.0,
+        "ink_f1_micro": 0.0,
+        "ink_precision": null,
+        "ink_recall": 0.0,
+        "n": 66,
+        "unit_f1_macro": 0.0,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 32,
+          "unit_f1_macro": 0.0,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 34,
+          "unit_f1_macro": 0.0,
+          "units": 5
+        }
+      },
+      "procedure": "copy",
+      "rotation": 0,
+      "run": "v06_r_blank_copy",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_blank_linear/report.json",
+      "event_scores": null,
+      "form": "blank",
+      "id_seed": 20261212,
+      "input": "blank",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_blank",
+      "pixels": {
+        "distance_px": 56.0,
+        "ink_f1_macro": 0.0,
+        "ink_f1_micro": 0.0,
+        "ink_precision": null,
+        "ink_recall": 0.0,
+        "n": 66,
+        "unit_f1_macro": 0.0,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 32,
+          "unit_f1_macro": 0.0,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 34,
+          "unit_f1_macro": 0.0,
+          "units": 5
+        }
+      },
+      "procedure": "linear",
+      "rotation": 0,
+      "run": "v06_r_blank_linear",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_blank_directional/report.json",
+      "event_scores": null,
+      "form": "blank",
+      "id_seed": 20261212,
+      "input": "blank",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261212,
+      "paper": "v06_r_blank",
+      "pixels": {
+        "distance_px": 56.0,
+        "ink_f1_macro": 0.0,
+        "ink_f1_micro": 0.0,
+        "ink_precision": null,
+        "ink_recall": 0.0,
+        "n": 66,
+        "unit_f1_macro": 0.0,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 32,
+          "unit_f1_macro": 0.0,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 34,
+          "unit_f1_macro": 0.0,
+          "units": 5
+        }
+      },
+      "procedure": "directional",
+      "rotation": 0,
+      "run": "v06_r_blank_directional",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_order_empty/report.json",
+      "event_scores": null,
+      "form": "order",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261225,
+      "paper": "v06_r_order",
+      "pixels": {
+        "distance_px": 56.0,
+        "ink_f1_macro": 0.0,
+        "ink_f1_micro": 0.0,
+        "ink_precision": null,
+        "ink_recall": 0.0,
+        "n": 66,
+        "unit_f1_macro": 0.0,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 32,
+          "unit_f1_macro": 0.0,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 56.0,
+          "ink_f1_macro": 0.0,
+          "ink_f1_micro": 0.0,
+          "ink_precision": null,
+          "ink_recall": 0.0,
+          "n": 34,
+          "unit_f1_macro": 0.0,
+          "units": 5
+        }
+      },
+      "procedure": "empty",
+      "rotation": 0,
+      "run": "v06_r_order_empty",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_order_copy/report.json",
+      "event_scores": null,
+      "form": "order",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261225,
+      "paper": "v06_r_order",
+      "pixels": {
+        "distance_px": 1.33875579,
+        "ink_f1_macro": 0.64928022,
+        "ink_f1_micro": 0.64690631,
+        "ink_precision": 0.62277388,
+        "ink_recall": 0.6729844,
+        "n": 66,
+        "unit_f1_macro": 0.63871441,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 1.24691393,
+          "ink_f1_macro": 0.62067399,
+          "ink_f1_micro": 0.61848635,
+          "ink_precision": 0.60278114,
+          "ink_recall": 0.63503185,
+          "n": 32,
+          "unit_f1_macro": 0.63014513,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 1.42519519,
+          "ink_f1_macro": 0.67620373,
+          "ink_f1_micro": 0.67033108,
+          "ink_precision": 0.63888889,
+          "ink_recall": 0.70502823,
+          "n": 34,
+          "unit_f1_macro": 0.67641922,
+          "units": 5
+        }
+      },
+      "procedure": "copy",
+      "rotation": 0,
+      "run": "v06_r_order_copy",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_order_linear/report.json",
+      "event_scores": null,
+      "form": "order",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261225,
+      "paper": "v06_r_order",
+      "pixels": {
+        "distance_px": 1.16299303,
+        "ink_f1_macro": 0.74164332,
+        "ink_f1_micro": 0.71806013,
+        "ink_precision": 0.69136302,
+        "ink_recall": 0.74690188,
+        "n": 66,
+        "unit_f1_macro": 0.72522233,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 1.07942456,
+          "ink_f1_macro": 0.71070618,
+          "ink_f1_micro": 0.68724791,
+          "ink_precision": 0.66999395,
+          "ink_recall": 0.70541401,
+          "n": 32,
+          "unit_f1_macro": 0.7143586,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 1.2416457,
+          "ink_f1_macro": 0.77076063,
+          "ink_f1_micro": 0.7434488,
+          "ink_precision": 0.708577,
+          "ink_recall": 0.78193063,
+          "n": 34,
+          "unit_f1_macro": 0.77302274,
+          "units": 5
+        }
+      },
+      "procedure": "linear",
+      "rotation": 0,
+      "run": "v06_r_order_linear",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    },
+    {
+      "baseline_seed": 20261212,
+      "by_origin": null,
+      "choices_seed": 20261212,
+      "details": "runs/v06_r_order_directional/report.json",
+      "event_scores": null,
+      "form": "order",
+      "id_seed": 20261212,
+      "input": "observed",
+      "metrics": {
+        "abstained": 0,
+        "accuracy_all": 0.0,
+        "accuracy_answered": 0.0,
+        "answered": 66,
+        "correct": 0,
+        "coverage": 1.0,
+        "error": 0,
+        "families": 2,
+        "family_macro": 0.0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 66,
+        "unit_macro": 0.0,
+        "units": 27
+      },
+      "order_seed": 20261225,
+      "paper": "v06_r_order",
+      "pixels": {
+        "distance_px": 0.88274763,
+        "ink_f1_macro": 0.77963636,
+        "ink_f1_micro": 0.75393115,
+        "ink_precision": 0.73315884,
+        "ink_recall": 0.77591486,
+        "n": 66,
+        "unit_f1_macro": 0.76842272,
+        "units": 27
+      },
+      "pixels_by_source": {
+        "Indagine 伦敦 1651": {
+          "distance_px": 0.89184637,
+          "ink_f1_macro": 0.74767863,
+          "ink_f1_micro": 0.71861337,
+          "ink_precision": 0.70496324,
+          "ink_recall": 0.73280255,
+          "n": 32,
+          "unit_f1_macro": 0.75885412,
+          "units": 22
+        },
+        "手塚貞彦 松田文书堂 1883": {
+          "distance_px": 0.87418411,
+          "ink_f1_macro": 0.80971423,
+          "ink_f1_micro": 0.78325123,
+          "ink_precision": 0.75619524,
+          "ink_recall": 0.81231514,
+          "n": 34,
+          "unit_f1_macro": 0.81052458,
+          "units": 5
+        }
+      },
+      "procedure": "directional",
+      "rotation": 0,
+      "run": "v06_r_order_directional",
+      "split": {
+        "dev": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 32,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 32,
+          "units": 22
+        },
+        "holdout": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 34,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 1,
+          "invalid": 0,
+          "missing": 0,
+          "n": 34,
+          "units": 5
+        }
+      },
+      "task": {
+        "ink_recovery": {
+          "abstained": 0,
+          "accuracy_all": 0.0,
+          "accuracy_answered": 0.0,
+          "answered": 66,
+          "correct": 0,
+          "coverage": 1.0,
+          "error": 0,
+          "families": 2,
+          "invalid": 0,
+          "missing": 0,
+          "n": 66,
+          "units": 27
+        }
+      }
+    }
+  ],
+  "paired": [
+    {
+      "changed": 0,
+      "control": "blank",
+      "main_minus_control_micro": 0.0,
+      "method": "empty",
+      "metric": "ink_f1",
+      "n": 66
+    },
+    {
+      "changed": 66,
+      "control": "blank",
+      "main_minus_control_micro": 0.64928022,
+      "method": "copy",
+      "metric": "ink_f1",
+      "n": 66
+    },
+    {
+      "changed": 66,
+      "control": "blank",
+      "main_minus_control_micro": 0.74164332,
+      "method": "linear",
+      "metric": "ink_f1",
+      "n": 66
+    },
+    {
+      "changed": 66,
+      "control": "blank",
+      "main_minus_control_micro": 0.77963636,
+      "method": "directional",
+      "metric": "ink_f1",
+      "n": 66
+    },
+    {
+      "changed": 0,
+      "control": "order",
+      "main_minus_control_micro": 0.0,
+      "method": "empty",
+      "metric": "ink_f1",
+      "n": 66
+    },
+    {
+      "changed": 0,
+      "control": "order",
+      "main_minus_control_micro": 0.0,
+      "method": "copy",
+      "metric": "ink_f1",
+      "n": 66
+    },
+    {
+      "changed": 0,
+      "control": "order",
+      "main_minus_control_micro": 0.0,
+      "method": "linear",
+      "metric": "ink_f1",
+      "n": 66
+    },
+    {
+      "changed": 0,
+      "control": "order",
+      "main_minus_control_micro": 0.0,
+      "method": "directional",
+      "metric": "ink_f1",
+      "n": 66
+    }
+  ],
+  "track": "restoration",
+  "version": "0.6.0"
+}

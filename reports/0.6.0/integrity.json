@@ -1,0 +1,207 @@
+{
+  "checked_at": "2026-12-13T13:37:47.384663+08:00",
+  "originals_checked": true,
+  "registry_sha256": "e02e0d3717dbafe409c3d77e44e42dc3ee201dcbb07fd8b7c1107d182379e4ab",
+  "sources": 205,
+  "tracks": {
+    "cases": {
+      "family": {
+        "Borderland 匿名手部征答": 2,
+        "Cheiro 第九版署名掌印": 20,
+        "Russell & Sons · 李鸿章传记照": 1,
+        "史密森学会 · 清宫玻璃底片 FSA.A.13": 1,
+        "美国国会图书馆 · 历史摄影肖像": 3,
+        "韦尔科姆 · 汤姆逊北京总理衙门照片": 3
+      },
+      "files": {
+        "answers.jsonl": "6c18912d1e913f7cd70306e31477cb1f1ed5a5c3973848407ece221b6f4e7e82",
+        "baseline.py": "ff2d0d04d46da09bc35b8201e4bc6b04b31b64bc59fe6ea62bd678ad1ee31ab0",
+        "evidence.jsonl": "95a2570f2423433fd1f56e320a73b0afb77238b295a439712521bf72b6b15240",
+        "instructions.md": "aa6eaf333bfdcac5eb64bb3accbb961dc61107f12ffea1fa360907e80fac281a",
+        "items.jsonl": "33fd89b8a1ec543f0e2b010a7f064c782fe00e5ac5849ec0150d37aedcf0cd23",
+        "score.py": "129aab2581d708e17f939cf2473dc6af53a4dc089b7d7e985ec1808c6a969e75"
+      },
+      "level": {
+        "原征答有揭晓": 2,
+        "档案回顾": 28
+      },
+      "n": 30,
+      "origin": {
+        "据原刊匿名征答改编": 2,
+        "据本人图像与档案新编": 28
+      },
+      "split": {
+        "dev": 2,
+        "holdout": 28
+      },
+      "tags": {
+        "手形": 22,
+        "手相": 22,
+        "掌纹": 22,
+        "神色": 8,
+        "面相": 8
+      },
+      "task": {
+        "archive_reading": 28,
+        "published_reading": 2
+      },
+      "units": 26
+    },
+    "knowledge": {
+      "family": {
+        "Heron-Allen 手相学手册第六版": 7,
+        "九征与观察方法": 25,
+        "京都文化四年刊相书及同版后印": 3,
+        "先秦两汉相术论争": 18,
+        "冰鉴·简沙侣抄、简熙尧校本": 12,
+        "太清神鉴四库本": 14,
+        "艺术典汇编与相书引文": 72,
+        "英格兰 1648 年掌相手稿": 2
+      },
+      "files": {
+        "answers.jsonl": "0124b2594b1518805e81e816013788b42290af714e0ea9dbe084c3f1647f1269",
+        "baseline.py": "b3f3c436f05c5b50d28913e7922761d21b0b006f0d0824901099d904b32d9028",
+        "evidence.jsonl": "a6c8841c212894b7684f1ddacf9d2171d536bee58ee8fffe312900bfc08e84e8",
+        "instructions.md": "93ab79b80e70a892f4ff1303178946ba75e44c673affecc651f794f8f5aaab55",
+        "items.jsonl": "00758b796a510821507c54ad4f255af81933c7383fc0fa1d9992bd4185c41191",
+        "score.py": "3888d6659dc406ae7c46d1c1c53fa1270949035c60e936eb9d92d6d96e6249e1"
+      },
+      "level": {
+        "两馆书目互校": 1,
+        "原刊图·图文核对": 9,
+        "原手稿图·读图": 2,
+        "原文定位": 106,
+        "多篇或多本辨析": 3,
+        "异文核对": 8,
+        "清刊本图文核对": 5,
+        "清刊本条文互校": 11,
+        "跨本校读": 2,
+        "转绘图·图文核对": 6
+      },
+      "n": 153,
+      "origin": {
+        "据原件新编": 153
+      },
+      "split": {
+        "dev": 86,
+        "holdout": 67
+      },
+      "tags": {
+        "书目": 1,
+        "五官": 3,
+        "五岳": 1,
+        "五行": 3,
+        "五音": 1,
+        "体相": 3,
+        "刚柔": 1,
+        "口相": 2,
+        "图像史": 3,
+        "图式": 20,
+        "声相": 14,
+        "年序": 1,
+        "形相": 28,
+        "形神": 4,
+        "手形": 4,
+        "手相": 21,
+        "掌形": 1,
+        "掌纹": 8,
+        "方位": 2,
+        "时令": 2,
+        "星曜": 2,
+        "枕骨": 6,
+        "步态": 1,
+        "气色": 35,
+        "版本": 18,
+        "痣相": 15,
+        "目相": 6,
+        "眉相": 5,
+        "神态": 13,
+        "神色": 54,
+        "纹相": 2,
+        "耳相": 3,
+        "舌相": 2,
+        "行相": 1,
+        "足相": 2,
+        "辨伪": 1,
+        "面相": 39,
+        "须相": 1,
+        "额相": 1,
+        "骨相": 33,
+        "鼻相": 3
+      },
+      "task": {
+        "interpretation": 131,
+        "plate": 22
+      },
+      "units": 138
+    },
+    "observer": {
+      "family": {
+        "Cambridge Darwin 在线表情调查": 11
+      },
+      "files": {
+        "answers.jsonl": "9a4b890d4f4fb308430528d3df5bc266ef5ca86b681a1f13378fefd5df252d29",
+        "baseline.py": "4f916e2007b1e76e051f803c5c250f171c5d991fc09e322145ac425a40e0d1f8",
+        "evidence.jsonl": "ced4be0ebd33a6504dbaeddb23a5787e84b6f33cef7b4e7e5dba7458da495f9d",
+        "instructions.md": "1e90f0c3beae879789edd118de2b5e6ac910281fbfa87d0b16dc3643feee9be7",
+        "items.jsonl": "9bb52961db37094dd86f2ae7a70b7cee9f8e3089d3027dbd228e1a4cfadf7c1d",
+        "score.py": "7a252cae4434624b91a3d8fcd469a87de7b15131cc43964f9fa2fe3070587fc8"
+      },
+      "level": {
+        "公开逐图频数": 11
+      },
+      "n": 11,
+      "origin": {
+        "据原调查新编": 11
+      },
+      "split": {
+        "holdout": 11
+      },
+      "tags": {
+        "神态": 11,
+        "神色": 11,
+        "面相": 11
+      },
+      "task": {
+        "observer_choice": 11
+      },
+      "units": 1
+    },
+    "restoration": {
+      "family": {
+        "Indagine 伦敦 1651": 32,
+        "手塚貞彦 松田文书堂 1883": 34
+      },
+      "files": {
+        "answers.jsonl": "e0423c2b5a8346b1c3c35a682b606df4efb8ef95d56cc3bbbbbf2034b0444d2d",
+        "baseline.py": "1e333fa837a9431e215c34c0bbae87937001539a60a2790a9f9f277c4cbc773f",
+        "evidence.jsonl": "fbf77e4bcfce58925492b7df39f106668159f465717284b64520386d3a49e4ae",
+        "instructions.md": "af6bca3d90c80da028e05919fa2cc9e794e67eaf52825242a1af87c0f5364e6b",
+        "items.jsonl": "2757193979d6e2504519677540bbeca1a256be7812fb4ee5748800b84c008f63",
+        "score.py": "8a3e4aa0ecc85c79283c964bf59d659d7c8b8d9e67c72884fe10d4ff72dc7495"
+      },
+      "level": {
+        "密集墨线": 30,
+        "稀疏墨线": 36
+      },
+      "n": 66,
+      "origin": {
+        "据原件遮挡新编": 66
+      },
+      "split": {
+        "dev": 32,
+        "holdout": 34
+      },
+      "tags": {
+        "手相": 66,
+        "掌纹": 66,
+        "版刻": 66
+      },
+      "task": {
+        "ink_recovery": 66
+      },
+      "units": 27
+    }
+  },
+  "version": "0.6.0"
+}

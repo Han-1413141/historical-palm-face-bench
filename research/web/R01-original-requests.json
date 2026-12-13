@@ -1,0 +1,157 @@
+[
+  {
+    "file": "nj4c7esb.json",
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works/nj4c7esb?include=images,identifiers,items,production,contributors",
+    "when": "2026-12-12T22:25:00.320144+08:00"
+  },
+  {
+    "file": "n3a7848p.json",
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works/n3a7848p?include=images,identifiers,items,production,contributors",
+    "when": "2026-12-12T22:25:00.625125+08:00"
+  },
+  {
+    "file": "cm_麻衣相法.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%E9%BA%BB%E8%A1%A3%E7%9B%B8%E6%B3%95&srnamespace=6&srlimit=50&format=json",
+    "when": "2026-12-12T22:25:00.631830+08:00"
+  },
+  {
+    "file": "cm_神相全編.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8&srnamespace=6&srlimit=50&format=json",
+    "when": "2026-12-12T22:25:00.832400+08:00"
+  },
+  {
+    "file": "well_Chinese physiognomy.json",
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works?include=images,identifiers,items,production,contributors&query=Chinese%20physiognomy&pageSize=100",
+    "when": "2026-12-12T22:25:01.013300+08:00"
+  },
+  {
+    "file": "cm_相理衡真.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%E7%9B%B8%E7%90%86%E8%A1%A1%E7%9C%9F&srnamespace=6&srlimit=50&format=json",
+    "when": "2026-12-12T22:25:01.481978+08:00"
+  },
+  {
+    "file": "ndl_神相全編.xml",
+    "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E7%A5%9E%E7%9B%B8%E5%85%A8%E7%B7%A8&cnt=100&dpid=iss-ndl-dl",
+    "when": "2026-12-12T22:25:01.768341+08:00"
+  },
+  {
+    "file": "cm_人相編.json",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%E4%BA%BA%E7%9B%B8%E7%B7%A8&srnamespace=6&srlimit=50&format=json",
+    "when": "2026-12-12T22:25:01.797085+08:00"
+  },
+  {
+    "file": "well_palmistry.json",
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works?include=images,identifiers,items,production,contributors&query=palmistry&pageSize=100",
+    "when": "2026-12-12T22:25:03.032663+08:00"
+  },
+  {
+    "file": "well_chiromancy.json",
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works?include=images,identifiers,items,production,contributors&query=chiromancy&pageSize=100",
+    "when": "2026-12-12T22:25:03.317797+08:00"
+  },
+  {
+    "file": "b19287203.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b19287203",
+    "when": "2026-12-12T22:26:05.010964+08:00"
+  },
+  {
+    "file": "b10108634.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b10108634",
+    "when": "2026-12-12T22:26:05.064416+08:00"
+  },
+  {
+    "file": "b12200815.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b12200815",
+    "when": "2026-12-12T22:26:05.458351+08:00"
+  },
+  {
+    "file": "b3034167x.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b3034167x",
+    "when": "2026-12-12T22:26:05.508288+08:00"
+  },
+  {
+    "file": "b12823260.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b12823260",
+    "when": "2026-12-12T22:26:08.015207+08:00"
+  },
+  {
+    "file": "b2806155x.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b2806155x",
+    "when": "2026-12-12T22:26:08.549744+08:00"
+  },
+  {
+    "file": "b10777106.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b10777106",
+    "when": "2026-12-12T22:26:08.952431+08:00"
+  },
+  {
+    "file": "b28125721.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b28125721",
+    "when": "2026-12-12T22:26:09.124490+08:00"
+  },
+  {
+    "file": "b29314367.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b29314367",
+    "when": "2026-12-12T22:26:10.138705+08:00"
+  },
+  {
+    "file": "b19111563.json",
+    "url": "https://iiif.wellcomecollection.org/presentation/v2/b19111563",
+    "when": "2026-12-12T22:26:10.397729+08:00"
+  },
+  {
+    "file": "L0068571.json",
+    "url": "https://iiif.wellcomecollection.org/image/L0068571/info.json",
+    "when": "2026-12-12T22:26:10.790863+08:00"
+  },
+  {
+    "file": "L0068573.json",
+    "url": "https://iiif.wellcomecollection.org/image/L0068573/info.json",
+    "when": "2026-12-12T22:26:10.880909+08:00"
+  },
+  {
+    "file": "n911240.json",
+    "url": "https://dl.ndl.go.jp/api/iiif/911240/manifest.json",
+    "when": "2026-12-12T22:26:15.619969+08:00"
+  },
+  {
+    "file": "n760696.json",
+    "url": "https://dl.ndl.go.jp/api/iiif/760696/manifest.json",
+    "when": "2026-12-12T22:26:15.731725+08:00"
+  },
+  {
+    "file": "L0068571.jpg",
+    "url": "https://iiif.wellcomecollection.org/image/L0068571/full/full/0/default.jpg",
+    "when": "2026-12-12T22:26:20.791341+08:00"
+  },
+  {
+    "file": "L0068573.jpg",
+    "url": "https://iiif.wellcomecollection.org/image/L0068573/full/full/0/default.jpg",
+    "when": "2026-12-12T22:26:21.704657+08:00"
+  },
+  {
+    "file": "border1.html",
+    "url": "https://iapsop.com/",
+    "when": "2026-12-12T22:26:33.097468+08:00"
+  },
+  {
+    "file": "border0.html",
+    "url": "https://iapsop.com/archive/materials/borderland/",
+    "when": "2026-12-12T22:26:33.157704+08:00"
+  },
+  {
+    "file": "border2.json",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28borderland%29+AND+year%3A%5B1893+TO+1897%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=100&output=json",
+    "when": "2026-12-12T22:26:34.864144+08:00"
+  },
+  {
+    "file": "allbl.json",
+    "url": "https://archive.org/advancedsearch.php?q=identifier%3A%28McGillLibrary-rbsc_borderland%2A%29&fl%5B%5D=identifier&rows=100&output=json",
+    "when": "2026-12-12T22:29:30.535692+08:00"
+  },
+  {
+    "file": "mcgill.html",
+    "url": "https://www.library.mcgill.ca/hostedjournals/borderland.html",
+    "when": "2026-12-12T22:29:32.220905+08:00"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "bench.py",
+    "issue",
+    "knowledge",
+    "v06_k_main",
+    "--seed",
+    "20261212",
+    "--control",
+    "observed",
+    "--id-seed",
+    "20261212",
+    "--choices-seed",
+    "20261212",
+    "--rotate",
+    "0"
+  ],
+  "created": "2026-12-13T13:39:31.768425+08:00",
+  "sha256": "2a7a89b87894a6f659a66e080a97f4f79202fab3bcea28607236c378220ea464"
+}

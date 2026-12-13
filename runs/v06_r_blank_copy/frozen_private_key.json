@@ -1,0 +1,5660 @@
+{
+  "blind_files": {
+    "instructions.md": "af6bca3d90c80da028e05919fa2cc9e794e67eaf52825242a1af87c0f5364e6b",
+    "questions.jsonl": "ef70288c25bf38a952846fe41940af2d0b5ffc00e267213f7c6eb745e968ec29"
+  },
+  "choices_seed": 20261212,
+  "control": "blank",
+  "id_seed": 20261212,
+  "index": {
+    "R-05025f5d9acc9b4d8a95edeb": {
+      "item": "R21405",
+      "key": {
+        "answer": [
+          "7-11,27-30",
+          "7-11,27-30",
+          "7-11,27-30",
+          "8-12,28-31",
+          "9-12,28-31",
+          "9-13,29-32",
+          "10-14,29-33",
+          "10-15,30-34"
+        ],
+        "id": "R21405",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1405",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21405",
+        "image_hashes": {
+          "JP1405.png": "88dfd4db20f9f8549428d1a3033f9bc0ddc5eee289d2a6d2292dc2416c1c04c0"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "4e3d7992cfa1cc1dd8bf8e35d2726be1ad7c4fc1692e5805aa2a83667d043db0",
+          "box": [
+            2722,
+            1265,
+            2814,
+            1327
+          ],
+          "center": [
+            692,
+            324
+          ],
+          "ink": 74,
+          "instance": 5,
+          "pdf_or_scan": 14,
+          "plate": "JP1405",
+          "source_render_sha256": "5c26505f7e26cc5aa3cb05f51a49c8f54358293ac9643cecafc7b0cad225f187",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 14 帧，标注图 5，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_14.jpg"
+          },
+          {
+            "locator": "canvas 14（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "7-11,27-30",
+          "7-11,27-30",
+          "7-11,27-30",
+          "8-12,28-31",
+          "9-12,28-31",
+          "9-13,29-32",
+          "10-14,29-33",
+          "10-15,30-34"
+        ],
+        "unit": "NDL-14"
+      }
+    },
+    "R-0585e5154f6a31926785e943": {
+      "item": "R21303",
+      "key": {
+        "answer": [
+          "2-5,29-38",
+          "2-6,29-32,35-39",
+          "2-6,29-32,36-41",
+          "3-7,29-32,37-42",
+          "3-7,29-32,38-43",
+          "3-7,29-32,39-44",
+          "4-7,29-31,40-46",
+          "4-8,29-31,40-47"
+        ],
+        "id": "R21303",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1303",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21303",
+        "image_hashes": {
+          "JP1303.png": "5b88bf1a8538d1d47800866f76060e3781c9b4464f61de565ee0689648413117"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "3ac99501340cf2264283cbba24480f3b0958b2061b4f98e26b3ac82d0229e773",
+          "box": [
+            754,
+            1269,
+            846,
+            1331
+          ],
+          "center": [
+            200,
+            325
+          ],
+          "ink": 118,
+          "instance": 3,
+          "pdf_or_scan": 13,
+          "plate": "JP1303",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 3，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "2-5,29-38",
+          "2-6,29-32,35-39",
+          "2-6,29-32,36-41",
+          "3-7,29-32,37-42",
+          "3-7,29-32,38-43",
+          "3-7,29-32,39-44",
+          "4-7,29-31,40-46",
+          "4-8,29-31,40-47"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-0b76f08703a12dd17982d31d": {
+      "item": "R21101",
+      "key": {
+        "answer": [
+          "24-28,44-47",
+          "25-28,45-48",
+          "25-28,45-48",
+          "25-29,45-48",
+          "26-29,46-49",
+          "26-29,46-49",
+          "26-30,46-49",
+          "27-30,46-49"
+        ],
+        "id": "R21101",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1101",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21101",
+        "image_hashes": {
+          "JP1101.png": "197bf6f6cd3f3b13e60f337e3116825fb1f9d2589f6b6ef616728cddcd9e2ecc"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "033146ec4470b38ccce96b179df744e313201a9beaaaec80abf9faec7bb9bc29",
+          "box": [
+            234,
+            1273,
+            326,
+            1335
+          ],
+          "center": [
+            70,
+            326
+          ],
+          "ink": 67,
+          "instance": 1,
+          "pdf_or_scan": 11,
+          "plate": "JP1101",
+          "source_render_sha256": "c9403861b5cbb7beb2afba4566597edfa8f184cb3a8850b7d33c99801c400ca8",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 11 帧，标注图 1，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_11.jpg"
+          },
+          {
+            "locator": "canvas 11（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "24-28,44-47",
+          "25-28,45-48",
+          "25-28,45-48",
+          "25-29,45-48",
+          "26-29,46-49",
+          "26-29,46-49",
+          "26-30,46-49",
+          "27-30,46-49"
+        ],
+        "unit": "NDL-11"
+      }
+    },
+    "R-14f114e49d5b73b9441b0813": {
+      "item": "R21207",
+      "key": {
+        "answer": [
+          "33-37",
+          "33-37",
+          "33-37",
+          "33-37",
+          "33-37",
+          "34-37",
+          "34-38",
+          "34-38,56"
+        ],
+        "id": "R21207",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1207",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21207",
+        "image_hashes": {
+          "JP1207.png": "9f6af43387fdd27b9582420ff1c11bc5dad01bb202314d60b0597fba457395a2"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "e144cf9e48c2b0ac35ffd1af1aa57ff5056b3e13acabff02575be705c3b2007e",
+          "box": [
+            2770,
+            1257,
+            2862,
+            1319
+          ],
+          "center": [
+            704,
+            322
+          ],
+          "ink": 40,
+          "instance": 7,
+          "pdf_or_scan": 12,
+          "plate": "JP1207",
+          "source_render_sha256": "3c0a0b05c41463a8dd4ba82c2ecb6792f20c22135dac0979c706aab2dfe2dd41",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 12 帧，标注图 7，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_12.jpg"
+          },
+          {
+            "locator": "canvas 12（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "33-37",
+          "33-37",
+          "33-37",
+          "33-37",
+          "33-37",
+          "34-37",
+          "34-38",
+          "34-38,56"
+        ],
+        "unit": "NDL-12"
+      }
+    },
+    "R-161701732ec75db03eeeec8d": {
+      "item": "R1065",
+      "key": {
+        "answer": [
+          "6-18,44-46,55-56",
+          "5-16,43-44",
+          "3-14",
+          "3-11,39",
+          "1-9,23",
+          "1-7,23,38-41",
+          "1-6,39-43,52-56",
+          "1-4,53-54,56"
+        ],
+        "id": "R1065",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN065",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1065",
+        "image_hashes": {
+          "EN065.png": "996b604aab490439a4b671a9f187a18a40336ca7c61fc08cfdc9e29075229b57"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "a9e56d789cdb15c1676d60d5ca163c1a18f69b83c64508ee8a5285601b44b577",
+          "box": [
+            394,
+            740,
+            531,
+            831
+          ],
+          "center": [
+            132,
+            224
+          ],
+          "ink": 99,
+          "instance": 1,
+          "pdf_or_scan": 65,
+          "plate": "EN065",
+          "source_render_sha256": "22f5f09d1c5c47af476f8e12fd01a2f6c4cd2c95aa853928df7f018dd28217cf",
+          "threshold": 104,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 65 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 65,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 64，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "6-18,44-46,55-56",
+          "5-16,43-44",
+          "3-14",
+          "3-11,39",
+          "1-9,23",
+          "1-7,23,38-41",
+          "1-6,39-43,52-56",
+          "1-4,53-54,56"
+        ],
+        "unit": "IND-32"
+      }
+    },
+    "R-1bee46ff312860dbdd8ed7f3": {
+      "item": "R21203",
+      "key": {
+        "answer": [
+          "3-6,22-43",
+          "3-6,26-46",
+          "3-6,25-30,34-47",
+          "3-7,24-29,34-39,41-48",
+          "3-7,23-28,35-39,43-48",
+          "3-6,22-27,36-40,45-47",
+          "4-6,21-26,37-41",
+          "5,20-25,38-42"
+        ],
+        "id": "R21203",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1203",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21203",
+        "image_hashes": {
+          "JP1203.png": "952ad9d33d761d6ed3d257192182bf249c9bcaf08ecdf5da675d730681d21fb1"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "0736e2c31736c9195399d1c38804eb53887fd6ed21170517c8969a44a0af9068",
+          "box": [
+            997,
+            1274,
+            1059,
+            1366
+          ],
+          "center": [
+            257,
+            330
+          ],
+          "ink": 166,
+          "instance": 3,
+          "pdf_or_scan": 12,
+          "plate": "JP1203",
+          "source_render_sha256": "3c0a0b05c41463a8dd4ba82c2ecb6792f20c22135dac0979c706aab2dfe2dd41",
+          "threshold": 184,
+          "transpose": true,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 12 帧，标注图 3，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_12.jpg"
+          },
+          {
+            "locator": "canvas 12（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "3-6,22-43",
+          "3-6,26-46",
+          "3-6,25-30,34-47",
+          "3-7,24-29,34-39,41-48",
+          "3-7,23-28,35-39,43-48",
+          "3-6,22-27,36-40,45-47",
+          "4-6,21-26,37-41",
+          "5,20-25,38-42"
+        ],
+        "unit": "NDL-12"
+      }
+    },
+    "R-1c9bcba2930a6d2c4ea8b6bf": {
+      "item": "R1082",
+      "key": {
+        "answer": [
+          "14-17,21-34,38-42,44-56",
+          "13-17,20-28,31-33,40-42,44-56",
+          "13-16,19-25,30-33,42-55",
+          "12-16,19-22,30-33,41-52",
+          "11-15,29-33,40-52",
+          "11-14,29-33,38-50",
+          "10-14,29-32,37-45",
+          "10-13,29-31,35-43"
+        ],
+        "id": "R1082",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN082",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1082",
+        "image_hashes": {
+          "EN082.png": "10b3aebb9a04e0677f738ec644af54f7612322dbd61efe1462679350d7ff7ef9"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "a7ab9f3daca567587db880f7b993f4e6d358d4b45fcbfce8dc4d9d2141fe8872",
+          "box": [
+            247,
+            533,
+            384,
+            624
+          ],
+          "center": [
+            90,
+            165
+          ],
+          "ink": 202,
+          "instance": 1,
+          "pdf_or_scan": 82,
+          "plate": "EN082",
+          "source_render_sha256": "21c4f3301bcdcd866a5a4eb0ac453bd9346513d18ea131ca2aaa8bee5e6a8349",
+          "threshold": 102,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 82 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 82,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 81，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "14-17,21-34,38-42,44-56",
+          "13-17,20-28,31-33,40-42,44-56",
+          "13-16,19-25,30-33,42-55",
+          "12-16,19-22,30-33,41-52",
+          "11-15,29-33,40-52",
+          "11-14,29-33,38-50",
+          "10-14,29-32,37-45",
+          "10-13,29-31,35-43"
+        ],
+        "unit": "IND-41"
+      }
+    },
+    "R-1def30902bf1953e25c50513": {
+      "item": "R21103",
+      "key": {
+        "answer": [
+          "2-6,19-25",
+          "3-7,20-25",
+          "3-7,21-26",
+          "4-8,22-26",
+          "5-9,23-28",
+          "5-10,23-29",
+          "6-10,24-30",
+          "6-11,25-31"
+        ],
+        "id": "R21103",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1103",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21103",
+        "image_hashes": {
+          "JP1103.png": "96c6314196c2460bd78d3ff0d0ea0d35d9c90af857f0b7f3f64a01f31269edb9"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "d4735bb0187ab2739d004536d7aa7d84da9055b587aa3a73956a8f8bce5dfa22",
+          "box": [
+            730,
+            1281,
+            822,
+            1343
+          ],
+          "center": [
+            194,
+            328
+          ],
+          "ink": 93,
+          "instance": 3,
+          "pdf_or_scan": 11,
+          "plate": "JP1103",
+          "source_render_sha256": "c9403861b5cbb7beb2afba4566597edfa8f184cb3a8850b7d33c99801c400ca8",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 11 帧，标注图 3，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_11.jpg"
+          },
+          {
+            "locator": "canvas 11（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "2-6,19-25",
+          "3-7,20-25",
+          "3-7,21-26",
+          "4-8,22-26",
+          "5-9,23-28",
+          "5-10,23-29",
+          "6-10,24-30",
+          "6-11,25-31"
+        ],
+        "unit": "NDL-11"
+      }
+    },
+    "R-2811c234099ccab640c0f091": {
+      "item": "R1083",
+      "key": {
+        "answer": [
+          "13-16,31-36,54-56",
+          "13-16,30-34,54-56",
+          "13-15,28-32,54-56",
+          "12-15,26-31,53-56",
+          "12-14,25-31,35-37,50-56",
+          "11-13,24-26,30-31,34-37,48-56",
+          "11-13,23-25,29-31,34-36,43,45-54",
+          "10-13,29-36,42-53"
+        ],
+        "id": "R1083",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN083",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1083",
+        "image_hashes": {
+          "EN083.png": "28430cac9f85f42079e43b2929ce8b03397d06b36701e3420dbf2de977e676d2"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "3b847728e7961c2b32dee57dae6a96585278560f54bca90c53acbe5c8cf62eba",
+          "box": [
+            377,
+            494,
+            513,
+            586
+          ],
+          "center": [
+            127,
+            154
+          ],
+          "ink": 138,
+          "instance": 1,
+          "pdf_or_scan": 83,
+          "plate": "EN083",
+          "source_render_sha256": "5beb33822c1f5a9086c335fba6ac619cc0ca6433b519cbb6153fc933ea0a2921",
+          "threshold": 102,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 83 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 83,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 82，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "13-16,31-36,54-56",
+          "13-16,30-34,54-56",
+          "13-15,28-32,54-56",
+          "12-15,26-31,53-56",
+          "12-14,25-31,35-37,50-56",
+          "11-13,24-26,30-31,34-37,48-56",
+          "11-13,23-25,29-31,34-36,43,45-54",
+          "10-13,29-36,42-53"
+        ],
+        "unit": "IND-41"
+      }
+    },
+    "R-28fce173e484edef3014725e": {
+      "item": "R1109",
+      "key": {
+        "answer": [
+          "35-40",
+          "35-40",
+          "36-41",
+          "36-41",
+          "36-41",
+          "36-41",
+          "37-41",
+          "37-41"
+        ],
+        "id": "R1109",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN109",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1109",
+        "image_hashes": {
+          "EN109.png": "e1c5078cf35842ce8404134236341234968b9fa65b109d0a860d98df5c608bc7"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "4d011029976a87315262bda7a7ee632f6c9ac5856aeecd2c57c7346fa4c19ecb",
+          "box": [
+            419,
+            572,
+            555,
+            663
+          ],
+          "center": [
+            139,
+            176
+          ],
+          "ink": 46,
+          "instance": 1,
+          "pdf_or_scan": 109,
+          "plate": "EN109",
+          "source_render_sha256": "3191630234c35edc3f161852476e924e0a7ebab90c2883061401c81426442c55",
+          "threshold": 95,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 109 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 109,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 108，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "35-40",
+          "35-40",
+          "36-41",
+          "36-41",
+          "36-41",
+          "36-41",
+          "37-41",
+          "37-41"
+        ],
+        "unit": "IND-54"
+      }
+    },
+    "R-30ed979b61e54aca8b43bd57": {
+      "item": "R1119",
+      "key": {
+        "answer": [
+          "1,20-23",
+          "19-22",
+          "19-21",
+          "17-20",
+          "17-19",
+          "16-18,55-56",
+          "15-17,54-56",
+          "15-17,52-56"
+        ],
+        "id": "R1119",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN119",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1119",
+        "image_hashes": {
+          "EN119.png": "ad1e0fbe94bf8771f9ad650754d16ea83d83d242927d22f9c31c739d81ae97c7"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "3fbfa8c4b1d6c7ae521d2468dd85c6a5582d1510a13741b907baceaed2f8f89c",
+          "box": [
+            377,
+            628,
+            513,
+            719
+          ],
+          "center": [
+            127,
+            192
+          ],
+          "ink": 38,
+          "instance": 1,
+          "pdf_or_scan": 119,
+          "plate": "EN119",
+          "source_render_sha256": "192503371772a8661ffbfd87205918a83a533ecd56b980b8c6b95bda7222ac7f",
+          "threshold": 86,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 119 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 119,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 118，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1,20-23",
+          "19-22",
+          "19-21",
+          "17-20",
+          "17-19",
+          "16-18,55-56",
+          "15-17,54-56",
+          "15-17,52-56"
+        ],
+        "unit": "IND-59"
+      }
+    },
+    "R-30fe81ebdf325585437d5027": {
+      "item": "R1080",
+      "key": {
+        "answer": [
+          "21-37",
+          "19-35",
+          "18-31",
+          "17-29",
+          "14-28",
+          "13-26",
+          "13-24",
+          "12-23"
+        ],
+        "id": "R1080",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN080",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1080",
+        "image_hashes": {
+          "EN080.png": "8f965fa54b8c63d0dd154774ad5aa27b378cb1b68a83608f02872c214ade3d17"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "96d4a050e7059b4205e34c63f4b15a41135501b2bceae0aa09a179c2a1c90739",
+          "box": [
+            191,
+            600,
+            328,
+            691
+          ],
+          "center": [
+            74,
+            184
+          ],
+          "ink": 114,
+          "instance": 1,
+          "pdf_or_scan": 80,
+          "plate": "EN080",
+          "source_render_sha256": "ed4850facf01c32ef2dfbdd401c74270b3f2ca8e155a3890496939a81a6e4fed",
+          "threshold": 101,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 80 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 80,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 79，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "21-37",
+          "19-35",
+          "18-31",
+          "17-29",
+          "14-28",
+          "13-26",
+          "13-24",
+          "12-23"
+        ],
+        "unit": "IND-40"
+      }
+    },
+    "R-31ca625cc9c37e1b86147165": {
+      "item": "R1123",
+      "key": {
+        "answer": [
+          "16-20,26-31,42-44,47-49,55-56",
+          "17-20,26-30,41-45,47-49,55-56",
+          "18-21,25-29,41-48,55-56",
+          "18-22,25-28,40-42,44-48,55-56",
+          "19-28,39-41,44-47,55-56",
+          "20-27,38-40,44-47,55-56",
+          "21-26,37-40,43-47,55-56",
+          "22-26,36-39,42-48,51-56"
+        ],
+        "id": "R1123",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN123",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1123",
+        "image_hashes": {
+          "EN123.png": "6eeb39d23eeeb3e3081f6611cc292a378c54a2e8abdc443534d72ca4dd343c62"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "7196bb864771d0bd246f992db11d7e36dd4713ca479a257de2d45c93f289daa1",
+          "box": [
+            417,
+            608,
+            508,
+            745
+          ],
+          "center": [
+            132,
+            193
+          ],
+          "ink": 151,
+          "instance": 1,
+          "pdf_or_scan": 123,
+          "plate": "EN123",
+          "source_render_sha256": "27a8a330b9fdfa7de8ab2adb1c5a035d21b01726e2a0942fe6f3a820e5aee0a1",
+          "threshold": 90,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 123 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 123,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 122，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "16-20,26-31,42-44,47-49,55-56",
+          "17-20,26-30,41-45,47-49,55-56",
+          "18-21,25-29,41-48,55-56",
+          "18-22,25-28,40-42,44-48,55-56",
+          "19-28,39-41,44-47,55-56",
+          "20-27,38-40,44-47,55-56",
+          "21-26,37-40,43-47,55-56",
+          "22-26,36-39,42-48,51-56"
+        ],
+        "unit": "IND-61"
+      }
+    },
+    "R-3204f9bb441da1e745bb4df3": {
+      "item": "R1034",
+      "key": {
+        "answer": [
+          "2-5,10-11,18-21,51-54",
+          "1-4,9-11,17-20,50-53",
+          "1-3,8-10,16-19,48-51",
+          "1-2,7-9,15-18,47-50",
+          "1,6-8,14-17,46-49",
+          "5-7,13-17,44-47",
+          "4-6,12-16,43-46",
+          "3-5,12-15,42-45"
+        ],
+        "id": "R1034",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN034",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1034",
+        "image_hashes": {
+          "EN034.png": "4649af50ca2c65fc5ec455413dde65aa47ae17bf23477d4965eccfeebb86675d"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "3385bc5241534d1ed705c33e0a047aa38ec5eff726d9223ef19a8cb7812ef5e9",
+          "box": [
+            237,
+            572,
+            373,
+            663
+          ],
+          "center": [
+            87,
+            176
+          ],
+          "ink": 103,
+          "instance": 1,
+          "pdf_or_scan": 34,
+          "plate": "EN034",
+          "source_render_sha256": "0a341cbb67e25b18ef6f82b358a67ee0ada622fc5d1adbea71eb8a68f0abc403",
+          "threshold": 99,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 34 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 34,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 33，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "2-5,10-11,18-21,51-54",
+          "1-4,9-11,17-20,50-53",
+          "1-3,8-10,16-19,48-51",
+          "1-2,7-9,15-18,47-50",
+          "1,6-8,14-17,46-49",
+          "5-7,13-17,44-47",
+          "4-6,12-16,43-46",
+          "3-5,12-15,42-45"
+        ],
+        "unit": "IND-17"
+      }
+    },
+    "R-334abab0676077d2692629e8": {
+      "item": "R1072",
+      "key": {
+        "answer": [
+          "26-28,32-36",
+          "25-29,32-35",
+          "25-34,50",
+          "24-26,29-34,49-50",
+          "24-26,30-33",
+          "23-26,30-33",
+          "23-25,30-34",
+          "22-25,30-35"
+        ],
+        "id": "R1072",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN072",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1072",
+        "image_hashes": {
+          "EN072.png": "4b65b2ab629eb0c2b8d696e55ceb9b03746cc95234d27f3e20a65e5bcc45fab1"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "762fc9bc23dc3682f40a10a8a9fa64a033478cd57e7d151729e5442d1cc7967e",
+          "box": [
+            235,
+            461,
+            326,
+            598
+          ],
+          "center": [
+            80,
+            151
+          ],
+          "ink": 72,
+          "instance": 1,
+          "pdf_or_scan": 72,
+          "plate": "EN072",
+          "source_render_sha256": "31d71523c201844503a127e87a9f2be4ede0a299e3dd883f062c10d0abfb48ea",
+          "threshold": 99,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 72 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 72,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 71，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "26-28,32-36",
+          "25-29,32-35",
+          "25-34,50",
+          "24-26,29-34,49-50",
+          "24-26,30-33",
+          "23-26,30-33",
+          "23-25,30-34",
+          "22-25,30-35"
+        ],
+        "unit": "IND-36"
+      }
+    },
+    "R-367a64f84d9681dd8a62594d": {
+      "item": "R21104",
+      "key": {
+        "answer": [
+          "20-24,37-44,56",
+          "21-24,43",
+          "21-25,42-44",
+          "21-25,41-45",
+          "22-25,42-47,56",
+          "22-25,42-56",
+          "22-25,43-56",
+          "22-26,44-56"
+        ],
+        "id": "R21104",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1104",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21104",
+        "image_hashes": {
+          "JP1104.png": "320046ef8cab191a927727e0f8525532c0ed082c41639e528227f27055fe3084"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "d1c29c9b775a9f9820d613bcf8b98a318b64de7ed52da61ddd1c36dacd5b93b1",
+          "box": [
+            1010,
+            1285,
+            1102,
+            1347
+          ],
+          "center": [
+            264,
+            329
+          ],
+          "ink": 103,
+          "instance": 4,
+          "pdf_or_scan": 11,
+          "plate": "JP1104",
+          "source_render_sha256": "c9403861b5cbb7beb2afba4566597edfa8f184cb3a8850b7d33c99801c400ca8",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 11 帧，标注图 4，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_11.jpg"
+          },
+          {
+            "locator": "canvas 11（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "20-24,37-44,56",
+          "21-24,43",
+          "21-25,42-44",
+          "21-25,41-45",
+          "22-25,42-47,56",
+          "22-25,42-56",
+          "22-25,43-56",
+          "22-26,44-56"
+        ],
+        "unit": "NDL-11"
+      }
+    },
+    "R-390b341cf95ebf309962626e": {
+      "item": "R1062",
+      "key": {
+        "answer": [
+          "20-24",
+          "19-23",
+          "18-22",
+          "18-22",
+          "18-21",
+          "17-21",
+          "16-20",
+          "16-20"
+        ],
+        "id": "R1062",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN062",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1062",
+        "image_hashes": {
+          "EN062.png": "de820031de161bc25591a48b8be5a2cefa0cb4b9a8e51187f783f21fda184253"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "48dd45f931715d157bcfb4d366bdfc3b29a0055239a203db308354ec04556733",
+          "box": [
+            217,
+            615,
+            308,
+            752
+          ],
+          "center": [
+            75,
+            195
+          ],
+          "ink": 39,
+          "instance": 1,
+          "pdf_or_scan": 62,
+          "plate": "EN062",
+          "source_render_sha256": "2f5a6481afd2a52128b36a8bfc70c2df39a1046f49b5268f449f0f85d8436b0d",
+          "threshold": 99,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 62 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 62,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 61，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "20-24",
+          "19-23",
+          "18-22",
+          "18-22",
+          "18-21",
+          "17-21",
+          "16-20",
+          "16-20"
+        ],
+        "unit": "IND-31"
+      }
+    },
+    "R-3ccaff3b94e24a68e7a02a50": {
+      "item": "R1073",
+      "key": {
+        "answer": [
+          "4-7,9-13,16,30-32,39-40",
+          "3-6,10-14,30-32,38-40",
+          "2-5,12-16,30-32,38-39",
+          "2-5,13-17,29-31,37-39",
+          "1-4,14-18,29-31,37-39",
+          "1-4,15-20,29-31,37-39",
+          "1-3,16-21,29-31,37-38",
+          "1-2,15-22,29-30,36-38"
+        ],
+        "id": "R1073",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN073",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1073",
+        "image_hashes": {
+          "EN073.png": "0fdef0c0fb3158fa9a959f954ccebd374d86d471977afa79e2be10b445788c48"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "8828f252e700a27afaa77f20e7995d2cbf90bd66b76e8619519eaacbd153ed8d",
+          "box": [
+            498,
+            486,
+            589,
+            622
+          ],
+          "center": [
+            155,
+            158
+          ],
+          "ink": 119,
+          "instance": 1,
+          "pdf_or_scan": 73,
+          "plate": "EN073",
+          "source_render_sha256": "f1e6fa5a4df7ce34181008d6d31ee4bfb052cffd8a63ffea28d152d934d064d6",
+          "threshold": 102,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 73 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 73,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 72，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "4-7,9-13,16,30-32,39-40",
+          "3-6,10-14,30-32,38-40",
+          "2-5,12-16,30-32,38-39",
+          "2-5,13-17,29-31,37-39",
+          "1-4,14-18,29-31,37-39",
+          "1-4,15-20,29-31,37-39",
+          "1-3,16-21,29-31,37-38",
+          "1-2,15-22,29-30,36-38"
+        ],
+        "unit": "IND-36"
+      }
+    },
+    "R-45f6b66f06c9e7966a3ed31e": {
+      "item": "R1075",
+      "key": {
+        "answer": [
+          "14-17,21-23,42-45,48-49",
+          "14-17,21-23,42-45,47-49",
+          "15-17,21-23,42-45,47-49",
+          "15-17,21-23,42-44,47-49",
+          "15-17,22-23,41-44,47-49",
+          "15-18,22-23,41-44,47-48",
+          "15-18,22-24,40-44,47-48",
+          "15-18,22-24,40-43,46-48"
+        ],
+        "id": "R1075",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN075",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1075",
+        "image_hashes": {
+          "EN075.png": "b2bf1149403e99c7b87ea56799d3fb26b56797841af84c32745c9078bad311d1"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "828489a6068e3a2e17a62b893ed0a9ee6f393b7a60994bf25ecdf76edc758121",
+          "box": [
+            393,
+            587,
+            484,
+            724
+          ],
+          "center": [
+            125,
+            187
+          ],
+          "ink": 104,
+          "instance": 1,
+          "pdf_or_scan": 75,
+          "plate": "EN075",
+          "source_render_sha256": "8bf3c5e73c648893f5bd1e5501b2bc258555f3b8ee42925757f094fafdc0b801",
+          "threshold": 102,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 75 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 75,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 74，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "14-17,21-23,42-45,48-49",
+          "14-17,21-23,42-45,47-49",
+          "15-17,21-23,42-45,47-49",
+          "15-17,21-23,42-44,47-49",
+          "15-17,22-23,41-44,47-49",
+          "15-18,22-23,41-44,47-48",
+          "15-18,22-24,40-44,47-48",
+          "15-18,22-24,40-43,46-48"
+        ],
+        "unit": "IND-37"
+      }
+    },
+    "R-45fb44cc4cfbf1bf4cc5bfa0": {
+      "item": "R1070",
+      "key": {
+        "answer": [
+          "1-3,16-17,20-22,31-36,46-50",
+          "1-3,16-17,20-22,30-35,47-50",
+          "1-3,16-17,20-22,29-34,47-50",
+          "1-3,7,16-17,20-22,29-33,47-50",
+          "1-3,7-8,15-17,20-22,28-32,47-50",
+          "1-3,6-7,15-17,20-22,28-32,47-50",
+          "1-3,6-7,15-17,20-22,28-31,47-50",
+          "1-3,6-7,15-17,20-22,28-31,47-50"
+        ],
+        "id": "R1070",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN070",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1070",
+        "image_hashes": {
+          "EN070.png": "9eba48fff6b022e27dcbb24647177b7e7b8a4120716cae1ab3e5ca9983931358"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "f6d0550807593c8f02caf0d9002a449662743d4501efa6a4824b8d7e0fd9c1fc",
+          "box": [
+            284,
+            661,
+            375,
+            798
+          ],
+          "center": [
+            94,
+            208
+          ],
+          "ink": 151,
+          "instance": 1,
+          "pdf_or_scan": 70,
+          "plate": "EN070",
+          "source_render_sha256": "cf19d98cefa337cc2601cbe543c47a59786855488a531a324ec4f334b65cccdf",
+          "threshold": 100,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 70 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 70,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 69，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1-3,16-17,20-22,31-36,46-50",
+          "1-3,16-17,20-22,30-35,47-50",
+          "1-3,16-17,20-22,29-34,47-50",
+          "1-3,7,16-17,20-22,29-33,47-50",
+          "1-3,7-8,15-17,20-22,28-32,47-50",
+          "1-3,6-7,15-17,20-22,28-32,47-50",
+          "1-3,6-7,15-17,20-22,28-31,47-50",
+          "1-3,6-7,15-17,20-22,28-31,47-50"
+        ],
+        "unit": "IND-35"
+      }
+    },
+    "R-4adf9c29747fd871a39b432b": {
+      "item": "R21302",
+      "key": {
+        "answer": [
+          "8-12,23-26,51-56",
+          "9-12,23-26,56",
+          "9-13,23-26",
+          "10-13,23-26",
+          "10-14,23-27",
+          "11-14,23-27",
+          "11-15,23-27",
+          "11-16,24-27"
+        ],
+        "id": "R21302",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1302",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21302",
+        "image_hashes": {
+          "JP1302.png": "13c826e78ee73f8df4be591593831a6f7463e46b57c12ca35347d45b5221a161"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "78b87ce425d2ecc78a90836999cf6f6c7cd336663abaa64caf7849a910bc9c5c",
+          "box": [
+            506,
+            1265,
+            598,
+            1327
+          ],
+          "center": [
+            138,
+            324
+          ],
+          "ink": 80,
+          "instance": 2,
+          "pdf_or_scan": 13,
+          "plate": "JP1302",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 2，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "8-12,23-26,51-56",
+          "9-12,23-26,56",
+          "9-13,23-26",
+          "10-13,23-26",
+          "10-14,23-27",
+          "11-14,23-27",
+          "11-15,23-27",
+          "11-16,24-27"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-4f8efc3c4af7f316b46bf548": {
+      "item": "R1098",
+      "key": {
+        "answer": [
+          "23-27,43-45",
+          "22-27,42-45",
+          "21-26,42-44",
+          "20-25,41-44",
+          "19-24,41-43",
+          "18-23,40-43",
+          "18-21,40-42",
+          "17-21,39-42"
+        ],
+        "id": "R1098",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN098",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1098",
+        "image_hashes": {
+          "EN098.png": "595700b5b4383146ddcdc50d9a06cdd6d40f9e590a43dae877696dbc8c562dc4"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "9479217ab114cef5111e856e05f0964fb6340109b33df43649dfa0feff41b12c",
+          "box": [
+            238,
+            517,
+            329,
+            654
+          ],
+          "center": [
+            81,
+            167
+          ],
+          "ink": 72,
+          "instance": 1,
+          "pdf_or_scan": 98,
+          "plate": "EN098",
+          "source_render_sha256": "a7d519f52da7b2beeee91d3ccdaeb802065d83cfbf5526599ac6a91653f37ae2",
+          "threshold": 97,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 98 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 98,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 97，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "23-27,43-45",
+          "22-27,42-45",
+          "21-26,42-44",
+          "20-25,41-44",
+          "19-24,41-43",
+          "18-23,40-43",
+          "18-21,40-42",
+          "17-21,39-42"
+        ],
+        "unit": "IND-49"
+      }
+    },
+    "R-531611a4fd728d21d7038d7f": {
+      "item": "R21306",
+      "key": {
+        "answer": [
+          "24-28,39-43,56",
+          "24-28,39-43",
+          "24-28,39-44",
+          "24-28,40-44",
+          "25-28,40-45",
+          "25-28,41-45",
+          "25-28,42-46",
+          "25-29,42-47"
+        ],
+        "id": "R21306",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1306",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21306",
+        "image_hashes": {
+          "JP1306.png": "ea5455df746c66449ae1c5c2a01fc6feb07086d04949afa8c0f3a844390783db"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "4292035c82e5be256fc5aafc721d72bbb0576e01544bd00fa4f923891b27b378",
+          "box": [
+            1762,
+            1261,
+            1854,
+            1323
+          ],
+          "center": [
+            452,
+            323
+          ],
+          "ink": 81,
+          "instance": 6,
+          "pdf_or_scan": 13,
+          "plate": "JP1306",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 6，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "24-28,39-43,56",
+          "24-28,39-43",
+          "24-28,39-44",
+          "24-28,40-44",
+          "25-28,40-45",
+          "25-28,41-45",
+          "25-28,42-46",
+          "25-29,42-47"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-54df62a08f90b494ec2ee16f": {
+      "item": "R1044",
+      "key": {
+        "answer": [
+          "13-18,52-56",
+          "12-18,54-56",
+          "11-17",
+          "10-15",
+          "9-14,55-56",
+          "8-13,53-56",
+          "7-13,51-56",
+          "6-12,48-54"
+        ],
+        "id": "R1044",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN044",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1044",
+        "image_hashes": {
+          "EN044.png": "9f1b7278874536af6ba960d69e605bdeb828e758b9a5855491d81ad2c1389edb"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "54d09538e6da2eacf21103c5575984d48b0fd3ec69b365aa926a8c678d500c58",
+          "box": [
+            184,
+            540,
+            321,
+            631
+          ],
+          "center": [
+            72,
+            167
+          ],
+          "ink": 79,
+          "instance": 1,
+          "pdf_or_scan": 44,
+          "plate": "EN044",
+          "source_render_sha256": "577eb2fb25a00573f8e89f30a325d92b74035a8aeb2a371efbee657ced6b04f0",
+          "threshold": 99,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 44 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 44,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 43，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "13-18,52-56",
+          "12-18,54-56",
+          "11-17",
+          "10-15",
+          "9-14,55-56",
+          "8-13,53-56",
+          "7-13,51-56",
+          "6-12,48-54"
+        ],
+        "unit": "IND-22"
+      }
+    },
+    "R-5c7a1636a6e22c23dc3b7a01": {
+      "item": "R1121",
+      "key": {
+        "answer": [
+          "1,5-10,15-19,28-31,43,45-46",
+          "1-2,7-10,15-20,27-31,43-46",
+          "1-3,8-11,15-21,27-31,43-46",
+          "1-4,8-12,15-16,18-22,26-30,44-46",
+          "1-5,7-9,11-16,19-23,26-29,44",
+          "1-8,12-16,20-23,25-28",
+          "3-8,13-16,21-22,24-27",
+          "4-8,14-17,22,24-27"
+        ],
+        "id": "R1121",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN121",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1121",
+        "image_hashes": {
+          "EN121.png": "db963c895a111025ee0a41358c3c10652f7986072ca952712caf994849b0ac57"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "c4069c160e6ab868442e780ebeed6ad71f3ee6dd15564da574eed77de9912c17",
+          "box": [
+            377,
+            673,
+            513,
+            764
+          ],
+          "center": [
+            127,
+            205
+          ],
+          "ink": 162,
+          "instance": 1,
+          "pdf_or_scan": 121,
+          "plate": "EN121",
+          "source_render_sha256": "9e89d828e04b04adebe759385663727afdcdba95098abd4c99d1a42b24e1f90c",
+          "threshold": 90,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 121 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 121,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 120，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1,5-10,15-19,28-31,43,45-46",
+          "1-2,7-10,15-20,27-31,43-46",
+          "1-3,8-11,15-21,27-31,43-46",
+          "1-4,8-12,15-16,18-22,26-30,44-46",
+          "1-5,7-9,11-16,19-23,26-29,44",
+          "1-8,12-16,20-23,25-28",
+          "3-8,13-16,21-22,24-27",
+          "4-8,14-17,22,24-27"
+        ],
+        "unit": "IND-60"
+      }
+    },
+    "R-5dac1ebb4511b10dfe4da04c": {
+      "item": "R1043",
+      "key": {
+        "answer": [
+          "3-4,11-13,24-25,38-41",
+          "3-4,11-13,37-40",
+          "4,11-13,27-28,37-40",
+          "4-5,11-13,16,27-29,36-39",
+          "4-5,11-13,16-17,27-29,35-38",
+          "4-5,12-14,16,28-30,35-37",
+          "4-5,12-14,16-17,28-31,34-36",
+          "4-5,12-14,16-17,22-23,29-36"
+        ],
+        "id": "R1043",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN043",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1043",
+        "image_hashes": {
+          "EN043.png": "b9552ff3371ba5cb9e90e85b6d6004ce45e28d33e654e8fe788982c80800b391"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "8d47634f3a5d2208a424cb1ed071c981edbe594a4cb23246daf2fcf0c97a6d88",
+          "box": [
+            463,
+            451,
+            554,
+            587
+          ],
+          "center": [
+            145,
+            148
+          ],
+          "ink": 100,
+          "instance": 1,
+          "pdf_or_scan": 43,
+          "plate": "EN043",
+          "source_render_sha256": "0c77a027fc697c5476b84f8d72c6cc4129da85fe43919f37c291fb31fdde7239",
+          "threshold": 103,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 43 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 43,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 42，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "3-4,11-13,24-25,38-41",
+          "3-4,11-13,37-40",
+          "4,11-13,27-28,37-40",
+          "4-5,11-13,16,27-29,36-39",
+          "4-5,11-13,16-17,27-29,35-38",
+          "4-5,12-14,16,28-30,35-37",
+          "4-5,12-14,16-17,28-31,34-36",
+          "4-5,12-14,16-17,22-23,29-36"
+        ],
+        "unit": "IND-21"
+      }
+    },
+    "R-5e4d525342fcf4420e5edb1a": {
+      "item": "R21308",
+      "key": {
+        "answer": [
+          "14-17,24-31,37-43,49-51,55-56",
+          "15-17,25-42,48-51,54-56",
+          "14-18,26-40,48-51,53-56",
+          "14-18,28-38,49-56",
+          "5-7,14-17,31-36,49-50,52-55",
+          "4-7,14-17,40-43,52-55",
+          "4-7,14-17,40-44,52-55",
+          "4-7,13-17,40-44,52-54"
+        ],
+        "id": "R21308",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1308",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21308",
+        "image_hashes": {
+          "JP1308.png": "d3ebd0eb9b1ad59747ef21368b79e6547e4d2b672f657baf0404833ec1c670b3"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "4c337d913dd12406e968fee897592bd573a07ab03ab79d3015c111a537811ad9",
+          "box": [
+            2314,
+            1289,
+            2406,
+            1351
+          ],
+          "center": [
+            590,
+            330
+          ],
+          "ink": 173,
+          "instance": 8,
+          "pdf_or_scan": 13,
+          "plate": "JP1308",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 8，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "14-17,24-31,37-43,49-51,55-56",
+          "15-17,25-42,48-51,54-56",
+          "14-18,26-40,48-51,53-56",
+          "14-18,28-38,49-56",
+          "5-7,14-17,31-36,49-50,52-55",
+          "4-7,14-17,40-43,52-55",
+          "4-7,14-17,40-44,52-55",
+          "4-7,13-17,40-44,52-54"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-60c0087398780490d4913c8f": {
+      "item": "R21404",
+      "key": {
+        "answer": [
+          "1,4-7,10-11,15-24,29-36,40-43,48-56",
+          "1,4-8,17-24,30-31,35-36,39-42,50-56",
+          "1,4-8,16-24,37-41",
+          "1,5-9,16-24,37-40,52-54",
+          "6-10,16-25,36-40,51-54",
+          "1,7-10,19-26,35-39,51-54",
+          "1-2,7-11,19-25,31,33-38,51-54",
+          "1-6,8-12,18-25,30-38"
+        ],
+        "id": "R21404",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1404",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21404",
+        "image_hashes": {
+          "JP1404.png": "68c87257c27bc0aebefb5044ba6eeea8c71201a8f3a95c82e15246bc47cc7115"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "59747a6072e2a4d04af37df3f5d3e7618cfa3d7cdb455d629f880e882b814b2f",
+          "box": [
+            2474,
+            1257,
+            2566,
+            1319
+          ],
+          "center": [
+            630,
+            322
+          ],
+          "ink": 208,
+          "instance": 4,
+          "pdf_or_scan": 14,
+          "plate": "JP1404",
+          "source_render_sha256": "5c26505f7e26cc5aa3cb05f51a49c8f54358293ac9643cecafc7b0cad225f187",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 14 帧，标注图 4，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_14.jpg"
+          },
+          {
+            "locator": "canvas 14（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1,4-7,10-11,15-24,29-36,40-43,48-56",
+          "1,4-8,17-24,30-31,35-36,39-42,50-56",
+          "1,4-8,16-24,37-41",
+          "1,5-9,16-24,37-40,52-54",
+          "6-10,16-25,36-40,51-54",
+          "1,7-10,19-26,35-39,51-54",
+          "1-2,7-11,19-25,31,33-38,51-54",
+          "1-6,8-12,18-25,30-38"
+        ],
+        "unit": "NDL-14"
+      }
+    },
+    "R-63544bb746be07fd12591319": {
+      "item": "R21004",
+      "key": {
+        "answer": [
+          "14-18,23-26,43-51",
+          "13-17,22-26,44-52",
+          "13-17,22-26,47-54",
+          "13-17,23-26,48-56",
+          "12-16,23-26,50-56",
+          "12-16,22-26,51-56",
+          "11-16,22-26,37,53-56",
+          "11-15,22-26,32-39,56"
+        ],
+        "id": "R21004",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1004",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21004",
+        "image_hashes": {
+          "JP1004.png": "9d925e9233ac6179f20abe9d6bd8c54430a5230fda7179251d50339d6f123767"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "8d68ae697a89807c0a61d452aba444d8901673ea78735e0a937e63b45a3d6735",
+          "box": [
+            1018,
+            1265,
+            1110,
+            1327
+          ],
+          "center": [
+            266,
+            324
+          ],
+          "ink": 140,
+          "instance": 4,
+          "pdf_or_scan": 10,
+          "plate": "JP1004",
+          "source_render_sha256": "c7cb744b6a95339cf2fdb25ca7978711404b6e51d3e9a277370ae30488fba0ec",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 10 帧，标注图 4，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_10.jpg"
+          },
+          {
+            "locator": "canvas 10（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "14-18,23-26,43-51",
+          "13-17,22-26,44-52",
+          "13-17,22-26,47-54",
+          "13-17,23-26,48-56",
+          "12-16,23-26,50-56",
+          "12-16,22-26,51-56",
+          "11-16,22-26,37,53-56",
+          "11-15,22-26,32-39,56"
+        ],
+        "unit": "NDL-10"
+      }
+    },
+    "R-6a1f7fe2c08f0e2712f35626": {
+      "item": "R21007",
+      "key": {
+        "answer": [
+          "5-9,37-43",
+          "5-9,38-44",
+          "5-9,39-45",
+          "5-9,40-46",
+          "6-9,42-47",
+          "6-9,31-32,43-48",
+          "6-9,31-32,44-49",
+          "5-9,45-50"
+        ],
+        "id": "R21007",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1007",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21007",
+        "image_hashes": {
+          "JP1007.png": "c7f73aae62b1d5b780bc23ee8f11ab59bcc1b6938f3e937ec16d0d1feda2718e"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "606dc5146fafa575e67227a6c60a812d30f3d50e61e8438e1ba679612194d08d",
+          "box": [
+            2026,
+            1273,
+            2118,
+            1335
+          ],
+          "center": [
+            518,
+            326
+          ],
+          "ink": 93,
+          "instance": 7,
+          "pdf_or_scan": 10,
+          "plate": "JP1007",
+          "source_render_sha256": "c7cb744b6a95339cf2fdb25ca7978711404b6e51d3e9a277370ae30488fba0ec",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 10 帧，标注图 7，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_10.jpg"
+          },
+          {
+            "locator": "canvas 10（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "5-9,37-43",
+          "5-9,38-44",
+          "5-9,39-45",
+          "5-9,40-46",
+          "6-9,42-47",
+          "6-9,31-32,43-48",
+          "6-9,31-32,44-49",
+          "5-9,45-50"
+        ],
+        "unit": "NDL-10"
+      }
+    },
+    "R-6af920038f3f4ceeefc13b9d": {
+      "item": "R1122",
+      "key": {
+        "answer": [
+          "31-33",
+          "32-33",
+          "32-33",
+          "32-33",
+          "32-33",
+          "31-33",
+          "32-33",
+          "32-33"
+        ],
+        "id": "R1122",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN122",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1122",
+        "image_hashes": {
+          "EN122.png": "ba0faffbd470717191d63bc12eb6b5e5e4891a68f44bf5e3dbcb9d4e7c2725dd"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "8cf4a9482248dfb8b77d54cc65bdf04f450f254c8621945bf10aac3a2bd5a02d",
+          "box": [
+            293,
+            673,
+            429,
+            764
+          ],
+          "center": [
+            103,
+            205
+          ],
+          "ink": 18,
+          "instance": 1,
+          "pdf_or_scan": 122,
+          "plate": "EN122",
+          "source_render_sha256": "e1589e38e2c00e251293729b349be78e8f043d7ec10fe9e10c4b89e6dd28e6c9",
+          "threshold": 94,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 122 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 122,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 121，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "31-33",
+          "32-33",
+          "32-33",
+          "32-33",
+          "32-33",
+          "31-33",
+          "32-33",
+          "32-33"
+        ],
+        "unit": "IND-61"
+      }
+    },
+    "R-747364564c3d54de1af52423": {
+      "item": "R1102",
+      "key": {
+        "answer": [
+          "19-26",
+          "21-27",
+          "21-27",
+          "21-28",
+          "21-29",
+          "22-30",
+          "24-30",
+          "24-31"
+        ],
+        "id": "R1102",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN102",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1102",
+        "image_hashes": {
+          "EN102.png": "bbc918283d0ce3a0a16e5d40c56d3f1e6661f24b69d98f68a93eb53df2c1f3b0"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "f107b62437a62c064de5d70e3f4b725f370640d5702591e9096ebaa7723b0d55",
+          "box": [
+            291,
+            657,
+            382,
+            794
+          ],
+          "center": [
+            96,
+            207
+          ],
+          "ink": 63,
+          "instance": 1,
+          "pdf_or_scan": 102,
+          "plate": "EN102",
+          "source_render_sha256": "6f03ce4b72e4296649133b787dce81947b43e8a50e6092a7605d1d7eecc5cbd0",
+          "threshold": 96,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 102 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 102,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 101，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "19-26",
+          "21-27",
+          "21-27",
+          "21-28",
+          "21-29",
+          "22-30",
+          "24-30",
+          "24-31"
+        ],
+        "unit": "IND-51"
+      }
+    },
+    "R-85aad42778c284408c7690b9": {
+      "item": "R1124",
+      "key": {
+        "answer": [
+          "24-27,29-31,37-42",
+          "24-31,35-41",
+          "24-30,34-40",
+          "24-37",
+          "24-36",
+          "24-33",
+          "24-32",
+          "23-30"
+        ],
+        "id": "R1124",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN124",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1124",
+        "image_hashes": {
+          "EN124.png": "f54960bf6a17548944ce68b814f284201012e044218a810c0cdbaf7ff5e702e1"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "2992b1cb182a01b67ca372a8b43d2532aa9b565ff431ebbe49288b75a610499b",
+          "box": [
+            223,
+            733,
+            359,
+            824
+          ],
+          "center": [
+            83,
+            222
+          ],
+          "ink": 96,
+          "instance": 1,
+          "pdf_or_scan": 124,
+          "plate": "EN124",
+          "source_render_sha256": "d3c53b7af24b9ae311f20b71403f04fa303cf2b04811034bc2c1bd26c427f7da",
+          "threshold": 91,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 124 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 124,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 123，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "24-27,29-31,37-42",
+          "24-31,35-41",
+          "24-30,34-40",
+          "24-37",
+          "24-36",
+          "24-33",
+          "24-32",
+          "23-30"
+        ],
+        "unit": "IND-62"
+      }
+    },
+    "R-8e9b298481a6b3cb326a7abb": {
+      "item": "R21205",
+      "key": {
+        "answer": [
+          "1-3,9-11,15-19,26-37,47-56",
+          "1-4,9-12,16-21,25-30,32,34-37,51-56",
+          "1-5,9-12,17-22,25-29,34-38",
+          "1-5,9-12,17-27,34-37",
+          "2-6,9-13,19-26,34-37",
+          "3-6,10-14,20-26,34-37",
+          "3-7,11-16,22-27,34-37,43-45",
+          "3-7,11-17,22-28,33-36,41-48"
+        ],
+        "id": "R21205",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1205",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21205",
+        "image_hashes": {
+          "JP1205.png": "8757d3a9eeb4d29df3ee3e18e80842cda387f2f341df5d52d2ec08ee559e62f8"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "2191fddc1115aabb0b818f522b57d9837561165d8ea4589c70e9efe266727ee1",
+          "box": [
+            2238,
+            1277,
+            2330,
+            1339
+          ],
+          "center": [
+            571,
+            327
+          ],
+          "ink": 210,
+          "instance": 5,
+          "pdf_or_scan": 12,
+          "plate": "JP1205",
+          "source_render_sha256": "3c0a0b05c41463a8dd4ba82c2ecb6792f20c22135dac0979c706aab2dfe2dd41",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 12 帧，标注图 5，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_12.jpg"
+          },
+          {
+            "locator": "canvas 12（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1-3,9-11,15-19,26-37,47-56",
+          "1-4,9-12,16-21,25-30,32,34-37,51-56",
+          "1-5,9-12,17-22,25-29,34-38",
+          "1-5,9-12,17-27,34-37",
+          "2-6,9-13,19-26,34-37",
+          "3-6,10-14,20-26,34-37",
+          "3-7,11-16,22-27,34-37,43-45",
+          "3-7,11-17,22-28,33-36,41-48"
+        ],
+        "unit": "NDL-12"
+      }
+    },
+    "R-8f67ffaf099f0c4290f1c8c9": {
+      "item": "R21202",
+      "key": {
+        "answer": [
+          "1-16",
+          "1-2,7-30",
+          "10-33",
+          "14-35",
+          "15-36",
+          "17-23,29-38",
+          "19-24,33-39",
+          "20-25,35-41"
+        ],
+        "id": "R21202",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1202",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21202",
+        "image_hashes": {
+          "JP1202.png": "adcfced884a4f75e7f385e82c6edf0ca2e825b8637c035f33b40cd60772e5537"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "ab49df0b4b0b090f6e581d3d5ec0a7a5a2efd3e7aabdb15e2e69e6b827c6b7a0",
+          "box": [
+            753,
+            1254,
+            815,
+            1346
+          ],
+          "center": [
+            196,
+            325
+          ],
+          "ink": 153,
+          "instance": 2,
+          "pdf_or_scan": 12,
+          "plate": "JP1202",
+          "source_render_sha256": "3c0a0b05c41463a8dd4ba82c2ecb6792f20c22135dac0979c706aab2dfe2dd41",
+          "threshold": 184,
+          "transpose": true,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 12 帧，标注图 2，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_12.jpg"
+          },
+          {
+            "locator": "canvas 12（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1-16",
+          "1-2,7-30",
+          "10-33",
+          "14-35",
+          "15-36",
+          "17-23,29-38",
+          "19-24,33-39",
+          "20-25,35-41"
+        ],
+        "unit": "NDL-12"
+      }
+    },
+    "R-92b86229e0ef4caafb7b8ce5": {
+      "item": "R1052",
+      "key": {
+        "answer": [
+          "16-23,26-29,34-36,39-44",
+          "17-22,27-29,34-36,39-40,42-45",
+          "20-22,27-32,35-40,42-47",
+          "21-24,26-32,35-39,43-48",
+          "21-28,31-33,36-39,44-49",
+          "21-27,31-33,45-50",
+          "25-28,31-33,46-51",
+          "25-33,47-52"
+        ],
+        "id": "R1052",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN052",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1052",
+        "image_hashes": {
+          "EN052.png": "c22c4e432dbcf19ec9a8f04db35c9c6c0270833f6e24f889c2c0ae91fdc3e702"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "f29d7f6232f6c7975eee0e3a97a8098f777cd43bc8c8188560480da1fbcdc259",
+          "box": [
+            293,
+            473,
+            429,
+            565
+          ],
+          "center": [
+            103,
+            148
+          ],
+          "ink": 147,
+          "instance": 1,
+          "pdf_or_scan": 52,
+          "plate": "EN052",
+          "source_render_sha256": "3d480c5a6bfbaa28e994e99037fd45e20da8971dee3b35dfe1be6e50dfbd8a68",
+          "threshold": 99,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 52 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 52,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 51，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "16-23,26-29,34-36,39-44",
+          "17-22,27-29,34-36,39-40,42-45",
+          "20-22,27-32,35-40,42-47",
+          "21-24,26-32,35-39,43-48",
+          "21-28,31-33,36-39,44-49",
+          "21-27,31-33,45-50",
+          "25-28,31-33,46-51",
+          "25-33,47-52"
+        ],
+        "unit": "IND-26"
+      }
+    },
+    "R-9411737de9a4381a870f3f66": {
+      "item": "R21403",
+      "key": {
+        "answer": [
+          "40-45",
+          "41-46",
+          "41-47",
+          "42-49",
+          "1,43-50",
+          "1,44-50",
+          "1-2,45-51",
+          "1-2,46-52"
+        ],
+        "id": "R21403",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1403",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21403",
+        "image_hashes": {
+          "JP1403.png": "2aa20e17aa230029ff6d9b5e89af3382c2a5206554554d89aaff276949ad136c"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "f4e353d2c8fe7b534d0663acf5006a05c5acff1de3af18f38b65011af4150268",
+          "box": [
+            1944,
+            1552,
+            2064,
+            1632
+          ],
+          "center": [
+            501,
+            398
+          ],
+          "ink": 62,
+          "instance": 3,
+          "pdf_or_scan": 14,
+          "plate": "JP1403",
+          "source_render_sha256": "5c26505f7e26cc5aa3cb05f51a49c8f54358293ac9643cecafc7b0cad225f187",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 14 帧，标注图 3，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_14.jpg"
+          },
+          {
+            "locator": "canvas 14（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "40-45",
+          "41-46",
+          "41-47",
+          "42-49",
+          "1,43-50",
+          "1,44-50",
+          "1-2,45-51",
+          "1-2,46-52"
+        ],
+        "unit": "NDL-14"
+      }
+    },
+    "R-9698d3dc0dd7cc03c08769b6": {
+      "item": "R1099",
+      "key": {
+        "answer": [
+          "14-17,31-33,35-39",
+          "14-17,31-33,35-39",
+          "14-17,32-39",
+          "15-18,32-39",
+          "15-18,32-39",
+          "15-18,32-39",
+          "15-18,32-39",
+          "15-18,32-39"
+        ],
+        "id": "R1099",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN099",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1099",
+        "image_hashes": {
+          "EN099.png": "858e8195ac225311167222ab47829647282d742c792ae9197989647638a09fc9"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "7c85009fe0d5ed6fc093083f0c5e77f9d10d96acc9aa9b6f3cd0474925f10f7d",
+          "box": [
+            445,
+            591,
+            536,
+            728
+          ],
+          "center": [
+            140,
+            188
+          ],
+          "ink": 96,
+          "instance": 1,
+          "pdf_or_scan": 99,
+          "plate": "EN099",
+          "source_render_sha256": "709bb32b7a2699a367864441c36960f855ba70a0de495e7f2b87fadcfad93c09",
+          "threshold": 96,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 99 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 99,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 98，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "14-17,31-33,35-39",
+          "14-17,31-33,35-39",
+          "14-17,32-39",
+          "15-18,32-39",
+          "15-18,32-39",
+          "15-18,32-39",
+          "15-18,32-39",
+          "15-18,32-39"
+        ],
+        "unit": "IND-49"
+      }
+    },
+    "R-971809ecea53e23a71c9d9e8": {
+      "item": "R21003",
+      "key": {
+        "answer": [
+          "19-23,33-37",
+          "19-23,34-38",
+          "20-24,35-39",
+          "21-24,35-40",
+          "21-24,36-41",
+          "21-25,37-41",
+          "21-25,37-42",
+          "22-26,38-43"
+        ],
+        "id": "R21003",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1003",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21003",
+        "image_hashes": {
+          "JP1003.png": "2ba3c9a240515749f9d4a4ac0475a0359ab5fe90f32f9965db9e86640acb804b"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "1350906069363e7c7c9ab70be0d3e7f84d8050466bd0dc80686b4b891875d6d6",
+          "box": [
+            774,
+            1261,
+            866,
+            1323
+          ],
+          "center": [
+            205,
+            323
+          ],
+          "ink": 82,
+          "instance": 3,
+          "pdf_or_scan": 10,
+          "plate": "JP1003",
+          "source_render_sha256": "c7cb744b6a95339cf2fdb25ca7978711404b6e51d3e9a277370ae30488fba0ec",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 10 帧，标注图 3，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_10.jpg"
+          },
+          {
+            "locator": "canvas 10（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "19-23,33-37",
+          "19-23,34-38",
+          "20-24,35-39",
+          "21-24,35-40",
+          "21-24,36-41",
+          "21-25,37-41",
+          "21-25,37-42",
+          "22-26,38-43"
+        ],
+        "unit": "NDL-10"
+      }
+    },
+    "R-9840b4a30b8b1171127d9abd": {
+      "item": "R21309",
+      "key": {
+        "answer": [
+          "32-35,42-49",
+          "32-35,43-51",
+          "32-35,44-53",
+          "23-25,32-36,46-54",
+          "23-24,32-36,48-56",
+          "33-36,50-56",
+          "33-37,51-56",
+          "33-37,54-56"
+        ],
+        "id": "R21309",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1309",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21309",
+        "image_hashes": {
+          "JP1309.png": "a7f5d9ddf80c0ec6aa7b83d3745abe3afc4b1ad7a41b22dc658c111d6198777b"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "f7063f4ccb78071daee8b94c7f3ea14bb738e37d4141ffcaa6a5e2e57e162e40",
+          "box": [
+            2618,
+            1265,
+            2710,
+            1327
+          ],
+          "center": [
+            666,
+            324
+          ],
+          "ink": 102,
+          "instance": 9,
+          "pdf_or_scan": 13,
+          "plate": "JP1309",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 9，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "32-35,42-49",
+          "32-35,43-51",
+          "32-35,44-53",
+          "23-25,32-36,46-54",
+          "23-24,32-36,48-56",
+          "33-36,50-56",
+          "33-37,51-56",
+          "33-37,54-56"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-9b6492e1d71e577116d40bcd": {
+      "item": "R21201",
+      "key": {
+        "answer": [
+          "14-18,23-38,40-46",
+          "14-18,25-49",
+          "13-17,29-52",
+          "12-17,33-36,41-45,48-54",
+          "13-17,41-45,49-54",
+          "13-16,41-44,50-55",
+          "41-45,51-56",
+          "41-45,52-56"
+        ],
+        "id": "R21201",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1201",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21201",
+        "image_hashes": {
+          "JP1201.png": "bc95b8bbfc831bbe7ffbecc9ff5b444606fd6f97409a0a21e6fbc00d43bc82a8"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "be18572c5a436c9d40368f1bcda3c6c1cefcd099833024d78fb235401dfbeaf3",
+          "box": [
+            486,
+            1309,
+            578,
+            1371
+          ],
+          "center": [
+            133,
+            335
+          ],
+          "ink": 160,
+          "instance": 1,
+          "pdf_or_scan": 12,
+          "plate": "JP1201",
+          "source_render_sha256": "3c0a0b05c41463a8dd4ba82c2ecb6792f20c22135dac0979c706aab2dfe2dd41",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 12 帧，标注图 1，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_12.jpg"
+          },
+          {
+            "locator": "canvas 12（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "14-18,23-38,40-46",
+          "14-18,25-49",
+          "13-17,29-52",
+          "12-17,33-36,41-45,48-54",
+          "13-17,41-45,49-54",
+          "13-16,41-44,50-55",
+          "41-45,51-56",
+          "41-45,52-56"
+        ],
+        "unit": "NDL-12"
+      }
+    },
+    "R-a0d4ed0d08733d479587af56": {
+      "item": "R1118",
+      "key": {
+        "answer": [
+          "23-34,49-51",
+          "33-35,47-50",
+          "34-36,46-49",
+          "35-36,44-48",
+          "35-37,43-46",
+          "36-37,41-44",
+          "37-38,40-43",
+          "37-41"
+        ],
+        "id": "R1118",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN118",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1118",
+        "image_hashes": {
+          "EN118.png": "65b9e8871d3b1eef5e0e66459e94bb7db978d6ea19cc64f0a61b9b3c4da48653"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "8893e703272b1a164d74e254f7d9797e5a621563a16e86fe5fcbf8cee8297156",
+          "box": [
+            258,
+            505,
+            394,
+            596
+          ],
+          "center": [
+            93,
+            157
+          ],
+          "ink": 60,
+          "instance": 1,
+          "pdf_or_scan": 118,
+          "plate": "EN118",
+          "source_render_sha256": "2d0f6822ce637ea03442e7c1dd43d45b2d3017ef8390f102a03ae8ac7d6399aa",
+          "threshold": 90,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 118 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 118,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 117，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "23-34,49-51",
+          "33-35,47-50",
+          "34-36,46-49",
+          "35-36,44-48",
+          "35-37,43-46",
+          "36-37,41-44",
+          "37-38,40-43",
+          "37-41"
+        ],
+        "unit": "IND-59"
+      }
+    },
+    "R-a7d0625d7ec21cd36b3c6ac0": {
+      "item": "R1120",
+      "key": {
+        "answer": [
+          "19-23,41-44,47-52,54-56",
+          "19-23,40-43,49-51,53-56",
+          "20-23,40-42,49-50,53-55",
+          "19-26,41,48-49,52-53",
+          "19-28,47-49,51-53",
+          "19-21,26-30,39-40,47-48,51-52",
+          "19-22,28-34,38-40,46-47,50-52",
+          "18-25,30,32-35,38-40,46-47,50-51"
+        ],
+        "id": "R1120",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN120",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1120",
+        "image_hashes": {
+          "EN120.png": "2a35c08f4755aba78edbbc998798e7207f663af96c899f355e32092dd23dd886"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "f138e61ff72e5b9ebfb80ed208e9961c1ccdbb965f37c2b48ca00ce37954aa9b",
+          "box": [
+            195,
+            642,
+            331,
+            733
+          ],
+          "center": [
+            75,
+            196
+          ],
+          "ink": 128,
+          "instance": 1,
+          "pdf_or_scan": 120,
+          "plate": "EN120",
+          "source_render_sha256": "09ea3385808ee5abcaaaf03b3f4197e63357bf5f6e212a2ed2dc7130fcaa722a",
+          "threshold": 87,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 120 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 120,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 119，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "19-23,41-44,47-52,54-56",
+          "19-23,40-43,49-51,53-56",
+          "20-23,40-42,49-50,53-55",
+          "19-26,41,48-49,52-53",
+          "19-28,47-49,51-53",
+          "19-21,26-30,39-40,47-48,51-52",
+          "19-22,28-34,38-40,46-47,50-52",
+          "18-25,30,32-35,38-40,46-47,50-51"
+        ],
+        "unit": "IND-60"
+      }
+    },
+    "R-ac3cf6d6bc6e664b7d4e89b2": {
+      "item": "R21006",
+      "key": {
+        "answer": [
+          "8-12,22-26",
+          "8-12,22-26",
+          "9-12,23-26",
+          "9-13,23-27",
+          "9-13,23-28",
+          "10-13,24-28",
+          "10-14,25-29",
+          "11-14,26-30"
+        ],
+        "id": "R21006",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1006",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21006",
+        "image_hashes": {
+          "JP1006.png": "0639f71db8cb0116f6560652eede0c0cf5018adf76456f79ae4c308ca1f55144"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "94addc8fd3ee3b90f0c3220908ce1ae4354e782497f7fd4e8d18936892d7bbfe",
+          "box": [
+            1746,
+            1269,
+            1838,
+            1331
+          ],
+          "center": [
+            448,
+            325
+          ],
+          "ink": 77,
+          "instance": 6,
+          "pdf_or_scan": 10,
+          "plate": "JP1006",
+          "source_render_sha256": "c7cb744b6a95339cf2fdb25ca7978711404b6e51d3e9a277370ae30488fba0ec",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 10 帧，标注图 6，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_10.jpg"
+          },
+          {
+            "locator": "canvas 10（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "8-12,22-26",
+          "8-12,22-26",
+          "9-12,23-26",
+          "9-13,23-27",
+          "9-13,23-28",
+          "10-13,24-28",
+          "10-14,25-29",
+          "11-14,26-30"
+        ],
+        "unit": "NDL-10"
+      }
+    },
+    "R-b43f0ed202085a6b90eb03b7": {
+      "item": "R21307",
+      "key": {
+        "answer": [
+          "4-9,22-33,55-56",
+          "4-11,23-26,31-32,56",
+          "4-12,23-27",
+          "4-13,24-28",
+          "4-8,10-14,25-30",
+          "4-7,11-14,25-35",
+          "4-7,25-37",
+          "4-7,25-37"
+        ],
+        "id": "R21307",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1307",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21307",
+        "image_hashes": {
+          "JP1307.png": "e9b21293b4e005696bb87bae0836a01f368c4416492356f79686cac0e129ea15"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "2dca1d5cb3c6c7864ced4c667017d10322b455c6cc5f18c93943de54bab60e64",
+          "box": [
+            2038,
+            1269,
+            2130,
+            1331
+          ],
+          "center": [
+            521,
+            325
+          ],
+          "ink": 133,
+          "instance": 7,
+          "pdf_or_scan": 13,
+          "plate": "JP1307",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 7，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "4-9,22-33,55-56",
+          "4-11,23-26,31-32,56",
+          "4-12,23-27",
+          "4-13,24-28",
+          "4-8,10-14,25-30",
+          "4-7,11-14,25-35",
+          "4-7,25-37",
+          "4-7,25-37"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-bb6e169dd426d8a885303d43": {
+      "item": "R21001",
+      "key": {
+        "answer": [
+          "1,9-15,23-27",
+          "1,11-15,24-28",
+          "1-2,12-16,25-28",
+          "1-2,12-16,25-29",
+          "1-3,12-16,26-30",
+          "1-4,12-17,26-30",
+          "1-18,27-31",
+          "2-20,28-32"
+        ],
+        "id": "R21001",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1001",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21001",
+        "image_hashes": {
+          "JP1001.png": "7f7b88201dfa26900cd7260319c7592e5781b789dca95bc03bda827062179896"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "a249c4a3dc6878f840ef088d266a63d690ec53d8cca53cbabc6b54b6ed19b8be",
+          "box": [
+            274,
+            1273,
+            366,
+            1335
+          ],
+          "center": [
+            80,
+            326
+          ],
+          "ink": 122,
+          "instance": 1,
+          "pdf_or_scan": 10,
+          "plate": "JP1001",
+          "source_render_sha256": "c7cb744b6a95339cf2fdb25ca7978711404b6e51d3e9a277370ae30488fba0ec",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 10 帧，标注图 1，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_10.jpg"
+          },
+          {
+            "locator": "canvas 10（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1,9-15,23-27",
+          "1,11-15,24-28",
+          "1-2,12-16,25-28",
+          "1-2,12-16,25-29",
+          "1-3,12-16,26-30",
+          "1-4,12-17,26-30",
+          "1-18,27-31",
+          "2-20,28-32"
+        ],
+        "unit": "NDL-10"
+      }
+    },
+    "R-bd141fc4874d63235c5a68ed": {
+      "item": "R1033",
+      "key": {
+        "answer": [
+          "29-32,51-56",
+          "27-31,51-52",
+          "27-30,55-56",
+          "26-30,51-56",
+          "26-29,51-56",
+          "26-28,50-52",
+          "24-28,50-52",
+          "24-27,43,49-51"
+        ],
+        "id": "R1033",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN033",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1033",
+        "image_hashes": {
+          "EN033.png": "4eab5d595e26bd67b04eca30cc816b3ba3adfb94862d2c8f1d3e3a8759791190"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "0dd3b7ede27653aa3a466db6549629f52cdbdf48dcc2809870b79c2691cdb1f9",
+          "box": [
+            352,
+            470,
+            489,
+            561
+          ],
+          "center": [
+            120,
+            147
+          ],
+          "ink": 66,
+          "instance": 1,
+          "pdf_or_scan": 33,
+          "plate": "EN033",
+          "source_render_sha256": "e2ea629d4908ffada26083b1fb8dcf6ac20f61e139ad82b72a73adb47d3654a4",
+          "threshold": 99,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 33 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 33,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 32，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "29-32,51-56",
+          "27-31,51-52",
+          "27-30,55-56",
+          "26-30,51-56",
+          "26-29,51-56",
+          "26-28,50-52",
+          "24-28,50-52",
+          "24-27,43,49-51"
+        ],
+        "unit": "IND-16"
+      }
+    },
+    "R-bdfb6c180c3fb10fd8963bf5": {
+      "item": "R1063",
+      "key": {
+        "answer": [
+          "20-32,34-35",
+          "18-25,27-29,34-36",
+          "28-30,32-36,41-42",
+          "28-36,38-41",
+          "19-30,35-37",
+          "19-25,29-30,35-37",
+          "29-30,36-37,43-44",
+          "29-30,36-38,40-44"
+        ],
+        "id": "R1063",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN063",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1063",
+        "image_hashes": {
+          "EN063.png": "78ef2c34ce8386f9a486e4b4fa77b8f3f375fd75554f44779b6c477ff7e547a0"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "593d8df14a957a0c5217db33ae74117a20c9e0856e6388e2d6c72bbad6576c88",
+          "box": [
+            436,
+            624,
+            573,
+            715
+          ],
+          "center": [
+            144,
+            191
+          ],
+          "ink": 95,
+          "instance": 1,
+          "pdf_or_scan": 63,
+          "plate": "EN063",
+          "source_render_sha256": "ec22c61b0db22eb13e46a7d5b57bf69096fccf1b38887605eb2abf4477e57a4a",
+          "threshold": 105,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 63 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 63,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 62，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "20-32,34-35",
+          "18-25,27-29,34-36",
+          "28-30,32-36,41-42",
+          "28-36,38-41",
+          "19-30,35-37",
+          "19-25,29-30,35-37",
+          "29-30,36-37,43-44",
+          "29-30,36-38,40-44"
+        ],
+        "unit": "IND-31"
+      }
+    },
+    "R-bed4034817086e1d555083bf": {
+      "item": "R21002",
+      "key": {
+        "answer": [
+          "1-2,24-29",
+          "1-5,25-29",
+          "1-6,26-30",
+          "1-7,26-30",
+          "1-8,27-32",
+          "2-9,28-33",
+          "4-11,28-34",
+          "6-13,29-35"
+        ],
+        "id": "R21002",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1002",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21002",
+        "image_hashes": {
+          "JP1002.png": "a96d2519a64e728ddf09f55eb06f2474ccaf06222759b3f12693cd5cc0aedf58"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "051c156913ad21e03b4144110807ce8151eb675480324b613cd901e76eec27a8",
+          "box": [
+            526,
+            1269,
+            618,
+            1331
+          ],
+          "center": [
+            143,
+            325
+          ],
+          "ink": 99,
+          "instance": 2,
+          "pdf_or_scan": 10,
+          "plate": "JP1002",
+          "source_render_sha256": "c7cb744b6a95339cf2fdb25ca7978711404b6e51d3e9a277370ae30488fba0ec",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 10 帧，标注图 2，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_10.jpg"
+          },
+          {
+            "locator": "canvas 10（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1-2,24-29",
+          "1-5,25-29",
+          "1-6,26-30",
+          "1-7,26-30",
+          "1-8,27-32",
+          "2-9,28-33",
+          "4-11,28-34",
+          "6-13,29-35"
+        ],
+        "unit": "NDL-10"
+      }
+    },
+    "R-c518dcd59809762c57bf4f76": {
+      "item": "R21402",
+      "key": {
+        "answer": [
+          "5-8,16-17,34-41",
+          "5-8,36-42",
+          "5-8,38-43",
+          "5-8,39-44",
+          "5-8,41-46",
+          "5-8,42-47",
+          "5-8,43-48",
+          "5-8,44-50"
+        ],
+        "id": "R21402",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1402",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21402",
+        "image_hashes": {
+          "JP1402.png": "c77e554b69751a1397586e45ba3cf89234dfbc6d4236262d82fc74d216fb12b8"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "32ffa082b7b92e0c8b06af331c5899f1b90f9aed2efa2c946078dae064e0743a",
+          "box": [
+            1036,
+            1512,
+            1156,
+            1592
+          ],
+          "center": [
+            274,
+            388
+          ],
+          "ink": 86,
+          "instance": 2,
+          "pdf_or_scan": 14,
+          "plate": "JP1402",
+          "source_render_sha256": "5c26505f7e26cc5aa3cb05f51a49c8f54358293ac9643cecafc7b0cad225f187",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 14 帧，标注图 2，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_14.jpg"
+          },
+          {
+            "locator": "canvas 14（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "5-8,16-17,34-41",
+          "5-8,36-42",
+          "5-8,38-43",
+          "5-8,39-44",
+          "5-8,41-46",
+          "5-8,42-47",
+          "5-8,43-48",
+          "5-8,44-50"
+        ],
+        "unit": "NDL-14"
+      }
+    },
+    "R-c756e51ce0be28cd08b5c446": {
+      "item": "R21005",
+      "key": {
+        "answer": [
+          "6-10,20-24,34-43",
+          "6-10,20-24,35-44",
+          "6-10,20-24,37-45",
+          "6-10,20-25,39-48",
+          "7-10,20-25,41-52",
+          "7-10,21-25,43-54",
+          "7-10,22-26,45-56",
+          "7-11,23-27,48-56"
+        ],
+        "id": "R21005",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1005",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21005",
+        "image_hashes": {
+          "JP1005.png": "73534d13f4a0ba01cf178dac350cb97eb700f2822e13abe93ca00a8905217ced"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "28b674ad10a648d6324fdaa68f633a15cb2613b20ef0a6ab5d781f5319211f9a",
+          "box": [
+            1274,
+            1273,
+            1366,
+            1335
+          ],
+          "center": [
+            330,
+            326
+          ],
+          "ink": 163,
+          "instance": 5,
+          "pdf_or_scan": 10,
+          "plate": "JP1005",
+          "source_render_sha256": "c7cb744b6a95339cf2fdb25ca7978711404b6e51d3e9a277370ae30488fba0ec",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 10 帧，标注图 5，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_10.jpg"
+          },
+          {
+            "locator": "canvas 10（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "6-10,20-24,34-43",
+          "6-10,20-24,35-44",
+          "6-10,20-24,37-45",
+          "6-10,20-25,39-48",
+          "7-10,20-25,41-52",
+          "7-10,21-25,43-54",
+          "7-10,22-26,45-56",
+          "7-11,23-27,48-56"
+        ],
+        "unit": "NDL-10"
+      }
+    },
+    "R-cb1a3cff49baf4d763f27488": {
+      "item": "R21301",
+      "key": {
+        "answer": [
+          "15-20,31-35",
+          "16-20,31-36",
+          "17-21,32-36",
+          "17-21,33-37",
+          "18-22,34-38",
+          "18-22,34-38",
+          "19-23,35-39",
+          "20-24,36-40"
+        ],
+        "id": "R21301",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1301",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21301",
+        "image_hashes": {
+          "JP1301.png": "dc47d99b95b3a314436855ddd4fc24e0d8049346fab2e16b2a6685afd332ee37"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "c1403f10bf821b850b18dbb6321d2bbc8dc75e86dff711beedd0dcae8e98a657",
+          "box": [
+            262,
+            1257,
+            354,
+            1319
+          ],
+          "center": [
+            77,
+            322
+          ],
+          "ink": 82,
+          "instance": 1,
+          "pdf_or_scan": 13,
+          "plate": "JP1301",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 1，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "15-20,31-35",
+          "16-20,31-36",
+          "17-21,32-36",
+          "17-21,33-37",
+          "18-22,34-38",
+          "18-22,34-38",
+          "19-23,35-39",
+          "20-24,36-40"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-cea53e189fa92d7d2b740e7c": {
+      "item": "R21102",
+      "key": {
+        "answer": [
+          "9-13,45-54",
+          "9-14,47-56",
+          "10-14,48-56",
+          "10-15,51-56",
+          "11-15,52-56",
+          "11-16,54-56",
+          "12-16",
+          "12-17"
+        ],
+        "id": "R21102",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1102",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21102",
+        "image_hashes": {
+          "JP1102.png": "0e514d84a60e14cc4fe559ccc11c8024ca25745d96c47bcf225d12e5007884f4"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "ebfb87c3554ef1a248accea29d7d84507bb48d0c13f842f4f82b4b69cf2b821a",
+          "box": [
+            490,
+            1273,
+            582,
+            1335
+          ],
+          "center": [
+            134,
+            326
+          ],
+          "ink": 87,
+          "instance": 2,
+          "pdf_or_scan": 11,
+          "plate": "JP1102",
+          "source_render_sha256": "c9403861b5cbb7beb2afba4566597edfa8f184cb3a8850b7d33c99801c400ca8",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 11 帧，标注图 2，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_11.jpg"
+          },
+          {
+            "locator": "canvas 11（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "9-13,45-54",
+          "9-14,47-56",
+          "10-14,48-56",
+          "10-15,51-56",
+          "11-15,52-56",
+          "11-16,54-56",
+          "12-16",
+          "12-17"
+        ],
+        "unit": "NDL-11"
+      }
+    },
+    "R-cf6b3cc5414343f6b5d7f787": {
+      "item": "R21401",
+      "key": {
+        "answer": [
+          "3-7,46-48",
+          "4-7,46-48",
+          "4-8,46-48",
+          "5-9,46-48",
+          "6-10,45-49",
+          "7-10,45-49",
+          "8-11,45-50",
+          "8-11,45-54,56"
+        ],
+        "id": "R21401",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1401",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21401",
+        "image_hashes": {
+          "JP1401.png": "9d8ef489534df7283b4e64bde835b41c62016d76d35f33f81ae1917abe69b408"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "9e7ce70d7b9d5c5445859cb054901c6c33a56fb0f34da458b77cb92861a3380e",
+          "box": [
+            296,
+            1560,
+            416,
+            1640
+          ],
+          "center": [
+            89,
+            400
+          ],
+          "ink": 75,
+          "instance": 1,
+          "pdf_or_scan": 14,
+          "plate": "JP1401",
+          "source_render_sha256": "5c26505f7e26cc5aa3cb05f51a49c8f54358293ac9643cecafc7b0cad225f187",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 14 帧，标注图 1，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_14.jpg"
+          },
+          {
+            "locator": "canvas 14（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "3-7,46-48",
+          "4-7,46-48",
+          "4-8,46-48",
+          "5-9,46-48",
+          "6-10,45-49",
+          "7-10,45-49",
+          "8-11,45-50",
+          "8-11,45-54,56"
+        ],
+        "unit": "NDL-14"
+      }
+    },
+    "R-d1121f699ec318c5d7845338": {
+      "item": "R1086",
+      "key": {
+        "answer": [
+          "13-21,37-56",
+          "12-15,17-26,35-45",
+          "11-14,20-25,33-42",
+          "10-13,23-25,32-41",
+          "9-13,30-38",
+          "8-12,29-38",
+          "8-11,29-36",
+          "7-11,27-33"
+        ],
+        "id": "R1086",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN086",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1086",
+        "image_hashes": {
+          "EN086.png": "b4189b4bcb18f4548a00c47d75a55527eaa8257c8c45a5d91e4edbbc491f1db0"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "5a66b82dfc95b863857b0a6d6311956f038f47de9536cd1d17d200cab00b5050",
+          "box": [
+            191,
+            480,
+            328,
+            572
+          ],
+          "center": [
+            74,
+            150
+          ],
+          "ink": 144,
+          "instance": 1,
+          "pdf_or_scan": 86,
+          "plate": "EN086",
+          "source_render_sha256": "f4d5d77930eec19df6c698be28800b9ecfadf35e852d9bd0d7615811134383cf",
+          "threshold": 100,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 86 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 86,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 85，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "13-21,37-56",
+          "12-15,17-26,35-45",
+          "11-14,20-25,33-42",
+          "10-13,23-25,32-41",
+          "9-13,30-38",
+          "8-12,29-38",
+          "8-11,29-36",
+          "7-11,27-33"
+        ],
+        "unit": "IND-43"
+      }
+    },
+    "R-d6119d58336468ffede80bab": {
+      "item": "R1061",
+      "key": {
+        "answer": [
+          "19-21,28-32,48-49",
+          "19-21,27-29,48-49",
+          "19-21,23-28,48-49",
+          "20-27,47-49",
+          "20-25,47-49",
+          "18-19,21-24,47-49",
+          "17-19,21,47-49",
+          "16-20,47-49"
+        ],
+        "id": "R1061",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN061",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1061",
+        "image_hashes": {
+          "EN061.png": "e14a4c5f9939715980116554e6bf2d6628af4664bb014486e9f3c12c7ae57425"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "5f6ac9a711badba39400b01545b5d6b0b2564e23980a616fee6e9560ce6ac4cc",
+          "box": [
+            400,
+            479,
+            491,
+            615
+          ],
+          "center": [
+            127,
+            156
+          ],
+          "ink": 73,
+          "instance": 1,
+          "pdf_or_scan": 61,
+          "plate": "EN061",
+          "source_render_sha256": "e959239cd6ea3645ef39580dcafc0abfee250801d284cf2d3cb8ed2fcab7a633",
+          "threshold": 100,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 61 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 61,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 60，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "19-21,28-32,48-49",
+          "19-21,27-29,48-49",
+          "19-21,23-28,48-49",
+          "20-27,47-49",
+          "20-25,47-49",
+          "18-19,21-24,47-49",
+          "17-19,21,47-49",
+          "16-20,47-49"
+        ],
+        "unit": "IND-30"
+      }
+    },
+    "R-d683c552d84969df08949efd": {
+      "item": "R21105",
+      "key": {
+        "answer": [
+          "4-7,22-35,44-48",
+          "5-8,22-26,32-35,45-48",
+          "5-8,22-26,32-35,45-49,56",
+          "5-8,22-27,32-35,45-50,56",
+          "5-8,23-27,32-35,46-50",
+          "5-8,24-28,32-35,47-50",
+          "5-8,24-29,32-35,48-51",
+          "5-9,25-35,48-51"
+        ],
+        "id": "R21105",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1105",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21105",
+        "image_hashes": {
+          "JP1105.png": "2cfe212378a433143c1dd099281d5d181c5f3ee698f08c00ec21367215b1bfcb"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "862023e4c75a1ed36eda7a54c4cbff3a22e047a452ca36dc0a810b9a6553d50f",
+          "box": [
+            1262,
+            1293,
+            1354,
+            1355
+          ],
+          "center": [
+            327,
+            331
+          ],
+          "ink": 153,
+          "instance": 5,
+          "pdf_or_scan": 11,
+          "plate": "JP1105",
+          "source_render_sha256": "c9403861b5cbb7beb2afba4566597edfa8f184cb3a8850b7d33c99801c400ca8",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 11 帧，标注图 5，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_11.jpg"
+          },
+          {
+            "locator": "canvas 11（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "4-7,22-35,44-48",
+          "5-8,22-26,32-35,45-48",
+          "5-8,22-26,32-35,45-49,56",
+          "5-8,22-27,32-35,45-50,56",
+          "5-8,23-27,32-35,46-50",
+          "5-8,24-28,32-35,47-50",
+          "5-8,24-29,32-35,48-51",
+          "5-9,25-35,48-51"
+        ],
+        "unit": "NDL-11"
+      }
+    },
+    "R-d75cd777cca66f3c3d8a1b63": {
+      "item": "R1064",
+      "key": {
+        "answer": [
+          "15-17,22-28",
+          "15-17,23-30",
+          "15-18,23-25,27-31",
+          "15-18,20-25,28-32",
+          "15-33",
+          "16-34",
+          "16-18,23-29,31-35",
+          "16-18,23-25,32-37"
+        ],
+        "id": "R1064",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN064",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1064",
+        "image_hashes": {
+          "EN064.png": "11d8e57a7c79d8b5d2224d82d06c3623bb5b215385ce1a028424cc7994c78a17"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "2fb415b23862ab67c7e773b629426cc4763eed003dbc413e1b8792f1bf389e67",
+          "box": [
+            233,
+            719,
+            370,
+            810
+          ],
+          "center": [
+            86,
+            218
+          ],
+          "ink": 113,
+          "instance": 1,
+          "pdf_or_scan": 64,
+          "plate": "EN064",
+          "source_render_sha256": "234264dd38f908e618413124b17624981c5ee04c64ad6ae4a4720f5b61a360ea",
+          "threshold": 101,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 64 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 64,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 63，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "15-17,22-28",
+          "15-17,23-30",
+          "15-18,23-25,27-31",
+          "15-18,20-25,28-32",
+          "15-33",
+          "16-34",
+          "16-18,23-29,31-35",
+          "16-18,23-25,32-37"
+        ],
+        "unit": "IND-32"
+      }
+    },
+    "R-df66c73ef4e3299b8fdaf35e": {
+      "item": "R21305",
+      "key": {
+        "answer": [
+          "15-18,33-38",
+          "15-19,34-38",
+          "16-20,35-39",
+          "16-20,35-40",
+          "17-21,36-41",
+          "18-22,37-43",
+          "18-22,39-45",
+          "18-22,40-46"
+        ],
+        "id": "R21305",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1305",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21305",
+        "image_hashes": {
+          "JP1305.png": "90a0487afc83adb9ea46749f4774087a883373364ca546ea0b2beec752026c90"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "244ba6f7d6883cbe39a1afd370ac2a6570ba2132528ec8ef4315fb432b04f716",
+          "box": [
+            1274,
+            1273,
+            1366,
+            1335
+          ],
+          "center": [
+            330,
+            326
+          ],
+          "ink": 88,
+          "instance": 5,
+          "pdf_or_scan": 13,
+          "plate": "JP1305",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 5，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "15-18,33-38",
+          "15-19,34-38",
+          "16-20,35-39",
+          "16-20,35-40",
+          "17-21,36-41",
+          "18-22,37-43",
+          "18-22,39-45",
+          "18-22,40-46"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-e019e2b9919d417215f3bcb8": {
+      "item": "R21304",
+      "key": {
+        "answer": [
+          "6-9,18-22",
+          "6-9,19-23",
+          "6-10,20-24",
+          "7-10,21-25",
+          "7-10,22-26",
+          "7-10,23-27",
+          "8-11,23-28",
+          "8-11,24-30"
+        ],
+        "id": "R21304",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1304",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21304",
+        "image_hashes": {
+          "JP1304.png": "7806a31fb68f576bdee08383519f4468f7e90426404f2970a02c5ce1c1ecf0ee"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "9ecd2cb708ca9214fe40ff3b4865da428263a5b29c50b4a3dac01793476ce7fd",
+          "box": [
+            1010,
+            1285,
+            1102,
+            1347
+          ],
+          "center": [
+            264,
+            329
+          ],
+          "ink": 76,
+          "instance": 4,
+          "pdf_or_scan": 13,
+          "plate": "JP1304",
+          "source_render_sha256": "ef4dcd27a649c4415bc75dbf38c77c00ea6935b48127f2ed9792f6592505ccd3",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 13 帧，标注图 4，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_13.jpg"
+          },
+          {
+            "locator": "canvas 13（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "6-9,18-22",
+          "6-9,19-23",
+          "6-10,20-24",
+          "7-10,21-25",
+          "7-10,22-26",
+          "7-10,23-27",
+          "8-11,23-28",
+          "8-11,24-30"
+        ],
+        "unit": "NDL-13"
+      }
+    },
+    "R-e67f0c108852457a4cd6730e": {
+      "item": "R21204",
+      "key": {
+        "answer": [
+          "12-15,32-50",
+          "13-15,35-56",
+          "12-16,39-56",
+          "1,13-16,46-56",
+          "1,13-17,55-56",
+          "1-2,13-18",
+          "1-2,14-18",
+          "1-2,14-19"
+        ],
+        "id": "R21204",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1204",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21204",
+        "image_hashes": {
+          "JP1204.png": "030c1e800ac620fdc4fd0ea1add450b266843674a01df546097ba8f030f3c54e"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "c77d167b1ac086c1f3edce78d7380f35d44196f900a34a2d4002b128d24d7112",
+          "box": [
+            1238,
+            1285,
+            1330,
+            1347
+          ],
+          "center": [
+            321,
+            329
+          ],
+          "ink": 118,
+          "instance": 4,
+          "pdf_or_scan": 12,
+          "plate": "JP1204",
+          "source_render_sha256": "3c0a0b05c41463a8dd4ba82c2ecb6792f20c22135dac0979c706aab2dfe2dd41",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 12 帧，标注图 4，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_12.jpg"
+          },
+          {
+            "locator": "canvas 12（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "12-15,32-50",
+          "13-15,35-56",
+          "12-16,39-56",
+          "1,13-16,46-56",
+          "1,13-17,55-56",
+          "1-2,13-18",
+          "1-2,14-18",
+          "1-2,14-19"
+        ],
+        "unit": "NDL-12"
+      }
+    },
+    "R-f0283d17c41c9f0130c4acbc": {
+      "item": "R21106",
+      "key": {
+        "answer": [
+          "1,23-27,53-56",
+          "1,24-27,56",
+          "1-2,24-28",
+          "1-2,24-28",
+          "1-2,25-29",
+          "1-2,25-29",
+          "1-3,26-29",
+          "1-3,26-30"
+        ],
+        "id": "R21106",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1106",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21106",
+        "image_hashes": {
+          "JP1106.png": "0fee640ac330220cf2888e9674d2362d1f6d2a1d52e16bff420d52ec8a4761ee"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "e7597f8a6e1627e89e942c22a98c1117bee09d971207df76a2c6121abc4df369",
+          "box": [
+            2746,
+            1265,
+            2838,
+            1327
+          ],
+          "center": [
+            698,
+            324
+          ],
+          "ink": 59,
+          "instance": 6,
+          "pdf_or_scan": 11,
+          "plate": "JP1106",
+          "source_render_sha256": "c9403861b5cbb7beb2afba4566597edfa8f184cb3a8850b7d33c99801c400ca8",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 11 帧，标注图 6，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_11.jpg"
+          },
+          {
+            "locator": "canvas 11（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1,23-27,53-56",
+          "1,24-27,56",
+          "1-2,24-28",
+          "1-2,24-28",
+          "1-2,25-29",
+          "1-2,25-29",
+          "1-3,26-29",
+          "1-3,26-30"
+        ],
+        "unit": "NDL-11"
+      }
+    },
+    "R-f67d7fac850c4285d27b0226": {
+      "item": "R1106",
+      "key": {
+        "answer": [
+          "21-24,28-31",
+          "20-23,28-31",
+          "19-23,28-31",
+          "19-23,27-30",
+          "19-23,27-30,52-53",
+          "18-23,26-30",
+          "18-22,26-29",
+          "18-22,26-28"
+        ],
+        "id": "R1106",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN106",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1106",
+        "image_hashes": {
+          "EN106.png": "2738fde194134f35d0f1afe9e30553c03e40b49ba4e2c6ad4778af7e8f4730ee"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "a2fea859cc0f918a2bcec2c2d91a887750e6a7ad43ed2b759d7f802844a9fcaf",
+          "box": [
+            273,
+            472,
+            364,
+            608
+          ],
+          "center": [
+            91,
+            154
+          ],
+          "ink": 73,
+          "instance": 1,
+          "pdf_or_scan": 106,
+          "plate": "EN106",
+          "source_render_sha256": "30bc573530f42a95b46764f733f465f8a15f7adad288b7cf3d16cb2b89e6ea32",
+          "threshold": 94,
+          "transpose": true,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 106 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 106,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 105，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "21-24,28-31",
+          "20-23,28-31",
+          "19-23,28-31",
+          "19-23,27-30",
+          "19-23,27-30,52-53",
+          "18-23,26-30",
+          "18-22,26-29",
+          "18-22,26-28"
+        ],
+        "unit": "IND-53"
+      }
+    },
+    "R-fc9dbe7164ebf8bdd0ed78ed": {
+      "item": "R1053",
+      "key": {
+        "answer": [
+          "14-17,23-26,31-33",
+          "15-18,24-28,30-32",
+          "8-9,17-19,26-29",
+          "8-11,18-20,27-31",
+          "3-5,10-12,19-22,28-32,36-37",
+          "3-7,11-14,20-23,30-34,36-37",
+          "4-8,13-16,21-24,32-37",
+          "5-9,15-18,23-26,33-37"
+        ],
+        "id": "R1053",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN053",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1053",
+        "image_hashes": {
+          "EN053.png": "9cbaf9e47e5b577eb74898fc794099e869df9b5f80e8d7743321cf2f835091c1"
+        },
+        "level": "密集墨线",
+        "measurement": {
+          "binary_sha256": "04d80fc3f074350e038af6e58b3b88ceb91518c3f23794d56e4ad4280db023d4",
+          "box": [
+            373,
+            561,
+            510,
+            652
+          ],
+          "center": [
+            126,
+            173
+          ],
+          "ink": 118,
+          "instance": 1,
+          "pdf_or_scan": 53,
+          "plate": "EN053",
+          "source_render_sha256": "570bc9779b304261a8fbe87e9b0d7e26a0ef358e2df3edfa406eeb241a687d80",
+          "threshold": 102,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 53 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 53,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 52，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "14-17,23-26,31-33",
+          "15-18,24-28,30-32",
+          "8-9,17-19,26-29",
+          "8-11,18-20,27-31",
+          "3-5,10-12,19-22,28-32,36-37",
+          "3-7,11-14,20-23,30-34,36-37",
+          "4-8,13-16,21-24,32-37",
+          "5-9,15-18,23-26,33-37"
+        ],
+        "unit": "IND-26"
+      }
+    },
+    "R-fda8d73ca464b4be6411db8b": {
+      "item": "R1032",
+      "key": {
+        "answer": [
+          "9-12,26-29",
+          "9-12,27-30",
+          "10-13,28-31",
+          "10-13,28-31",
+          "11-13,29-32",
+          "11-14,30-33",
+          "12-14,31-34",
+          "12-14,32-35"
+        ],
+        "id": "R1032",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "EN032",
+        "family": "Indagine 伦敦 1651",
+        "id": "R1032",
+        "image_hashes": {
+          "EN032.png": "ad4abc12f3bbfa83a49b8f4669bf8207867f7ec684d2204bb8a53f7155999091"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "d42d54360a49526d0fd3f46d00ceb5a9311b1e362ed30d578f436d0c100aff6b",
+          "box": [
+            240,
+            438,
+            377,
+            529
+          ],
+          "center": [
+            88,
+            138
+          ],
+          "ink": 61,
+          "instance": 1,
+          "pdf_or_scan": 32,
+          "plate": "EN032",
+          "source_render_sha256": "445f3f39b0ff93d3f1d5901af17e13bcbc0a3aa66e614355e35e8f69a1779dd8",
+          "threshold": 96,
+          "transpose": false,
+          "window": [
+            218,
+            308
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "PDF 第 32 页单掌图，长边 1080，页内坐标见 box",
+            "pdf_page": 32,
+            "role": "input",
+            "source_id": "src/b3034167x.pdf"
+          },
+          {
+            "locator": "IIIF canvas 31，PDF 有另加封面",
+            "role": "protocol",
+            "source_id": "src/b3034167x.json"
+          }
+        ],
+        "split": "dev",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "9-12,26-29",
+          "9-12,27-30",
+          "10-13,28-31",
+          "10-13,28-31",
+          "11-13,29-32",
+          "11-14,30-33",
+          "12-14,31-34",
+          "12-14,32-35"
+        ],
+        "unit": "IND-16"
+      }
+    },
+    "R-ff307e1a5b711ea1292a29c5": {
+      "item": "R21206",
+      "key": {
+        "answer": [
+          "1-5,9-23,41-56",
+          "1-6,45,47-56",
+          "1-6,52-56",
+          "3-7",
+          "3-8",
+          "3-8",
+          "3-9",
+          "3-10"
+        ],
+        "id": "R21206",
+        "variants": []
+      },
+      "meta": {
+        "cutoff": "原页二值化后遮住连续八列，交付时仅见两侧及相邻可见列的无损编码。",
+        "entity": "JP1206",
+        "family": "手塚貞彦 松田文书堂 1883",
+        "id": "R21206",
+        "image_hashes": {
+          "JP1206.png": "9fc64f74033e8862f64007d0e4770b135a8c966365b450bd4727b68eaad68d0c"
+        },
+        "level": "稀疏墨线",
+        "measurement": {
+          "binary_sha256": "8e6e905ce992f128961bb1bc8aefaf2fc131cc56b36b5560e4fd481fd3451cfb",
+          "box": [
+            2490,
+            1289,
+            2582,
+            1351
+          ],
+          "center": [
+            634,
+            330
+          ],
+          "ink": 96,
+          "instance": 6,
+          "pdf_or_scan": 12,
+          "plate": "JP1206",
+          "source_render_sha256": "3c0a0b05c41463a8dd4ba82c2ecb6792f20c22135dac0979c706aab2dfe2dd41",
+          "threshold": 184,
+          "transpose": false,
+          "window": [
+            821,
+            672
+          ]
+        },
+        "medium": "历史掌图",
+        "origin": "据原件遮挡新编",
+        "outcome_type": "实测像素",
+        "reason": "由同一原件未遮挡前的墨迹逐像素计算。人工设缺带，无人工描补。",
+        "refs": [
+          {
+            "locator": "相册第 12 帧，标注图 6，以页内坐标为准",
+            "role": "input",
+            "source_id": "src/nd760697_12.jpg"
+          },
+          {
+            "locator": "canvas 12（从 1 起）",
+            "role": "protocol",
+            "source_id": "src/n760697.json"
+          }
+        ],
+        "split": "holdout",
+        "tags": [
+          "手相",
+          "掌纹",
+          "版刻"
+        ],
+        "task": "ink_recovery",
+        "truth": [
+          "1-5,9-23,41-56",
+          "1-6,45,47-56",
+          "1-6,52-56",
+          "3-7",
+          "3-8",
+          "3-8",
+          "3-9",
+          "3-10"
+        ],
+        "unit": "NDL-12"
+      }
+    }
+  },
+  "rotate": 0,
+  "seed": 20261212,
+  "sources_sha256": "e02e0d3717dbafe409c3d77e44e42dc3ee201dcbb07fd8b7c1107d182379e4ab",
+  "split": "all",
+  "tasks": [],
+  "track": "restoration",
+  "version": "0.6.0"
+}

@@ -1,0 +1,214 @@
+[
+  {
+    "q": "site:aclanthology.org question answer option position sensitivity models multiple choice order bias evaluation Pezeshkpour Hruschka",
+    "when": "2026-12-13 01:15:48 UTC",
+    "links": [
+      {
+        "title": "Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions",
+        "url": "https://aclanthology.org/2024.findings-naacl.130/"
+      },
+      {
+        "title": "# Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions",
+        "url": "https://aclanthology.org/2024.findings-naacl.130.pdf#page=1"
+      },
+      {
+        "title": "Findings of the Association for Computational Linguistics (2024) - ACL Anthology",
+        "url": "https://aclanthology.org/events/findings-2024/"
+      },
+      {
+        "title": "Findings of the Association for Computational Linguistics: NAACL 2024 - ACL Anthology",
+        "url": "https://aclanthology.org/volumes/2024.findings-naacl/"
+      },
+      {
+        "title": "ults are reported as the mean accuracy across these 72 runs, along with the corresponding 95% confidence interval, providing a more stable and robust estimate of model performance.",
+        "url": "https://aclanthology.org/2026.findings-acl.1708.pdf#page=5"
+      },
+      {
+        "title": "Pouya Pezeshkpour - ACL Anthology",
+        "url": "https://aclanthology.org/people/pouya-pezeshkpour/"
+      },
+      {
+        "title": "## 5.1 MCQ benchmarks are not robust to perturbations",
+        "url": "https://aclanthology.org/2024.acl-long.744.pdf#page=6"
+      },
+      {
+        "title": "# ⚓ Anchored Answers: Unravelling Positional Bias in GPT-2’s Multiple-Choice Questions",
+        "url": "https://aclanthology.org/2025.findings-acl.124.pdf#page=1"
+      },
+      {
+        "title": "Multitask Language Understanding (MMLU) (Hendrycks et al., 2020), Ai2 Reasoning Challenge (ARC) (Clark et al., 2018a), and Common-sense Question Answers (CSQA) (Saha et al., 2018).",
+        "url": "https://aclanthology.org/2024.acl-long.744.pdf#page=3"
+      },
+      {
+        "title": "Beyond Output-Level Correction: Tracing Positional Bias to Early-Layer Commitment in Transformer Multiple-Choice Evaluation",
+        "url": "https://aclanthology.org/2026.emnlp-main.1059/"
+      }
+    ]
+  },
+  {
+    "q": "site:arxiv.org ForecastBench dynamic benchmark foresight 2409.19839 resolution dates",
+    "when": "2026-12-13 01:15:48 UTC",
+    "links": [
+      {
+        "title": "Optimising for the long game: methodological challenges in energy system optimisation pathways",
+        "url": "https://arxiv.org/pdf/2512.12280#page=12"
+      },
+      {
+        "title": "Optimising for the long game: methodological challenges in energy system optimisation pathways",
+        "url": "https://arxiv.org/pdf/2512.12280#page=11"
+      },
+      {
+        "title": "Forecasting the Future With Yesterday's Climate: Temperature Bias in AI Weather and Climate Models",
+        "url": "https://arxiv.org/pdf/2509.22359#page=8"
+      },
+      {
+        "title": "An AI system to help scientists write expert-level empirical software",
+        "url": "https://arxiv.org/pdf/2509.06503#page=63"
+      },
+      {
+        "title": "AAGAARD ET AL.: FAULT SLIP VIA DOMAIN DECO",
+        "url": "https://arxiv.org/pdf/1308.5846#page=10"
+      },
+      {
+        "title": "Forecasting the Future With Yesterday's Climate: Temperature Bias in AI Weather and Climate Models",
+        "url": "https://arxiv.org/pdf/2509.22359#page=9"
+      }
+    ]
+  },
+  {
+    "q": "site:arxiv.org ExAnte Forecasting 2505.19533 cutoff outcome leakage forecasting",
+    "when": "2026-12-13 01:15:51 UTC",
+    "links": [
+      {
+        "title": "AI-Driven Prediction of Cancer Pain Episodes: A Hybrid Decision Support Approach",
+        "url": "https://arxiv.org/pdf/2512.16739#page=2"
+      },
+      {
+        "title": "The role of the information set for forecasting-with applications to risk management",
+        "url": "https://arxiv.org/pdf/1404.7653#page=1"
+      },
+      {
+        "title": "re data definitely are involved during the convolution. Therefore, decomposition of the whole time series is incorrect and improper, especially for establishing forecasting models.",
+        "url": "https://arxiv.org/pdf/2107.14385#page=3"
+      },
+      {
+        "title": "Evaluating probability forecasts",
+        "url": "https://arxiv.org/pdf/1202.5140#page=1"
+      },
+      {
+        "title": "# A better measure of relative prediction accuracy",
+        "url": "https://arxiv.org/pdf/2105.05249#page=1"
+      },
+      {
+        "title": "reats these forecasts as if they were probabilities and solves their optimization problem. This factorization localizes information but still generates a globally optimal outcome.⁷",
+        "url": "https://arxiv.org/pdf/2210.07169#page=6"
+      }
+    ]
+  },
+  {
+    "q": "site:papers.nips.cc AbstentionBench large language models abstention 2025",
+    "when": "2026-12-13 01:15:52 UTC",
+    "links": [
+      {
+        "title": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/hash/fb122bfc3f0127a94ded048b5b03496f-Abstract-Datasets_and_Benchmarks_Track.html"
+      },
+      {
+        "title": "<table id=\"e1\">",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/file/36b31e1bb8ecd4f4081686448e9eff2d-Paper-Datasets_and_Benchmarks_Track.pdf#page=5"
+      },
+      {
+        "title": "Absence Bench: Language Models Can’t See What’s Missing",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/hash/36b31e1bb8ecd4f4081686448e9eff2d-Abstract-Datasets_and_Benchmarks_Track.html"
+      },
+      {
+        "title": "Concept Incongruence: An Exploration of Time and Death in Role Playing",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/hash/e2bf9bac462f38001e6fc5e90c9c2546-Abstract-Conference.html"
+      },
+      {
+        "title": "# AbsenceBench: Language Models Can’t Tell What’s Missing",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/file/36b31e1bb8ecd4f4081686448e9eff2d-Paper-Datasets_and_Benchmarks_Track.pdf#page=1"
+      },
+      {
+        "title": "# 1 Introduction",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/file/36b31e1bb8ecd4f4081686448e9eff2d-Paper-Datasets_and_Benchmarks_Track.pdf#page=2"
+      },
+      {
+        "title": "The Art of Saying No: Contextual Noncompliance in Language Models",
+        "url": "https://papers.nips.cc/paper_files/paper/2024/hash/58e79894267cf72c66202228ad9c6057-Abstract-Datasets_and_Benchmarks_Track.html"
+      },
+      {
+        "title": "Cascaded Language Models for Cost-Effective",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/file/10e0c427408ccc6e073d9464e2280f89-Paper-Conference.pdf#page=1"
+      },
+      {
+        "title": "Cascaded Language Models for Cost-Effective",
+        "url": "https://papers.nips.cc/paper_files/paper/2025/file/10e0c427408ccc6e073d9464e2280f89-Paper-Conference.pdf#page=4"
+      },
+      {
+        "title": "Refusal in Language Models Is Mediated by a Single Direction",
+        "url": "https://papers.nips.cc/paper_files/paper/2024/hash/f545448535dfde4f9786555403ab7c49-Abstract-Conference.html"
+      }
+    ]
+  },
+  {
+    "q": "site:openaccess.thecvf.com clDice topology preserving loss masks F1 2021",
+    "when": "2026-12-13 01:15:54 UTC",
+    "links": [
+      {
+        "title": "clDice - A Novel Topology-Preserving Loss Function for Tubular Structure Segmentation",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Shit_clDice_-_A_Novel_Topology-Preserving_Loss_Function_for_Tubular_Structure_CVPR_2021_paper.pdf#page=3"
+      },
+      {
+        "title": "clDice - A Novel Topology-Preserving Loss Function for Tubular Structure Segmentation",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Shit_clDice_-_A_Novel_Topology-Preserving_Loss_Function_for_Tubular_Structure_CVPR_2021_paper.pdf#page=1"
+      },
+      {
+        "title": "clDice - A Novel Topology-Preserving Loss Function for Tubular Structure Segmentation",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Shit_clDice_-_A_Novel_Topology-Preserving_Loss_Function_for_Tubular_Structure_CVPR_2021_paper.pdf#page=4"
+      },
+      {
+        "title": "clDice - A Novel Topology-Preserving Loss Function for Tubular Structure Segmentation",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Shit_clDice_-_A_Novel_Topology-Preserving_Loss_Function_for_Tubular_Structure_CVPR_2021_paper.pdf#page=7"
+      },
+      {
+        "title": "# Supplementary Material for clDice - a Novel Topology-Preserving Loss Function for Tubular Structure Segmentation",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/supplemental/Shit_clDice_-_A_CVPR_2021_supplemental.pdf#page=1"
+      },
+      {
+        "title": "clDice - A Novel Topology-Preserving Loss Function for Tubular Structure Segmentation",
+        "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Shit_clDice_-_A_Novel_Topology-Preserving_Loss_Function_for_Tubular_Structure_CVPR_2021_paper.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "q": "site:openaccess.thecvf.com DocVQA document images evaluation word error 2021",
+    "when": "2026-12-13 01:15:55 UTC",
+    "links": [
+      {
+        "title": "DocVQA: A Dataset for VQA on Document Images",
+        "url": "https://openaccess.thecvf.com/content/WACV2021/papers/Mathew_DocVQA_A_Dataset_for_VQA_on_Document_Images_WACV_2021_paper.pdf#page=1"
+      },
+      {
+        "title": "DocVQA: A Dataset for VQA on Document Images",
+        "url": "https://openaccess.thecvf.com/content/WACV2021/papers/Mathew_DocVQA_A_Dataset_for_VQA_on_Document_Images_WACV_2021_paper.pdf#page=6"
+      },
+      {
+        "title": "DocVQA: A Dataset for VQA on Document Images",
+        "url": "https://openaccess.thecvf.com/content/WACV2021/papers/Mathew_DocVQA_A_Dataset_for_VQA_on_Document_Images_WACV_2021_paper.pdf#page=7"
+      },
+      {
+        "title": "DocVQA: A Dataset for VQA on Document Images",
+        "url": "https://openaccess.thecvf.com/content/WACV2021/papers/Mathew_DocVQA_A_Dataset_for_VQA_on_Document_Images_WACV_2021_paper.pdf#page=3"
+      },
+      {
+        "title": "DocVQA: A Dataset for VQA on Document Images",
+        "url": "https://openaccess.thecvf.com/content/WACV2021/papers/Mathew_DocVQA_A_Dataset_for_VQA_on_Document_Images_WACV_2021_paper.pdf#page=8"
+      },
+      {
+        "title": "DocVQA: A Dataset for VQA on Document Images",
+        "url": "https://openaccess.thecvf.com/content/WACV2021/papers/Mathew_DocVQA_A_Dataset_for_VQA_on_Document_Images_WACV_2021_paper.pdf#page=5"
+      }
+    ]
+  }
+]

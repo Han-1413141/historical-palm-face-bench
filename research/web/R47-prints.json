@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://www.loc.gov/item/00003979/",
+    "read": "2026-12-12 18:03:57 UTC",
+    "heading": "\"Internal Error ()\\nciteturn340view0 [wordlim: 200] Source: open({\\\"ref_id\\\":\\\"https://www.loc.gov/item/00003979/\\\",\\\"lineno\\\":null}); \\nURL h",
+    "result": "unconfirmed"
+  },
+  {
+    "url": "https://www.si.edu/object/harlow-niles-higinbotham%3Anpg_S_NPG.96.95.8",
+    "read": "2026-12-12 18:04:02 UTC",
+    "heading": "\"Internal Error ()\\nciteturn341view0 [wordlim: 200] Source: open({\\\"ref_id\\\":\\\"https://www.si.edu/object/harlow-niles-higinbotham%3Anpg_S_NPG.",
+    "result": "candidate"
+  },
+  {
+    "url": "https://encyclopedia.chicagohistory.org/browse/bioH.html",
+    "read": "2026-12-12 18:04:09 UTC",
+    "heading": "\"Internal Error ()\\nciteturn342view0 [wordlim: 200] Source: open({\\\"ref_id\\\":\\\"https://encyclopedia.chicagohistory.org/browse/bioH.html\\\",\\\"li",
+    "result": "unconfirmed"
+  },
+  {
+    "url": "https://tile.loc.gov/storage-services/service/rbc/rbnawsa/n4830/n4830.pdf",
+    "read": "2026-12-12 18:04:13 UTC",
+    "heading": "\"The record of the Leslie woman suffrage commission, inc., 1917-1929, by Rose Young (https://tile.loc.gov/storage-services/service/rbc/rbnawsa/n4",
+    "result": "candidate"
+  }
+]

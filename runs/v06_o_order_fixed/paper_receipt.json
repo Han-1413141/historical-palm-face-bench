@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "bench.py",
+    "issue",
+    "observer",
+    "v06_o_order",
+    "--seed",
+    "20261225",
+    "--control",
+    "observed",
+    "--id-seed",
+    "20261212",
+    "--choices-seed",
+    "20261212",
+    "--rotate",
+    "0"
+  ],
+  "created": "2026-12-13T13:39:50.917198+08:00",
+  "sha256": "0c7e93c3f22445668539b3dd068f96b03f9d5e86806c7c18aab98726513f7c23"
+}

@@ -1,0 +1,229 @@
+[
+  {
+    "id": "C4104",
+    "kind": "print",
+    "picture": "h06b.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-251",
+    "entity": "William Whiteley",
+    "birth": "1831-09-29",
+    "research_round": 184,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894",
+    "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate LI，William Whiteley。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-whiteleydnb.html",
+        "DNB Whiteley 传开篇，1831 年 9 月 29 日出生。",
+        "date"
+      ],
+      [
+        "bio-whiteley.html",
+        "首店、婚礼和多次大火段，结婚日期精确到日。",
+        "crosscheck"
+      ]
+    ],
+    "events": [
+      [
+        "1848-06",
+        "做学徒|当学徒|开始当学徒|成为学徒|进入布店当学徒|到布店当学徒|做布商学徒|入布店学徒|开始学徒生涯",
+        "bio-whiteleydnb.html",
+        "DNB 开篇，1848 年 6 月在 Wakefield 跟商家学习布匹零售。"
+      ],
+      [
+        "1863-03-11",
+        "开店|开设店铺|开设第一家商店|开第一家店|开办商店|自己开店|独立开店|开商店|开了第一家店|开店创业|开布店|自立门户开店",
+        "bio-whiteleydnb.html",
+        "DNB，Westbourne Grove 段，1863 年 3 月 11 日开第一间店。"
+      ],
+      [
+        "1867-02-23",
+        "结婚|初婚|成婚|娶妻|第一次结婚|成家",
+        "bio-whiteley.html",
+        "婚礼日期见 Elmbridge Hundred，Harriet Sarah Hill 段。"
+      ],
+      [
+        "1887-08",
+        "店铺遭火灾|商店失火|店铺失火|商店遭大火|商铺被烧|店铺被烧毁|商店发生火灾|遭遇店铺火灾|商店被烧毁|商铺失火|商场失火|店铺遭遇火灾",
+        "bio-whiteleydnb.html",
+        "DNB 叙历次火灾，取 1887 年 8 月 6 至 9 日那场损失最大者。不是第一次火灾，也不计私人住宅。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4105",
+    "kind": "print",
+    "picture": "h07.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-273",
+    "entity": "Helen Porter Mitchell（Nellie Melba）",
+    "birth": "1861-05-19",
+    "research_round": 184,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894-07-15",
+    "cutoff": "1894-07-15 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLIX，Madame Melba。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "melbansw.html",
+        "National Portrait Gallery 原传开篇，1861 年 5 月 19 日生及 1882 年婚姻。",
+        "date"
+      ],
+      [
+        "melbanla.html",
+        "Melba Collection，传记及藏品指南。",
+        "crosscheck"
+      ]
+    ],
+    "events": [
+      [
+        "1882",
+        "结婚|初婚|成婚|嫁人|出嫁|第一次结婚|成家|与丈夫结婚",
+        "melbanla.html",
+        "Early career 段，1882 年与 Charles Armstrong 结婚。"
+      ],
+      [
+        "1884-05-17",
+        "首次以女高音登台|首次以女高音演出|首次以女高音公开演唱|在音乐会首次以女高音登台|女高音首演",
+        "melbanla.html",
+        "Early career 中 Melbourne Town Hall 演唱，1884 年 5 月 17 日，生日之前两天。指以女高音身份演出，不是儿时登台。"
+      ],
+      [
+        "1886",
+        "随父亲出国|跟随父亲出国|跟父亲出国|随父赴英|与父亲前往英国|随父前往伦敦|随父亲去伦敦|随父亲去英国|随父亲赴伦敦",
+        "melbanla.html",
+        "传记记 1886 年随父亲前往伦敦，后来跟 Marchesi 学习。"
+      ],
+      [
+        "1887",
+        "首次登台演歌剧|歌剧首演|首次出演歌剧|初次登上歌剧舞台|在欧洲首次演歌剧|第一次出演歌剧|以歌剧演员身份出道|首次演出歌剧",
+        "melbanla.html",
+        "布鲁塞尔歌剧初演在 1887 年，不能和在家乡音乐会以女高音首次演出混计。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4106",
+    "kind": "print",
+    "picture": "h08.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-291",
+    "entity": "John Lubbock",
+    "birth": "1834-04-30",
+    "research_round": 184,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894-07-16",
+    "cutoff": "1894-07-16 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XXXIX，John Lubbock。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "bio-lubbocknat.html",
+        "John Lubbock 条，1834 年 4 月 30 日出生。",
+        "date"
+      ]
+    ],
+    "events": [
+      [
+        "1848",
+        "进入银行工作|进银行工作|进入家族银行|到银行任职|加入家族银行|进银行任职|入银行工作|在银行工作|进入银行任职",
+        "bio-lubbocknat.html",
+        "Banking career，1848 年进入父亲任合伙人的银行。"
+      ],
+      [
+        "1856",
+        "结婚|初婚|成婚|娶妻|第一次结婚|成家",
+        "bio-lubbocknat.html",
+        "Family life，1856 年与 Ellen Frances 结婚，1884 年为再婚，不混取。"
+      ],
+      [
+        "1870",
+        "当选议员|当选国会议员|进入议会|成为议员|进入国会|当选下议院议员|选上议员|当选国会下院议员|出任议员|当选英国议员",
+        "bio-lubbocknat.html",
+        "政治活动段，1870 年起代表 Maidstone 成为议员。"
+      ],
+      [
+        "1879",
+        "妻子去世|丧妻|丧偶|失去妻子|妻子过世|妻亡|妻子离世|妻子逝世|发妻去世",
+        "bio-lubbocknat.html",
+        "Family life，首任妻子 Ellen 于 1879 年去世。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  },
+  {
+    "id": "C4107",
+    "kind": "print",
+    "picture": "h09b.png",
+    "family": "Cheiro 第九版署名掌印",
+    "unit": "CH-295",
+    "entity": "Frederic Leighton",
+    "birth": "1830",
+    "research_round": 184,
+    "split": "holdout",
+    "time_grade": "本人掌印署年",
+    "identity_risk": "公开署名掌印，卷面已去题签",
+    "cutoff_date": "1894",
+    "cutoff": "1894 署款，1898 年版图录。取署款之前已发生的事。",
+    "reason": "原书保留这位当事人的掌印与图题。生平按传记另核，逐项按日期换算周岁。",
+    "dispute": "图录有名人选择偏差。手印为印刷复制品，黑块只遮署名和日期，不补画残缺的纹理。没有依据可称原始匿名征答。",
+    "independence": "同一人物的重印、笔名、不同职衔不另计。",
+    "locator": "Cheiro’s Language of the Hand，1898 年第九版，Plate XLI，Frederic Leighton。核对版下题名及掌旁署款。",
+    "refs": [
+      [
+        "leighton2.html",
+        "Leighton House 馆史开头 1830–1896。",
+        "date"
+      ],
+      [
+        "bio-leighton.html",
+        "馆方 Frederic Leighton 生平，维多利亚女王及 Royal Academy 两段。",
+        "crosscheck"
+      ]
+    ],
+    "events": [
+      [
+        "1855",
+        "画作被女王买下|作品被女王购买|女王购买其画作|作品被王室收藏|画作被王室收藏|画作被女王收藏|作品获女王收藏|画作被女王购买",
+        "bio-leighton.html",
+        "馆方 Frederic Leighton 生平，1855 年维多利亚女王买下其重要画作。"
+      ],
+      [
+        "1864",
+        "购地建房|买地建房|购置宅地|购地建宅|购入宅基地|买地建宅|购入建房用地|购买建房用地",
+        "leighton2.html",
+        "馆史 A work of art，1864 年买下建宅土地，次年动工。"
+      ],
+      [
+        "1873",
+        "到叙利亚旅行|赴叙利亚|前往叙利亚|游历叙利亚|到大马士革旅行|前往大马士革|赴大马士革",
+        "leighton2.html",
+        "馆史 Arab Hall，1873 年出行至叙利亚和大马士革。与 1867、1868 年另两趟出行分开。"
+      ],
+      [
+        "1878",
+        "当选皇家美术学院院长|出任皇家艺术学院院长|任美术学院院长|当选艺术学院院长|出任美术学院院长|成为皇家美术学院院长|担任院长|当选院长|出任院长",
+        "bio-leighton.html",
+        "生平记 1868 年成正式院士，十年后接任皇家艺术学院院长。"
+      ]
+    ],
+    "legacy_overlap": "原版图录也用于旧 P 卷，按同人处理，旧题目与抽样坐标不再计入。"
+  }
+]

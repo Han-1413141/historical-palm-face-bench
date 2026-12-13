@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "bench.py",
+    "score",
+    "v06_o_order",
+    "v06_o_order_fixed",
+    "--out",
+    "v06_o_order_fixed"
+  ],
+  "attempt": "first",
+  "created": "2026-12-13T13:39:51.855874+08:00",
+  "files": {
+    "frozen_private_key.json": "0666ba7bff238d65e903eb8995eeddf5f2b05f61c6162b8b0e10aae798e7e567",
+    "implementation/VERSION": "97a5d6e540a6120d09c39ddb667e0e8e2bac7fcc2ffef813b82e08fd60365bce",
+    "implementation/bench.py": "d1e05ee42e170bfd9bc54bd563d3dba13cd4ef089b9ec65b6d7161551ec5e8d9",
+    "implementation/observer/baseline.py": "4f916e2007b1e76e051f803c5c250f171c5d991fc09e322145ac425a40e0d1f8",
+    "implementation/observer/score.py": "7a252cae4434624b91a3d8fcd469a87de7b15131cc43964f9fa2fe3070587fc8",
+    "implementation/support.py": "992921e7dce9d3ab280ae823c56c84119ecc4d5f39cfdc587fdbc0896f82fbf6",
+    "inputs/instructions.md": "1e90f0c3beae879789edd118de2b5e6ac910281fbfa87d0b16dc3643feee9be7",
+    "inputs/questions.jsonl": "845b24964ccfdfca3fbbd27f01f0e2a3f5f28d0b063dcd0efa440eb6e9993627",
+    "paper_receipt.json": "6545e8d49df62d5ca09602aabc92f0b86426eca67021809bbd66ae4e76ce16a0",
+    "per_item.jsonl": "098a4d681952f13eede973bf4bfb97c4c27e9fac36d8886354a9662f3973a6da",
+    "raw/config.json": "336ebd47534ec9f2e5f659a47f06a2777e5c0ed6b1a2140044997b19593368e6",
+    "raw/responses.jsonl": "ef0819d24e540c7414dedc1270321cc398990042b9bfd61dbb20de5a7ac55ad0",
+    "raw/trace.jsonl": "823e52cc562951762b4213f185a5ed9387fb376c4601df57f8f19e1c484d35eb",
+    "report.json": "90160da5e6508fa54bb67bba6d4d9ecf122a6db236b681356985d2f98edbc15d"
+  },
+  "paper_sha256": "0c7e93c3f22445668539b3dd068f96b03f9d5e86806c7c18aab98726513f7c23",
+  "parent": null,
+  "python": "3.13.6",
+  "version": "0.6.0"
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "q": "site:archiveshub.jisc.ac.uk OR site:archives.yale.edu OR site:archives.lib.cam.ac.uk OR site:archives.bodleian.ox.ac.uk Austen Chamberlain 1887 1863 father Washington",
+    "when": "2026-12-13 04:24:27 UTC",
+    "links": []
+  },
+  {
+    "q": "site:nobelprize.org \"Austen Chamberlain\" 1887 Paris Berlin birth",
+    "when": "2026-12-13 04:24:27 UTC",
+    "links": []
+  },
+  {
+    "q": "site:api.parliament.uk/historic-hansard Austen Chamberlain 1892 1863",
+    "when": "2026-12-13 04:24:30 UTC",
+    "links": [
+      {
+        "title": "Mr Austen Chamberlain (Hansard)",
+        "url": "https://api.parliament.uk/historic-hansard/people/mr-austen-chamberlain/index.html"
+      },
+      {
+        "title": "HANSARD 1803–2005",
+        "url": "https://api.parliament.uk/historic-Hansard/index.html"
+      },
+      {
+        "title": "Mr Austen Chamberlain: speeches in 1897 (Hansard)",
+        "url": "https://api.parliament.uk/historic-hansard/people/mr-austen-chamberlain/1897"
+      },
+      {
+        "title": "NEW MEMBER SWORN. (Hansard, 31 March 1892)",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1892/mar/31/new-member-sworn"
+      },
+      {
+        "title": "HANSARD 1803–2005",
+        "url": "https://api.parliament.uk/historic-hansard/index.html"
+      },
+      {
+        "title": "MOTION FOR ADDRESS. ADJOURNED DEBATE. (Hansard, 2 February 1893)",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1893/feb/02/motion-for-address-adjourned-debate"
+      },
+      {
+        "title": "Mr Joseph Chamberlain: speeches in 1892 (Hansard)",
+        "url": "https://api.parliament.uk/historic-hansard/people/mr-joseph-chamberlain/1892"
+      },
+      {
+        "title": "Mr Austen Chamberlain: speeches in 1903 (Hansard)",
+        "url": "https://api.parliament.uk/historic-hansard/people/mr-austen-chamberlain/1903"
+      },
+      {
+        "title": "ADDRESS IN ANSWER TO HER MAJESTY'S MOST GRACIOUS SPEECHM (Hansard, 11 August 1892)",
+        "url": "https://api.parliament.uk/historic-hansard/commons/1892/aug/11/address-in-answer-to-her-majestys-most"
+      },
+      {
+        "title": "Mr Austen Chamberlain: speeches in 1901 (Hansard)",
+        "url": "https://api.parliament.uk/historic-hansard/people/mr-austen-chamberlain/1901"
+      }
+    ]
+  },
+  {
+    "q": "site:biographi.ca \"Aberdeen\" Isabel 1893 Canada married 1877 1857 1890 social worker history",
+    "when": "2026-12-13 04:24:31 UTC",
+    "links": [
+      {
+        "title": "HAMILTON-GORDON, JOHN CAMPBELL, 7th Earl and 1st Marquess of ABERDEEN and TEMAIR – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio/8930?revision_id=31038"
+      },
+      {
+        "title": "MARJORIBANKS, ISHBEL MARIA (Hamilton-Gordon, Marchioness of ABERDEEN and TEMAIR) – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio/marjoribanks_ishbel_maria_16E.html"
+      },
+      {
+        "title": "SHORTT, EMILY ANN McCAUSLAND (Cummings) – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio.php?BioId=42499"
+      },
+      {
+        "title": "SCOVIL, ELISABETH ROBINSON (Elizabeth) – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio/scovil_elisabeth_robinson_16E.html"
+      },
+      {
+        "title": "MARJORIBANKS, ISHBEL MARIA (Hamilton-Gordon, Marchioness of ABERDEEN and TEMAIR) – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio.php?id=marjoribanks_ishbel_maria_16E.html"
+      },
+      {
+        "title": "MARJORIBANKS, ISHBEL MARIA (Hamilton-Gordon, Marchioness of ABERDEEN and TEMAIR) – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/bio.php?id=marjoribanks_ishbel_maria_16F.html"
+      },
+      {
+        "title": "DREVER, JEAN ANNE (Pinkham) – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio/drever_jean_anne_16E.html"
+      },
+      {
+        "title": "MACDONALD, Sir JOHN ALEXANDER – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio/6248?revision_id=33469"
+      },
+      {
+        "title": "HAMILTON-GORDON, JOHN CAMPBELL, 7th Earl and 1st Marquess of ABERDEEN and TEMAIR – Dictionary of Canadian Biography",
+        "url": "https://www.biographi.ca/en/bio/hamilton_gordon_john_campbell_16E.html"
+      },
+      {
+        "title": "MARJORIBANKS, ISHBEL MARIA (Hamilton-Gordon (Gordon), contesse d’ABERDEEN et marquise d’ABERDEEN et TEMAIR) – Dictionnaire biographique du Canada",
+        "url": "https://www.biographi.ca/fr/bio/Marjoribanks_Ishbel_Maria_16E.html"
+      }
+    ]
+  }
+]
