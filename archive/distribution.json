@@ -1,14 +1,14 @@
 {
   "archive/originals/b28125721.pdf": {
     "mode": "release",
-    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/b28125721.pdf",
+    "url": "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/b28125721.pdf",
     "sha256": "b78352817e14c8da268e6d50dab0517bf8aba0e7de5336461c23532a81c8c535",
     "size": 63616037,
     "source": "src/b28125721.pdf"
   },
   "archive/originals/b3034167x.pdf": {
     "mode": "release",
-    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/b3034167x.pdf",
+    "url": "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/b3034167x.pdf",
     "sha256": "eb9d7a8c2426748da45b818bbb2c3261affb6020afced8976d781c7b2b863d38",
     "size": 57579581,
     "source": "src/b3034167x.pdf"
@@ -45,35 +45,35 @@
   },
   "archive/originals/bl1.pdf": {
     "mode": "release",
-    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl1.pdf",
+    "url": "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/bl1.pdf",
     "sha256": "c860a89589791d147e7c394f1b40759d667e31ca3b264a7a10ec52b132dd5edf",
     "size": 31499535,
     "source": "src/bl1.pdf"
   },
   "archive/originals/bl2.pdf": {
     "mode": "release",
-    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl2.pdf",
+    "url": "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/bl2.pdf",
     "sha256": "4b166b98585b8643fad736404e5c60a19836f2f92c337fbb7eaedef39c3661f7",
     "size": 71283103,
     "source": "src/bl2.pdf"
   },
   "archive/originals/bl5.pdf": {
     "mode": "release",
-    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl5.pdf",
+    "url": "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/bl5.pdf",
     "sha256": "fd7626ffd4defb6837ea2e266afe82769366f2022fd9b715449c5fd49a364716",
     "size": 61886363,
     "source": "src/bl5.pdf"
   },
   "archive/originals/bl6.pdf": {
     "mode": "release",
-    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl6.pdf",
+    "url": "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/bl6.pdf",
     "sha256": "1968e139b81f4790919e89c5094ec609c77d489a04a99899582c0f20c284b3f1",
     "size": 66063480,
     "source": "src/bl6.pdf"
   },
   "archive/originals/cheiro.pdf": {
     "mode": "release",
-    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/cheiro.pdf",
+    "url": "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/cheiro.pdf",
     "sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
     "size": 50734148,
     "source": "src/cheiro.pdf"

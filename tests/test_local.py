@@ -2,6 +2,7 @@
 import contextlib
 import importlib
 import io
+import json
 import sys
 import tempfile
 import unittest
@@ -79,6 +80,28 @@ class FormatTests(unittest.TestCase):
                         if r["variants"]:
                             r.update(status="answered",answer=r["variants"][0])
                     self.assertEqual(evaluate(gold)["overall"]["correct"],sum(bool(r["variants"]) for r in gold))
+
+
+class ScoreSummaryTests(unittest.TestCase):
+    def test_main_metric_uses_track_field(self):
+        report = {"event_scores":{"event_f1":0.5}, "pixels":{"unit_f1_macro":0.75},
+                  "overall":{"accuracy_all":0, "accuracy_answered":1, "unit_macro":0.25}}
+        for track, name, value in (("cases", "event_scores.event_f1", 0.5),
+                                   ("restoration", "pixels.unit_f1_macro", 0.75),
+                                   ("knowledge", "overall.accuracy_all", 0),
+                                   ("observer", "overall.accuracy_all", 0)):
+            with self.subTest(track=track):
+                self.assertEqual(bench.main_metric(track, report), {"name":name, "value":value})
+
+    def test_main_metric_missing_or_invalid(self):
+        reports = [{}, {"event_scores":None}, {"event_scores":{}},
+                   *({"event_scores":{"event_f1":value}} for value in
+                     (None, True, "0.5", -0.1, 1.1, float("nan"), float("inf")))]
+        for report in reports:
+            with self.subTest(report=report):
+                report["overall"] = {"accuracy_all":1}
+                self.assertEqual(bench.main_metric("cases", report),
+                                 {"name":"event_scores.event_f1", "value":None})
 
 
 class SubgroupTests(unittest.TestCase):
@@ -239,7 +262,8 @@ class LocalWorkflow(unittest.TestCase):
         self.addCleanup(proxy.stop)
 
     def cli(self,*words):
-        with patch.object(sys,"argv",["testbench",*map(str,words)]),contextlib.redirect_stdout(io.StringIO()):
+        self.stdout = io.StringIO()
+        with patch.object(sys,"argv",["testbench",*map(str,words)]),contextlib.redirect_stdout(self.stdout):
             return bench.main()
 
     def make(self,name,args=()):
@@ -279,6 +303,11 @@ class LocalWorkflow(unittest.TestCase):
                       "--exchange",trace,"--config",trace,"--stderr",trace)
         self.assertEqual(code,2)
         run,manifest=bench.verified_run("initial")
+        report=read_json(run/"report.json")
+        self.assertNotIn("main_metric",report)
+        self.assertEqual(json.loads(self.stdout.getvalue()), {
+            **report["overall"], "track":"knowledge", "report":str(run/"report.json"), "valid_protocol":False,
+            "main_metric":{"name":"overall.accuracy_all", "value":report["overall"]["accuracy_all"]}})
         self.assertEqual((run/"raw/responses.jsonl").read_bytes(),raw.read_bytes())
         for n in ("trace.jsonl","exchange.bin","config.json","stderr.bin"):
             self.assertEqual((run/"raw"/n).read_bytes(),trace.read_bytes())

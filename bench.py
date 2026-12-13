@@ -294,6 +294,20 @@ def preserve_code(run,track):
         shutil.copyfile(ROOT/track/"codec.py",source/track/"codec.py")
 
 
+def main_metric(track, report):
+    section, field = {
+        "cases": ("event_scores", "event_f1"),
+        "restoration": ("pixels", "unit_f1_macro"),
+        "knowledge": ("overall", "accuracy_all"),
+        "observer": ("overall", "accuracy_all"),
+    }[track]
+    scores = report.get(section)
+    value = scores.get(field) if isinstance(scores, dict) else None
+    if type(value) not in (int, float) or not 0 <= value <= 1:
+        value = None
+    return {"name": f"{section}.{field}", "value": value}
+
+
 def score(args):
     directory, key, prompts = read_paper(args.paper)
     run = path_for("runs", args.run)
@@ -373,8 +387,10 @@ def score(args):
     write_json(run / "manifest.json", {"attempt":report["attempt"],"parent":parent,
               "paper_sha256":frozen(key),"created":now(),"version":VERSION,
               "files":inventory(run),"argv":sys.argv,"python":platform.python_version()})
-    print(json_text({"track":key["track"], "report":str(run/"report.json"),
-                     "valid_protocol":not issues, **report["overall"]},True))
+    overall = report.get("overall")
+    print(json_text({**(overall if isinstance(overall, dict) else {}),
+                     "track":key["track"], "report":str(run/"report.json"), "valid_protocol":not issues,
+                     "main_metric":main_metric(key["track"], report)},True))
     return 2 if issues else 0
 
 

@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
 FILES = ("bl1.pdf", "bl2.pdf", "bl5.pdf", "bl6.pdf", "cheiro.pdf", "b28125721.pdf", "b3034167x.pdf")
-BASE = "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/"
+BASE = "https://github.com/Han-1413141/historical-palm-face-bench/releases/download/v0.6.0/"
 REGISTRY_SHA256 = "e02e0d3717dbafe409c3d77e44e42dc3ee201dcbb07fd8b7c1107d182379e4ab"
 
 
