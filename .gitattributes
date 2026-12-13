@@ -1,0 +1,6 @@
+# Hashes and sealed manifests are based on original byte sequences.
+* -text
+*.png binary
+*.jpg binary
+*.pdf binary
+*.gz binary
