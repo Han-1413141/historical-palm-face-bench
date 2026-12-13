@@ -1,0 +1,221 @@
+{
+  "archive/originals/b28125721.pdf": {
+    "mode": "release",
+    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/b28125721.pdf",
+    "sha256": "b78352817e14c8da268e6d50dab0517bf8aba0e7de5336461c23532a81c8c535",
+    "size": 63616037,
+    "source": "src/b28125721.pdf"
+  },
+  "archive/originals/b3034167x.pdf": {
+    "mode": "release",
+    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/b3034167x.pdf",
+    "sha256": "eb9d7a8c2426748da45b818bbb2c3261affb6020afced8976d781c7b2b863d38",
+    "size": 57579581,
+    "source": "src/b3034167x.pdf"
+  },
+  "archive/originals/bio-arnold.html": {
+    "mode": "external",
+    "url": "https://en.wikisource.org/w/index.php?oldid=11897643",
+    "source": "src/bio-arnold.html"
+  },
+  "archive/originals/bio-buller.html": {
+    "mode": "external",
+    "url": "https://en.wikisource.org/w/index.php?oldid=10775280",
+    "source": "src/bio-buller.html"
+  },
+  "archive/originals/bio-russelldnb.html": {
+    "mode": "external",
+    "url": "https://en.wikisource.org/w/index.php?oldid=10584710",
+    "source": "src/bio-russelldnb.html"
+  },
+  "archive/originals/bio-somerset.html": {
+    "mode": "external",
+    "url": "https://en.wikisource.org/w/index.php?oldid=13069310",
+    "source": "src/bio-somerset.html"
+  },
+  "archive/originals/bio-sullivan.html": {
+    "mode": "external",
+    "url": "https://en.wikisource.org/w/index.php?oldid=10584752",
+    "source": "src/bio-sullivan.html"
+  },
+  "archive/originals/bio-whiteleydnb.html": {
+    "mode": "external",
+    "url": "https://en.wikisource.org/w/index.php?oldid=7921207",
+    "source": "src/bio-whiteleydnb.html"
+  },
+  "archive/originals/bl1.pdf": {
+    "mode": "release",
+    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl1.pdf",
+    "sha256": "c860a89589791d147e7c394f1b40759d667e31ca3b264a7a10ec52b132dd5edf",
+    "size": 31499535,
+    "source": "src/bl1.pdf"
+  },
+  "archive/originals/bl2.pdf": {
+    "mode": "release",
+    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl2.pdf",
+    "sha256": "4b166b98585b8643fad736404e5c60a19836f2f92c337fbb7eaedef39c3661f7",
+    "size": 71283103,
+    "source": "src/bl2.pdf"
+  },
+  "archive/originals/bl5.pdf": {
+    "mode": "release",
+    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl5.pdf",
+    "sha256": "fd7626ffd4defb6837ea2e266afe82769366f2022fd9b715449c5fd49a364716",
+    "size": 61886363,
+    "source": "src/bl5.pdf"
+  },
+  "archive/originals/bl6.pdf": {
+    "mode": "release",
+    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/bl6.pdf",
+    "sha256": "1968e139b81f4790919e89c5094ec609c77d489a04a99899582c0f20c284b3f1",
+    "size": 66063480,
+    "source": "src/bl6.pdf"
+  },
+  "archive/originals/cheiro.pdf": {
+    "mode": "release",
+    "url": "https://github.com/Han-1413141/xiang-historical-bench/releases/download/v0.6.0/cheiro.pdf",
+    "sha256": "1f03e1084a9e1301c86f7a8e7d15bf90fd55e931174230e2579e3b1b973078b7",
+    "size": 50734148,
+    "source": "src/cheiro.pdf"
+  },
+  "archive/web/762464.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=762464",
+    "source": "ws/人倫大統賦 (四庫全書本)/卷上"
+  },
+  "archive/web/762468.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=762468",
+    "source": "ws/人倫大統賦 (四庫全書本)/卷下"
+  },
+  "archive/web/762471.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=762471",
+    "source": "ws/人物志 (四庫全書本)/卷上"
+  },
+  "archive/web/499858.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=499858",
+    "source": "ws/人物誌/七繆"
+  },
+  "archive/web/1783931.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1783931",
+    "source": "ws/人物誌/九徵"
+  },
+  "archive/web/499857.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=499857",
+    "source": "ws/人物誌/八觀"
+  },
+  "archive/web/2604930.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=2604930",
+    "source": "ws/冰鑑"
+  },
+  "archive/web/631254.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=631254",
+    "source": "ws/太清神鑑 (四庫全書本)/卷1"
+  },
+  "archive/web/631256.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=631256",
+    "source": "ws/太清神鑑 (四庫全書本)/卷2"
+  },
+  "archive/web/777012.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=777012",
+    "source": "ws/太清神鑑 (四庫全書本)/卷3"
+  },
+  "archive/web/631270.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=631270",
+    "source": "ws/太清神鑑 (四庫全書本)/卷4"
+  },
+  "archive/web/631276.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=631276",
+    "source": "ws/太清神鑑 (四庫全書本)/卷5"
+  },
+  "archive/web/631282.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=631282",
+    "source": "ws/太清神鑑 (四庫全書本)/卷6"
+  },
+  "archive/web/1942595.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942595",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第632卷"
+  },
+  "archive/web/1942596.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942596",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第633卷"
+  },
+  "archive/web/1942598.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942598",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第635卷"
+  },
+  "archive/web/1942600.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942600",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第637卷"
+  },
+  "archive/web/1942601.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942601",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第638卷"
+  },
+  "archive/web/1942603.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942603",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第640卷"
+  },
+  "archive/web/1942605.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942605",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第642卷"
+  },
+  "archive/web/1942606.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942606",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第643卷"
+  },
+  "archive/web/1942607.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942607",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第644卷"
+  },
+  "archive/web/1942608.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=1942608",
+    "source": "ws/欽定古今圖書集成/博物彙編/藝術典/第645卷"
+  },
+  "archive/web/623273.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=623273",
+    "source": "ws/潛夫論 (四庫全書本)/卷06"
+  },
+  "archive/web/622500.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=622500",
+    "source": "ws/荀子 (四庫全書本)/卷03"
+  },
+  "archive/web/792702.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=792702",
+    "source": "ws/論衡 (四庫全書本)/卷03"
+  },
+  "archive/web/2325805.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=2325805",
+    "source": "ws/論衡/11"
+  },
+  "archive/web/2327691.html.gz": {
+    "mode": "external",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=2327691",
+    "source": "ws/韓非子/顯學"
+  }
+}
